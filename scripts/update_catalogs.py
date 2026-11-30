@@ -39,6 +39,7 @@ VERSIONED_FILENAMES = {
     "izps2": "izps2-launcher-{version}.iza",
     "jksv-ns2": "JKSV-NS2-{version}.nro",
     "nxengine-evo": "Ounce-NXEngine-Evo-{core}.nro",
+    "switch2homebrew-store": "Switch2Homebrew-Store-v{version}.nro",
     "vacootube": "vacootube-{version}.iza",
 }
 
