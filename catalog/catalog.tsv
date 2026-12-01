@@ -62,14 +62,14 @@ app	nx-torrent-player	nro	0.6.0	NX Torrent Player	shodowlo	Media	Native media pl
 repository	https://github.com/shodowlo/NX-torrent-player
 file	43724259	88ebc6e64373d5017d2f29ae04b44caca1dd8fbebe0fb7c0b806769735c9456c	launcher.nro
 github	https://github.com/shodowlo/NX-torrent-player/releases/download/v0.6.0/NX2-torrent-player.nro
+app	n-launcher	nro	0.0.25	N Launcher	davidkalil10	Tools	Prepare and launch your own Switch 2 game backups in NUP format. Switch 1 backup support is experimental. Requires a compatible kaiHEN runtime and the setup described by the developer.
+repository	https://github.com/davidkalil10/n-launcher
+file	20378823	b87ab8edf280c4df8e0e42384abb21fb44d0b8e67d8fce75fa3215ac645c5282	launcher.nro
+github	https://github.com/davidkalil10/n-launcher/releases/download/v0.0.25/n-launcher.nro
 app	kaidump	nro	1.1.1	KaiDump	BlafKing	Tools	Export your installed games, updates, DLC, ExeFS and RomFS to SD, FTP or USB. Requires kaiHEN 20261117b or newer and sufficient storage. Experimental; read the repository requirements before use.
 repository	https://github.com/BlafKing/KaiDump
 file	19840553	262a9d38cf2ac8ffc7e4ac79058685c9875fc46223d3a87e31ca4fba832036b0	launcher.nro
 github	https://github.com/BlafKing/KaiDump/releases/download/1.1.1/KaiDump.nro
-app	n-launcher	nro	0.0.24	N Launcher	davidkalil10	Tools	Prepare and launch your own Switch 2 game backups in NUP format. Switch 1 backup support is experimental. Requires a compatible kaiHEN runtime and the setup described by the developer.
-repository	https://github.com/davidkalil10/n-launcher
-file	20358343	e309b1a30b23bc5da807d7c66592c4c9ee045ee5e6d9aaab7545aac989f85ed1	launcher.nro
-github	https://github.com/davidkalil10/n-launcher/releases/download/v0.0.24/n-launcher.nro
 app	brewstore	nro	1.3.1	Brewstore	HerXayah	Tools	Homebrew catalog and downloader for Switch 2. Requires the upstream hbmenu/brewloader setup. This download installs brewstore.nro only; follow the repository instructions for the remaining setup.
 repository	https://github.com/HerXayah/brewstore
 file	967718	475481a2b2c938456d193e5233d41afe955f901c62912948ca5523530d1da963	launcher.nro
@@ -82,10 +82,6 @@ app	ppsspp-xitrix	nro	0.1.0	PPSSPP (XITRIX GameShare)	XITRIX / PPSSPP contributo
 repository	https://github.com/XITRIX/ppsspp-nx2
 file	66816508	9351dbb8cc4950c204d8ddf9d962fdaab05e6ed28e2ace754d3a25d79afdaff3	launcher.nro
 github	https://github.com/XITRIX/ppsspp-nx2/releases/download/v0.1.0/PPSSPP-NX2.nro
-app	sw2transfer	nro	2.0.2	SW2Transfer	Rodpad	Tools	Multi-connection file transfer and file management server for Switch 2. Use the upstream sw2xfer.py client on your PC; see the repository for setup.
-repository	https://github.com/Rodpad/SW2Transfer
-file	21380645	7738e3263b0396a182c9088d0ff4531702019d3c887d81a5e245b39c323e3854	launcher.nro
-github	https://github.com/Rodpad/SW2Transfer/releases/download/v2.0.2/sw2transfer.nro
 app	eden	nro	0.7.0	Eden (Switch 2 PoC)	Olmectron / Eden contributors	Emulators	Experimental Switch 1 emulator running on Switch 2 under kaiHEN. Supply your own games and keys in /switch/eden/.local/share/eden/keys/. Expect crashes, stutter and missing graphics; one player, no touch or guest networking. No games, keys or firmware are included.
 repository	https://github.com/Olmectron/eden-switch2-poc
 file	42547397	6e690fcf5f6942bf52bbf1d455d344f3c8fd42309dcda9cc11f71bfcc691877c	launcher.nro
@@ -94,6 +90,10 @@ app	kaizhar	nro	2126.2-kaizhar3	Kaizhar	wowilookgood / Azahar team	Emulators	Uno
 repository	https://github.com/wowilookgood/kaizhar
 file	34447882	33ced15bae8b53cfbaaacca011175b3c41863dd8185b12dbab896e6e967cbb31	launcher.nro
 github	https://github.com/wowilookgood/kaizhar/releases/download/2126.2-kaizhar3/kaizhar.nro
+app	sw2transfer	nro	2.0.2	SW2Transfer	Rodpad	Tools	Multi-connection file transfer and file management server for Switch 2. Use the upstream sw2xfer.py client on your PC; see the repository for setup.
+repository	https://github.com/Rodpad/SW2Transfer
+file	21380645	7738e3263b0396a182c9088d0ff4531702019d3c887d81a5e245b39c323e3854	launcher.nro
+github	https://github.com/Rodpad/SW2Transfer/releases/download/v2.0.2/sw2transfer.nro
 app	super-moonlight-nx2	nro	1.0.0	Super Moonlight NX2	davidkalil10 / Azkali	Media	Stream PC games from Sunshine over LAN or the built-in Tailscale tunnel. Requires a Sunshine host and kaiHEN 20261114c or newer. Select H.264 in Settings before streaming; the release notes report an AV1 startup issue.
 repository	https://github.com/davidkalil10/super-moonlight-nx2
 file	13822737	732efef01dae852adfffe2dfee9f027deaa38f2a3167501b1ca53654aef98328	launcher.nro
@@ -166,10 +166,6 @@ app	green-nx	nro	1.0.31pre1-switch2	Green-NX	davidkalil10 / atjike	Media	Cloud g
 repository	https://github.com/davidkalil10/green-nx_switch-2
 file	22575167	11bea13202099c530f1b4e7bc9a58300430e2de4e6b3d213af460639fe51d9c4	launcher.nro
 github	https://github.com/davidkalil10/green-nx_switch-2/releases/download/v1.0.31pre1-switch2/green-nx-switch2.nro
-app	kaireader	nro	1.3.0	KaiReader	mizuiroame	Media	Read DRM-free EPUB, PDF and comics from the SD card, network folders or an OPDS book server. Also supports RSS and Atom feeds.
-repository	https://github.com/mizuiroame/kaireader
-file	27298530	5cfe652f4a3e56e41814ffe177411cb98046c92f94953a170a45c68c6dd0987b	launcher.nro
-github	https://github.com/mizuiroame/kaireader/releases/download/v1.3.0/KaiReader.nro
 app	mgba	nro	1.0.0	mGBA	jackspence7 / mGBA team	Emulators	Native mGBA port for Switch 2 homebrew. Play your own GBA games with sound, save states and screen modes. GB/GBC support is present but was not tested by the port author.
 repository	https://github.com/jackspence7/GBA-kaiHEN
 file	18192371	d36444da81498d6cae058745117f659a3cfb3d2fffb609bfbcf05a4a98c820ae	launcher.nro
@@ -190,10 +186,18 @@ app	kailocale	nro	0.1.1	KaiLocale	thedavidweng	Tools	Change the Switch 2 system 
 repository	https://github.com/thedavidweng/kailocale
 file	2938427	5d1c92bed97978d747e80b3f3714b8788e3fbc5333bcbb174d0dd5b2a0f93983	launcher.nro
 github	https://github.com/thedavidweng/kailocale/releases/download/v0.1.1/KaiLocale.nro
+app	kaireader	nro	1.3.0	KaiReader	mizuiroame	Media	Read DRM-free EPUB, PDF and comics from the SD card, network folders or an OPDS book server. Also supports RSS and Atom feeds.
+repository	https://github.com/mizuiroame/kaireader
+file	27298530	5cfe652f4a3e56e41814ffe177411cb98046c92f94953a170a45c68c6dd0987b	launcher.nro
+github	https://github.com/mizuiroame/kaireader/releases/download/v1.3.0/KaiReader.nro
 app	openrct2	nro	1.0-ounce	OpenRCT2	souldbminerr / OpenRCT2 team	Games	Switch 2 port of OpenRCT2 with mouse and gamepad controls. Requires your own RollerCoaster Tycoon data in /switch/openrct2/rct2/ (or rct1/ for RCT1). The download contains the engine, not the original game.
 repository	https://github.com/souldbminerr/OpenRCT2-Switch
 file	34373336	9c129e383c5f48186ca46a10e7ed1c221e4057b8e4943bff01a8a2d18a7782f4	launcher.nro
 github	https://github.com/souldbminerr/OpenRCT2-Switch/releases/download/v1.0-ounce/openrct2.nro
+app	ouncesx2	nro	1.1	OunceSX2	nyathea / ARMSX2 contributors	Emulators	PlayStation 2 emulator for Switch 2 under kaiHEN, based on ARMSX2 and PCSX2. Supply your own BIOS and game dumps. This is the OunceSX2 release from nyathea.
+repository	https://github.com/nyathea/OunceSX2
+file	43124194	5365cdec6953b6ae95b9ff083a97fbb71fb3ba11ad2287b155fe413a726b2f2f	launcher.nro
+github	https://github.com/nyathea/OunceSX2/releases/download/1.1/OunceSX2.nro
 app	stremnx2	nro	0.3.2	StremNX2	davidkalil10 / denpingus	Media	Unofficial Stremio client using the dedicated Switch 2 build. Requires your own configured add-ons and network access. Launch with full application memory; see the repository for setup.
 repository	https://github.com/davidkalil10/StremNX2
 file	41582595	f333ee836ba596e8fa596eaa854e09c0b00efdc859f14604394c7adeb5d47fd7	launcher.nro
@@ -214,10 +218,6 @@ app	ounce-donut	nro	1.0	Ounce Donut	Rix565	Games	A small animated ASCII donut de
 repository	https://github.com/Rix565/ouncedonut
 file	24994521	8f8c1cd79a2b21f0d57ae349b971bd35ebee8cf15400da62fe22208e8f07882f	launcher.nro
 github	https://github.com/Rix565/ouncedonut/releases/download/v1.0/Donut.nro
-app	ouncesx2	nro	1.1	OunceSX2	nyathea / ARMSX2 contributors	Emulators	PlayStation 2 emulator for Switch 2 under kaiHEN, based on ARMSX2 and PCSX2. Supply your own BIOS and game dumps. This is the OunceSX2 release from nyathea.
-repository	https://github.com/nyathea/OunceSX2
-file	43124194	5365cdec6953b6ae95b9ff083a97fbb71fb3ba11ad2287b155fe413a726b2f2f	launcher.nro
-github	https://github.com/nyathea/OunceSX2/releases/download/1.1/OunceSX2.nro
 app	ppsspp-davidkalil	nro	1.1.9	PPSSPP (davidkalil10)	davidkalil10 / PPSSPP contributors	Emulators	PSP emulator port for Switch 2 with Vulkan and kaiHEN JIT. Supply your own games and launch with full application memory. This is davidkalil10's fork; the separate XITRIX fork adds experimental GameShare. Optional frame generation needs your own Lossless.dll.
 repository	https://github.com/davidkalil10/ppsspp-nx2
 file	67165694	5ada96c313055aa56391c0468efc72ea46a33944dea8436e420318b33a45948f	launcher.nro
@@ -270,10 +270,10 @@ app	buttonbreak-switch2	nro	1.0	Button Break	StrongEnough295	Games	Switch 2 port
 repository	https://github.com/StrongEnough295/ButtonBreakSwitch2
 file	525828	9b294f303d44dc0e5c71f18087609e1be9e6cf8897bc1366ba785c31743c2947	launcher.nro
 github	https://github.com/StrongEnough295/ButtonBreakSwitch2/releases/download/v1.0/ButtonBreakSwitch2.nro
-app	kaicards	nro	1.0.0	KaiCards	mizuiroame	Tools	Study your own Anki deck exports on Switch 2. Supports FSRS and SM-2 scheduling, cloze cards, images and audio.
+app	kaicards	nro	1.1.0	KaiCards	mizuiroame	Tools	Study your own Anki deck exports on Switch 2. Supports FSRS and SM-2 scheduling, cloze cards, images and audio.
 repository	https://github.com/mizuiroame/kaicards
-file	26033018	58085462d02e590d9c28baea1cf4b455485d990576cbe128107da2fd506887a6	launcher.nro
-github	https://github.com/mizuiroame/kaicards/releases/download/v1.0.0/KaiCards.nro
+file	26917754	89ed23b186bd8491db8f5ad4f8bd97f40fc58f360a11b7487ea7e01df81fe50a	launcher.nro
+github	https://github.com/mizuiroame/kaicards/releases/download/v1.1.0/KaiCards.nro
 app	netsurf	nro	3.12-switch2	NetSurf	davidkalil10 / NetSurf contributors	Tools	NetSurf web browser port for Switch 2. Includes JavaScript and audio support. The developer recommends launching it in title mode for full memory.
 repository	https://github.com/davidkalil10/netsurf-switch2
 file	43937762	251fd5337a45e86e0af63e89a3633964a78e7b1bb06ecc17560d9f009079b13c	launcher.nro
