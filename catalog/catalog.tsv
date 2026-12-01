@@ -54,22 +54,22 @@ app	game-vault	nro	0.4.5	Game Vault	flex36ty / Game Vault contributors	Tools	Gam
 repository	https://github.com/flex36ty/switch2-gamevault
 file	2289863	d52106c5881a298ad72c2a8e5b62d7a0259204d19d3a8ddcaceedb58c66f2f43	launcher.nro
 github	https://github.com/flex36ty/switch2-gamevault/releases/download/v0.4.5/game-vault-v045.nro
-app	cheeky-nands	nro	0.1	Cheeky NANDs	s8n	Tools	Back up storage partitions from your Switch 2. Check the upstream guide for storage requirements and supported backup destinations.
+app	cheeky-nands	nro	0.2	Cheeky NANDs	s8n	Tools	Back up storage partitions from your Switch 2. Check the upstream guide for storage requirements and supported backup destinations.
 repository	https://github.com/s8n/cheeky-nands
-file	448709	1773c88cfb1d7ca7b9b1019eb32dd876f3e99aa0577fbee459e5dd2677523bb7	launcher.nro
-github	https://github.com/s8n/cheeky-nands/releases/download/v0.1/cheeky-nands-switch2.nro
+file	465093	2678c16289142725fbe35cb6420227fca56d9917a1d819ab93e22927b5ae9587	launcher.nro
+github	https://github.com/s8n/cheeky-nands/releases/download/v0.2/cheeky-nands-switch2.nro
 app	nx-torrent-player	nro	0.6.0	NX Torrent Player	shodowlo	Media	Native media player for Switch 2 with Stremio-style streaming features. This entry uses the dedicated NX2 binary; an internet connection and upstream setup may be required.
 repository	https://github.com/shodowlo/NX-torrent-player
 file	43724259	88ebc6e64373d5017d2f29ae04b44caca1dd8fbebe0fb7c0b806769735c9456c	launcher.nro
 github	https://github.com/shodowlo/NX-torrent-player/releases/download/v0.6.0/NX2-torrent-player.nro
-app	n-launcher	nro	0.0.25	N Launcher	davidkalil10	Tools	Prepare and launch your own Switch 2 game backups in NUP format. Switch 1 backup support is experimental. Requires a compatible kaiHEN runtime and the setup described by the developer.
-repository	https://github.com/davidkalil10/n-launcher
-file	20378823	b87ab8edf280c4df8e0e42384abb21fb44d0b8e67d8fce75fa3215ac645c5282	launcher.nro
-github	https://github.com/davidkalil10/n-launcher/releases/download/v0.0.25/n-launcher.nro
 app	kaidump	nro	1.1.1	KaiDump	BlafKing	Tools	Export your installed games, updates, DLC, ExeFS and RomFS to SD, FTP or USB. Requires kaiHEN 20261117b or newer and sufficient storage. Experimental; read the repository requirements before use.
 repository	https://github.com/BlafKing/KaiDump
 file	19840553	262a9d38cf2ac8ffc7e4ac79058685c9875fc46223d3a87e31ca4fba832036b0	launcher.nro
 github	https://github.com/BlafKing/KaiDump/releases/download/1.1.1/KaiDump.nro
+app	n-launcher	nro	0.0.28	N Launcher	davidkalil10	Tools	Prepare and launch your own Switch 2 game backups in NUP format. Switch 1 backup support is experimental. Requires a compatible kaiHEN runtime and the setup described by the developer.
+repository	https://github.com/davidkalil10/n-launcher
+file	20387015	f055c92b8990ba6664d83911704097491b253f4907070dbd5ed7c8b1a2b6c8c9	launcher.nro
+github	https://github.com/davidkalil10/n-launcher/releases/download/v0.0.28/n-launcher.nro
 app	brewstore	nro	1.3.1	Brewstore	HerXayah	Tools	Homebrew catalog and downloader for Switch 2. Requires the upstream hbmenu/brewloader setup. This download installs brewstore.nro only; follow the repository instructions for the remaining setup.
 repository	https://github.com/HerXayah/brewstore
 file	967718	475481a2b2c938456d193e5233d41afe955f901c62912948ca5523530d1da963	launcher.nro
@@ -118,6 +118,10 @@ app	kaitube	nro	0.0.2-beta	KaiTube	Sank-kab	Media	Experimental native YouTube cl
 repository	https://github.com/Sank-kab/KaiTube
 file	47938914	6c6b57dbf16629d864135761f31c9f4410fdef9ffd66db7ff0af47a08e2c5c6a	launcher.nro
 github	https://github.com/Sank-kab/KaiTube/releases/download/v0.0.2-beta/KaiTube-beta0.0.2.nro
+app	jksv-ns2	nro	1.0.2	JKSV-NS2	Aster145 / J-D-K (JK)	Tools	Save manager port for Switch 2 under kaiHEN. Back up and restore saves; backups are stored in /JKSV/. Close games before restoring. The interface defaults to Simplified Chinese; English and Japanese are available in Settings after restarting.
+repository	https://github.com/Aster145/JKSV-NS2
+file	20666727	0ecc78915df63cefba0229102e7b378d1fefcbcfe424345125e2998553ca317c	launcher.nro
+github	https://github.com/Aster145/JKSV-NS2/releases/download/v1.0.2/JKSV-NS2-1.0.2.nro
 app	kaiplayer	nro	1.8.0	KaiPlayer	mizuiroame	Media	Play music from your SD card, SMB or WebDAV folders, or a Navidrome/Subsonic server. Includes playlists, an equalizer, lyrics and support for FLAC, ALAC, Opus and DSD.
 repository	https://github.com/mizuiroame/kaiplayer
 file	20901681	9e87e62212377ac8bd2ff713ba58b217140ccb015beeb476648a1cba7e96c88c	launcher.nro
@@ -130,10 +134,6 @@ app	toronja	nro	0.9.37	Toronja (Switch 2)	Olmectron / Azahar and Dekopon contrib
 repository	https://github.com/Olmectron/toronja
 file	33451020	8bf2a11853dfa1dcad1f5afe7c13f6f7fb375470283aac9339f4117273283b05	launcher.nro
 github	https://github.com/Olmectron/toronja/releases/download/v0.9.37/toronja-switch2.nro
-app	jksv-ns2	nro	1.0.1	JKSV-NS2	Aster145 / J-D-K (JK)	Tools	Save manager port for Switch 2 under kaiHEN. Back up and restore saves; backups are stored in /JKSV/. Close games before restoring. The interface defaults to Simplified Chinese; English and Japanese are available in Settings after restarting.
-repository	https://github.com/Aster145/JKSV-NS2
-file	20665223	9eed4183f372292bf706ef6b3e2ef4ef508d27cc4d38416f6b8e9645af86d727	launcher.nro
-github	https://github.com/Aster145/JKSV-NS2/releases/download/v1.0.1/JKSV-NS2-1.0.1.nro
 app	kaivideo	nro	1.18.0	KaiVideo	mizuiroame	Media	Play videos from the SD card, network folders or your own Jellyfin, Emby or Plex server. Supports hardware decoding, subtitles, offline downloads, Live TV and Jellyfin DVR.
 repository	https://github.com/mizuiroame/kaivideo
 file	29192236	7a94072ad17215197650d9e4aae8f4827443ae0bcf79943e9072aaaf870ac540	launcher.nro
@@ -210,6 +210,10 @@ app	switch2now	nro	1.3.0	Switch2NOW	davidkalil10 / Blade-Punisher	Media	Native G
 repository	https://github.com/davidkalil10/Switch2NOW
 file	47569574	2591acba44f99645a9b1de80eac8aef7ae7a8d70083492fd0a4014b8ef38eeb3	launcher.nro
 github	https://github.com/davidkalil10/Switch2NOW/releases/download/v1.3.0/SwitchNOW-switch2.nro
+app	abreloaded	nro	1.0.2	Angry Birds Reloaded wrapper	githubuser77777 / aks796	Games	Native Android compatibility wrapper for Angry Birds Reloaded 2.2.16218. Requires your own APK libraries, assets and cursor images in /switch/abreloaded, plus kaiHEN ldr:ro support. This download installs only the wrapper; follow the repository setup guide.
+repository	https://github.com/githubuser77777/abreloaded_nx2
+file	18048453	9f276f2ab731a15db118ffd46d79b1086dd4f1dd7376ddabc95df1e4ee63e482	launcher.nro
+github	https://github.com/githubuser77777/abreloaded_nx2/releases/download/1.0.2/abreloaded_nx.nro
 app	nces	nro	release	Nic Cage Eats Stuff	PennyLoafer / Cart1416	Games	Switch 2 port of Nic Cage Eats Stuff. A small arcade homebrew game published as a standalone NRO.
 repository	https://github.com/PennyLoafer5/nces-switch2
 file	22086845	92325e17e71faa6d8f74a9e941c0b82b19118b31d0024c2131ebd3ec6b8fa384	launcher.nro
@@ -230,10 +234,6 @@ app	switch2iptv	nro	1.0.8	Switch2 IPTV	davidkalil10	Media	Watch TV from your own
 repository	https://github.com/davidkalil10/switch2iptv
 file	47106853	70b76e5a8f8c9df425936c5a8d3d6b9ade049863398b5fd2ac2d52810957074b	launcher.nro
 github	https://github.com/davidkalil10/switch2iptv/releases/download/v1.0.8/IptvPlayerSwitch-switch2.nro
-app	abreloaded	nro	1.0.2	Angry Birds Reloaded wrapper	githubuser77777 / aks796	Games	Native Android compatibility wrapper for Angry Birds Reloaded 2.2.16218. Requires your own APK libraries, assets and cursor images in /switch/abreloaded, plus kaiHEN ldr:ro support. This download installs only the wrapper; follow the repository setup guide.
-repository	https://github.com/githubuser77777/abreloaded_nx2
-file	18048453	9f276f2ab731a15db118ffd46d79b1086dd4f1dd7376ddabc95df1e4ee63e482	launcher.nro
-github	https://github.com/githubuser77777/abreloaded_nx2/releases/download/1.0.2/abreloaded_nx.nro
 app	chocolate-doom	nro	20261114	Chocolate Doom	kurumuz / Chocolate Doom contributors	Games	Play classic Doom with the Chocolate Doom engine on Switch 2. Put your own Doom IWAD and the configuration files from the release next to the installed NRO.
 repository	https://github.com/kurumuz/chocolate-doom-nx
 file	19391430	fead81ce9a3c6303f874453c6e402a62a350c9b42a9b5a3384b3fbfb56310108	launcher.nro
@@ -270,10 +270,10 @@ app	buttonbreak-switch2	nro	1.0	Button Break	StrongEnough295	Games	Switch 2 port
 repository	https://github.com/StrongEnough295/ButtonBreakSwitch2
 file	525828	9b294f303d44dc0e5c71f18087609e1be9e6cf8897bc1366ba785c31743c2947	launcher.nro
 github	https://github.com/StrongEnough295/ButtonBreakSwitch2/releases/download/v1.0/ButtonBreakSwitch2.nro
-app	kaicards	nro	1.1.0	KaiCards	mizuiroame	Tools	Study your own Anki deck exports on Switch 2. Supports FSRS and SM-2 scheduling, cloze cards, images and audio.
+app	kaicards	nro	1.2.1	KaiCards	mizuiroame	Tools	Study your own Anki deck exports on Switch 2. Supports FSRS and SM-2 scheduling, cloze cards, images and audio.
 repository	https://github.com/mizuiroame/kaicards
-file	26917754	89ed23b186bd8491db8f5ad4f8bd97f40fc58f360a11b7487ea7e01df81fe50a	launcher.nro
-github	https://github.com/mizuiroame/kaicards/releases/download/v1.1.0/KaiCards.nro
+file	26946426	0026a5029a2d5aa7b0870b9896b532326a88c6d2beafa7bc1654873b4e7c0c1a	launcher.nro
+github	https://github.com/mizuiroame/kaicards/releases/download/v1.2.1/KaiCards.nro
 app	netsurf	nro	3.12-switch2	NetSurf	davidkalil10 / NetSurf contributors	Tools	NetSurf web browser port for Switch 2. Includes JavaScript and audio support. The developer recommends launching it in title mode for full memory.
 repository	https://github.com/davidkalil10/netsurf-switch2
 file	43937762	251fd5337a45e86e0af63e89a3633964a78e7b1bb06ecc17560d9f009079b13c	launcher.nro
