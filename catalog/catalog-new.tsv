@@ -87,3 +87,7 @@ app	eden	REPLACE	0.7.0	Eden (Switch 2 PoC)	Olmectron / Eden contributors	Emulato
 repository	https://github.com/Olmectron/eden-switch2-poc
 file	42547397	6e690fcf5f6942bf52bbf1d455d344f3c8fd42309dcda9cc11f71bfcc691877c	launcher.nro
 github	https://github.com/Olmectron/eden-switch2-poc/releases/download/v0.7.0/eden.nro
+app	kaizhar	REPLACE	2126.2-kaizhar3	2126.2-kaizhar3	Kaizhar	wowilookgood / Azahar team	Emulators	Unofficial Azahar 3DS emulator for Switch 2 with Vulkan, JIT and several screen layouts. Put your own decrypted games in /switch/Kaizhar/roms. First launches compile shaders; encrypted CIA files are refused.
+repository	https://github.com/wowilookgood/kaizhar
+file	34447882	33ced15bae8b53cfbaaacca011175b3c41863dd8185b12dbab896e6e967cbb31	launcher.nro
+github	https://github.com/wowilookgood/kaizhar/releases/download/2126.2-kaizhar3/kaizhar.nro
