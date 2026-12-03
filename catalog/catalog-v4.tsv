@@ -33,6 +33,10 @@ app	iztwins2	nro	0.11.0	IZtwiNS2	IZMYSH	Media	Twitch client for Switch 2. Browse
 repository	https://github.com/byizmysh/IZtwiNS2
 file	65255242	57f64a054b4e6418d3ae394c65b6879e8cbc8a5166c92a9729c93d4ba8c2e767	launcher.nro
 github	https://github.com/byizmysh/IZtwiNS2/releases/download/v0.11.0/IZtwiNS2-0.11.0.nro
+app	izdoom	nro	0.2.0	IZDOOM	IZMYSH	Games	Play all nine maps of the original DOOM shareware episode with sound effects and OPL music. Cheese installs the standalone NRO on IZ2S and kaiHEN. The repository also offers an IZA package for the IZ2S desktop App library.
+repository	https://github.com/byizmysh/IZDOOM
+file	37316157	c5daaeb73900dcef2ed0dc0f7750b22a917d5ad784e325e9de7934719ae8c156	launcher.nro
+github	https://github.com/byizmysh/IZDOOM/releases/download/v0.2.0/izdoom.nro
 app	cemu-nx	nro	1.3.4	Cemu (NaGaa95)	NaGaa95	Emulators	Wii U emulator maintained by NaGaa95. This is the native Switch 2 build. Supply your own Wii U games.
 repository	https://github.com/NaGaa95/Cemu-nx
 file	152555894	d7bb6842506fab22b5ab7e973b2b7ed3fce4834d05dea9c1684f42541672ed12	launcher.nro
