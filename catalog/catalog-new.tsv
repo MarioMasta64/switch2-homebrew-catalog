@@ -103,3 +103,7 @@ app	checkpoint	REPLACE	5.3.0-switch2-2	Checkpoint	FlagBrew / wowilookgood	Tools	
 repository	https://github.com/wowilookgood/Checkpoint
 file	21362261	febbf4b7db74664a63b99ceafc900f1b419ab61c58652ca1a2ce6f63df860dfe	launcher.nro
 github	https://github.com/wowilookgood/Checkpoint/releases/download/v5.3.0-switch2-2/Checkpoint-hen.nro
+app	ouncemtp	REPLACE	1.0.0	OunceMTP	venustrikes	Tools	USB MTP file transfer between a PC and the Switch 2 SD card. Connect a USB data cable and use an MTP-capable file manager on the PC. No network connection is required.
+repository	https://github.com/venustrikes/ouncemtp
+file	485320	7b4ffab4396f6d94f9832f8301ccf3dff5fdf20ae3f8c0ff6e91a04a58acab17	launcher.nro
+github	https://github.com/venustrikes/ouncemtp/releases/download/v1.0.0/ouncemtp.nro
