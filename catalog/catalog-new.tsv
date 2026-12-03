@@ -39,3 +39,7 @@ app	vita3k-nx2	REPLACE	1.4.3	Vita3K-nx2	NaGaa95 / Vita3K contributors	Emulators	
 repository	https://github.com/NaGaa95/Vita3K-nx
 file	81120144	e292bf3819a697d339583c8a035208cb1403b2dad5b87687b7aa3427288cbea1	launcher.nro
 github	https://github.com/NaGaa95/Vita3K-nx/releases/download/1.4.3/Vita3K-NX2.nro
+app	chromium-nx	REPLACE	0.2.0	Chromium NX (Switch 2)	shodowlo	Tools	Chromium browser for Switch 2 under kaiHEN. The first launch downloads a Chromium image of about 411 MiB. If it fails to start after installing through Cheese, use the manual path /switch/chromium-nx/chromium-nx2.nro.
+repository	https://github.com/shodowlo/chromium-nx
+file	39704030	68652106987d72abd3423b43fff5e4d5f1499ff167e8197c178559e49f0aeab2	launcher.nro
+github	https://github.com/shodowlo/chromium-nx/releases/download/v0.2.0/chromium-nx2.nro
