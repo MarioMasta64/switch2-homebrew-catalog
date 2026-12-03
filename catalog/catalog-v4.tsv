@@ -31,7 +31,7 @@ app	cemu-nx	nro	1.3.4	Cemu (NaGaa95)	NaGaa95	Emulators	Wii U emulator maintained
 repository	https://github.com/NaGaa95/Cemu-nx
 file	152555894	d7bb6842506fab22b5ab7e973b2b7ed3fce4834d05dea9c1684f42541672ed12	launcher.nro
 github	https://github.com/NaGaa95/Cemu-nx/releases/download/1.3.4/cemu-nx2.nro
-app	dolphin-nx	nro	1.2.3	Dolphin	NaGaa95 / Dolphin team	Emulators	GameCube and Wii emulator for Switch 2 with Vulkan, OpenGL, Drako3D and GameShare. Supports Joy-Con mouse input. Supply your own games.
+app	dolphin	nro	1.2.3	MISSING	MISSING
 repository	https://github.com/NaGaa95/dolphin-nx
 file	92144300	c90089f92356a2ee6d923a1a7721c4999dd9595cd26f2900d671a0dd2453c1f3	launcher.nro
 github	https://github.com/NaGaa95/dolphin-nx/releases/download/1.2.3/dolphin-nx2.nro
