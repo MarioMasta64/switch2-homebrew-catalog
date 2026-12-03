@@ -30,4 +30,6 @@ In Cheese 0.8.7, open **Catalogs → Add URL**. In 0.8.1, use **Settings → Cat
 
 Cheese downloads applications from tagged releases in their developers' repositories. The catalog updater checks GitHub hourly. It prefers a standalone Switch 2 NRO. When the Switch 2 build is only available as a ZIP, the feed records the size and SHA-256 of both the archive and the NRO inside. Cheese installs the executable and its accompanying resources in the app folder. For apps that look for resources at a fixed path under `/switch/`, use the NRO edition of Cheese in kaiHEN. Packages that require files outside the app folder need a different installation layout.
 
+IZDOOM appears once in the IZSTORE4 catalog. Cheese installs the [standalone NRO](https://github.com/byizmysh/IZDOOM/releases/latest/download/izdoom.nro) on IZ2S and kaiHEN. For the IZ2S desktop App library, import the [IZA package](https://github.com/byizmysh/IZDOOM/releases/latest/download/izdoom.iza), which contains the same executable.
+
 All three feeds share the thumbnails in `catalog/artwork.bin`.
