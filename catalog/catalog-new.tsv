@@ -7,3 +7,27 @@ app	blitbun	REPLACE	1.15.8	BlitBun	IZMYSH	Tools	Stream PC video and audio to Swi
 repository	https://github.com/byizmysh/BlitBun
 file	516376	d9457fe53d4b32456a20d6d418c9bf5300acaa3418e860175cc8f9db7199cbb3	launcher.iza
 github	https://github.com/byizmysh/BlitBun/releases/download/v1.15.8/blitbun-1.15.8.iza
+app	iz2s-cheese	REPLACE	0.9.0	IZ2S Cheese	IZMYSH	Tools	Browse and install Switch 2 homebrew.
+repository	https://github.com/byizmysh/iz2s-cheese
+file	351056	cd8d73cca9842a90ad72116593ac63e7c382f6d1a842901608130f1f309284ab	launcher.iza
+github	https://github.com/byizmysh/iz2s-cheese/releases/download/v0.9.0/iz2s-cheese.iza
+app	iz2s-cheese	REPLACE	0.9.0	IZ2S Cheese	IZMYSH	Tools	Browse and install Switch 2 homebrew.
+repository	https://github.com/byizmysh/iz2s-cheese
+file	2102019	dde6b2dcad10f27ffd28b0f99f0c58c88bb82a0995b31612cdacd7f79fc0e3d7	launcher.nro
+github	https://github.com/byizmysh/iz2s-cheese/releases/download/v0.9.0/iz2s-cheese.nro
+app	nup-library	REPLACE	0.5	NX2 BreRun	IZMYSH / nx2-relink contributors	Emulators	Browse and launch compatible Nintendo Switch 2 game backups in NUP format from the SD card. Use dumps of games you own.
+repository	https://github.com/byizmysh/nx2-brewrun
+file	31866796	f172cfdab3375754696628400785e1ca730ad7dae7aeba9bfe907e204b5cf3c4	launcher.nro
+github	https://github.com/byizmysh/nx2-brewrun/releases/download/v0.5/nup-library.nro
+app	iztwins2	REPLACE	0.11.0	IZtwiNS2	IZMYSH	Media	Twitch client for Switch 2. Browse live streams, videos and clips with controller or touch navigation. Includes quality selection, subtitles and live chat.
+repository	https://github.com/byizmysh/IZtwiNS2
+file	65255242	57f64a054b4e6418d3ae394c65b6879e8cbc8a5166c92a9729c93d4ba8c2e767	launcher.nro
+github	https://github.com/byizmysh/IZtwiNS2/releases/download/v0.11.0/IZtwiNS2-0.11.0.nro
+app	izdoom	REPLACE	0.2.0	IZDOOM	IZMYSH	Games	Play all nine maps of the original DOOM shareware episode with sound effects and OPL music. Cheese installs the standalone NRO on IZ2S and kaiHEN. The repository also offers an IZA package for the IZ2S desktop App library.
+repository	https://github.com/byizmysh/IZDOOM
+file	37316157	c5daaeb73900dcef2ed0dc0f7750b22a917d5ad784e325e9de7934719ae8c156	launcher.nro
+github	https://github.com/byizmysh/IZDOOM/releases/download/v0.2.0/izdoom.nro
+app	cemu-nx	REPLACE	1.3.4	Cemu (NaGaa95)	NaGaa95	Emulators	Wii U emulator maintained by NaGaa95. This is the native Switch 2 build. Supply your own Wii U games.
+repository	https://github.com/NaGaa95/Cemu-nx
+file	152555894	d7bb6842506fab22b5ab7e973b2b7ed3fce4834d05dea9c1684f42541672ed12	launcher.nro
+github	https://github.com/NaGaa95/Cemu-nx/releases/download/1.3.4/cemu-nx2.nro
