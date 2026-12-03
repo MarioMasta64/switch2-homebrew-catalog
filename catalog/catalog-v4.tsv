@@ -75,3 +75,7 @@ app	sw2nes	nro	2.17.0	SW2NES	Rodpad	Emulators	Play your local NES and Famicom ga
 repository	https://github.com/Rodpad/SW2NES
 file	23378150	093acc7d96bb1fb9b477fca8fdd1ba69afa116ecde18e793afe371eb7b91e456	launcher.nro
 github	https://github.com/Rodpad/SW2NES/releases/download/v2.17.0/sw2nes.nro
+app	ppsspp-xitrix	nro	0.1.0	PPSSPP (XITRIX GameShare)	XITRIX / PPSSPP contributors	Emulators	Separate PPSSPP port for Switch 2 under kaiHEN. Includes experimental GameShare for local multiplayer with a second, unmodified Switch. Supply your own PSP games; see upstream for supported GameShare setup. This is distinct from davidkalil10's fork.
+repository	https://github.com/XITRIX/ppsspp-nx2
+file	66816508	9351dbb8cc4950c204d8ddf9d962fdaab05e6ed28e2ace754d3a25d79afdaff3	launcher.nro
+github	https://github.com/XITRIX/ppsspp-nx2/releases/download/v0.1.0/PPSSPP-NX2.nro
