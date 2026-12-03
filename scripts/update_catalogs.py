@@ -1,4 +1,4 @@
-"""Refresh the two Cheese catalogs from verified GitHub release files."""
+"""Refresh the Cheese catalogs from verified GitHub release files."""
 
 import argparse
 from dataclasses import dataclass
@@ -11,14 +11,17 @@ import os
 from pathlib import Path
 import re
 from struct import unpack_from
-from tempfile import TemporaryDirectory
+from tempfile import TemporaryDirectory, TemporaryFile
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
+from zipfile import BadZipFile, ZipFile, ZIP_DEFLATED, ZIP_STORED
+from zlib import error as ZlibError
 
 
-CATALOGS = {"catalog.tsv": "IZSTORE2", "catalog-new.tsv": "IZSTORE3"}
+CATALOGS = {"catalog.tsv": "IZSTORE2", "catalog-new.tsv": "IZSTORE3", "catalog-v4.tsv": "IZSTORE4"}
 CATALOG_DIR = Path(__file__).resolve().parent.parent / "catalog"
 MAX_FILE_BYTES = 128 * 1024 * 1024
+ZIP_FEED_LIMIT = 512 * 1024 * 1024
 SLUG = r"[A-Za-z0-9_-][A-Za-z0-9._-]*"
 RELEASE_URL = re.compile(
     rf"https://github\.com/({SLUG}/{SLUG})/releases/download/({SLUG})/({SLUG})"
@@ -38,6 +41,10 @@ VERSIONED_FILENAMES = {
     "iztwins2": "IZtwiNS2-{version}.nro",
     "izps2": "izps2-launcher-{version}.iza",
     "jksv-ns2": "JKSV-NS2-{version}.nro",
+    "ounsu": "ounsu-{version}.zip",
+    "sdbench": "sdbench-nx2-{version}.zip",
+    "scummvm": "scummvm-s2-{version}-default-engines.zip",
+    "uzdoom-nx2": "UZDoom-NX2-{version}.zip",
     "nxengine-evo": "Ounce-NXEngine-Evo-{core}.nro",
     "switch2homebrew-store": "Switch2Homebrew-Store-v{version}.nro",
     "vacootube": "vacootube-{version}.iza",
@@ -87,8 +94,10 @@ def load_catalog(path, header):
         if len(app) != 8 or app[0] != "app" or not re.fullmatch(r"[a-z0-9_-]{1,47}", app[1]):
             raise ValueError(f"{path.name}:{cursor + 1}: invalid app row")
         app_id, kind = app[1:3]
-        key = (app_id, kind) if header == "IZSTORE3" else app_id
-        if kind not in {"iza", "nro"} or key in seen:
+        # Publisher emits one NRO distribution per app in each release.
+        key = (app_id, "nro" if kind == "nro-zip" else kind) if header != "IZSTORE2" else app_id
+        kinds = {"iza", "nro", "nro-zip"} if header == "IZSTORE4" else {"iza", "nro"}
+        if kind not in kinds or key in seen:
             raise ValueError(f"{path.name}:{cursor + 1}: invalid or duplicate build")
         seen.add(key)
         cursor += 1
@@ -98,6 +107,11 @@ def load_catalog(path, header):
             cursor += 1
         files = []
         while cursor < len(lines) and lines[cursor].startswith("file\t"):
+            files.append(lines[cursor])
+            cursor += 1
+        if kind == "nro-zip":
+            if len(files) != 1 or cursor == len(lines) or not lines[cursor].startswith("zip\t"):
+                raise ValueError(f"{path.name}: incomplete ZIP metadata for {app_id}")
             files.append(lines[cursor])
             cursor += 1
         if not files or cursor == len(lines) or not lines[cursor].startswith("github\t"):
@@ -215,7 +229,7 @@ def sort_by_stars(builds):
     return sorted(builds, key=lambda build: rank[build.app[1]])
 
 
-def release_asset(raw, project, tag):
+def release_asset(raw, project, tag, limit=MAX_FILE_BYTES):
     name = raw["name"]
     size = raw.get("size")
     digest = raw.get("digest") or ""
@@ -224,7 +238,7 @@ def release_asset(raw, project, tag):
     if (
         raw.get("state") != "uploaded"
         or type(size) is not int
-        or not 0 < size <= MAX_FILE_BYTES
+        or not 0 < size <= limit
         or not digest.startswith("sha256:")
         or not SHA256.fullmatch(digest[7:])
         or not address
@@ -237,10 +251,12 @@ def release_asset(raw, project, tag):
     return Asset(name, size, digest[7:], url)
 
 
-def verified_header(asset):
+def verified_header(asset, output=None):
     request = Request(asset.url, headers={"User-Agent": USER_AGENT})
     with urlopen(request, timeout=45) as response:
         head = response.read(min(4096, asset.size))
+        if output is not None:
+            output.write(head)
         digest = sha256(head)
         total = len(head)
         while chunk := response.read(1024 * 1024):
@@ -248,6 +264,8 @@ def verified_header(asset):
             if total > asset.size:
                 break
             digest.update(chunk)
+            if output is not None:
+                output.write(chunk)
     if total != asset.size or digest.hexdigest() != asset.digest:
         raise IncompatibleRelease(f"size or SHA-256 mismatch for {asset.name}")
     return head
@@ -265,7 +283,7 @@ def validate_nro(head):
     raise IncompatibleRelease("NRO lacks the Switch 2 platform marker")
 
 
-def iza_companions(head, main, app_id, project, tag, assets):
+def iza_companions(head, main, app_id, project, tag, assets, limit=MAX_FILE_BYTES):
     if len(head) < 512 or head[:8] != b"IZSDAPP1":
         raise IncompatibleRelease("expected a raw IZA launcher")
     version, header_size, size, flags = unpack_from("<4I", head, 8)
@@ -276,7 +294,7 @@ def iza_companions(head, main, app_id, project, tag, assets):
         return []
     count, total = unpack_from("<2I", head, 160)
     companions = sorted(
-        (release_asset(raw, project, tag) for raw in assets if COMPANION.fullmatch(raw["name"])),
+        (release_asset(raw, project, tag, limit) for raw in assets if COMPANION.fullmatch(raw["name"])),
         key=lambda asset: asset.name,
     )
     if (version != 2 or not 0 < count <= 16 or count != len(companions)
@@ -294,16 +312,85 @@ def iza_companions(head, main, app_id, project, tag, assets):
     return companions
 
 
+def zip_rows(asset, preferred_member, app_id):
+    with TemporaryFile() as temp:
+        verified_header(asset, temp)
+        with ZipFile(temp) as archive:
+            entries = archive.infolist()
+            if len(entries) > 32768:
+                raise IncompatibleRelease("ZIP contains too many entries")
+            members = {}
+            for entry in entries:
+                name = entry.filename
+                while name.startswith("./"):
+                    name = name[2:]
+                if entry.is_dir() and name in {"", ".", "./"}:
+                    continue
+                name = name.removesuffix("/")
+                parts = name.split("/")
+                file_type = (entry.external_attr >> 16) & 0o170000
+                if (not name.isascii() or len(name) >= 256 or len(parts) > 24
+                        or any(not part or part.endswith((".", " ")) for part in parts)
+                        or re.search(r'[\\:*?"<>|~\x00-\x1f\x7f]', name)
+                        or re.search(r'(?:^|/)(?:con|aux|prn|nul|com\d|lpt\d)(?=\.|/|$)', name, re.I)
+                        or entry.file_size > ZIP_FEED_LIMIT or entry.flag_bits & 1
+                        or file_type not in {0, 0o040000 if entry.is_dir() else 0o100000}
+                        or entry.compress_type not in {ZIP_STORED, ZIP_DEFLATED}
+                        or name.lower() in members):
+                    raise IncompatibleRelease(f"unsupported ZIP entry: {name}")
+                members[name.lower()] = (name, entry)
+            nros = [(name, entry) for name, entry in members.values()
+                    if name.lower().endswith(".nro") and not entry.is_dir() and not name.startswith("__MACOSX/")]
+            if len(nros) != 1:
+                nros = [pair for pair in nros if pair[0] == preferred_member]
+            if len(nros) != 1:
+                raise IncompatibleRelease("select one Switch 2 NRO inside the ZIP")
+            name, launcher = nros[0]
+            prefix = name[:name.rfind("/") + 1]
+            for path, entry in members.values():
+                leaf = path.rsplit("/", 1)[-1].lower()
+                if (not entry.is_dir() and not path.startswith((prefix, "__MACOSX/"))
+                        and not leaf.startswith(("readme", "license", "copying")) and leaf != ".ds_store"):
+                    raise IncompatibleRelease("ZIP requires files outside the app folder")
+                if path == name or not path.startswith(prefix):
+                    continue
+                relative = path[len(prefix):]
+                top = relative.split("/", 1)[0].lower()
+                if (top.startswith((".izstore", ".izcheese", ".store-")) or
+                        top in {"launcher.iza", "launcher.nro", f"{app_id}.nro"}):
+                    raise IncompatibleRelease("ZIP entry conflicts with the installed launcher or metadata")
+                parent = path
+                while "/" in parent:
+                    parent = parent.rsplit("/", 1)[0]
+                    existing = members.get(parent.lower())
+                    if existing and not existing[1].is_dir():
+                        raise IncompatibleRelease("ZIP file is also used as a directory")
+            with archive.open(launcher) as stream:
+                head = stream.read(4096)
+                validate_nro(head)
+                digest = sha256(head)
+                while chunk := stream.read(1024 * 1024):
+                    digest.update(chunk)
+            return (f"file\t{launcher.file_size}\t{digest.hexdigest()}\tlauncher.nro",
+                    f"zip\t{asset.size}\t{asset.digest}\t{name}")
+
+
 @cache
-def find_update(build):
+def find_update(build, zip_feed=False):
     app_id, kind, current = build.app[1:4]
     address = RELEASE_URL.fullmatch(build.url)
-    if not address or not address[3].lower().endswith(f".{kind}"):
+    extension = "zip" if kind == "nro-zip" else kind
+    if not address or not address[3].lower().endswith(f".{extension}"):
         print(f"Keeping {app_id}/{kind}: unsupported download URL.")
         return build
     project, old_tag, old_name = address.groups()
     release = latest_release(project)
-    if not release or release.get("draft") or release.get("prerelease"):
+    # These Switch 2 ports currently publish their binaries as prereleases.
+    preview_port = zip_feed and project.lower() in {"netfreak25/scummvm-s2", "ac1dburnz/melonds-switch2"}
+    if not release and preview_port:
+        releases = github_api(f"repos/{project}/releases?per_page=10") or []
+        release = next((item for item in releases if not item["draft"]), None)
+    if not release or release.get("draft") or (release.get("prerelease") and not preview_port):
         print(f"Keeping {app_id}/{kind}: no published stable release.")
         return build
     tag = release.get("tag_name") or ""
@@ -318,26 +405,59 @@ def find_update(build):
         return build
     name = filename_for(app_id, old_name, version_of(old_tag), version)
     assets = release["assets"]
-    matches = [asset for asset in assets if asset["name"] == name]
+    new_kind = kind
+    if zip_feed and kind in {"nro", "nro-zip"} and app_id != "iz2s-cheese":
+        candidates = [asset for asset in assets if asset["name"].lower().endswith(".nro")]
+        # GMCA.nro is the first-generation Switch build. The publisher names
+        # the Switch 2 binary GMCA-switch2.nro, including inside the ZIP.
+        if project.lower() == "thcolin/gamepad-media-center-aggregator":
+            candidates = [asset for asset in candidates if asset["name"].lower() != "gmca.nro"]
+        new_kind = "nro" if candidates else "nro-zip"
+        if not candidates:
+            candidates = [asset for asset in assets if asset["name"].lower().endswith(".zip")]
+        matches = [asset for asset in candidates if asset["name"] == name]
+        # An edition continues tracking its specific asset when a release ships
+        # multiple platforms or editions. A missing edition must not silently
+        # turn into another build of the same upstream app.
+        pinned_edition = app_id in {"pkforge", "pkforge-animated", "cemu-nx", "scummvm", "yataidon"}
+        if not matches and (not pinned_edition or new_kind != kind):
+            matches = candidates
+    else:
+        matches = [asset for asset in assets if asset["name"] == name]
     if len(matches) != 1:
         print(f"Keeping {app_id}/{kind}: {tag} does not have a unique {name}.")
         return build
     try:
-        main = release_asset(matches[0], project, tag)
-        launcher = main.row(f"launcher.{kind}")
-        if tag == old_tag and launcher == build.files[0]:
-            return build
-        head = verified_header(main)
-        companions = []
-        if kind == "nro":
-            validate_nro(head)
+        limit = ZIP_FEED_LIMIT if zip_feed else MAX_FILE_BYTES
+        main = release_asset(matches[0], project, tag, limit)
+        if new_kind == "nro-zip":
+            previous = build.files[-1].split("\t") if kind == "nro-zip" else []
+            if (main.url == build.url and len(previous) == 4 and
+                    previous[1:3] == [str(main.size), main.digest]):
+                return build
+            files = zip_rows(main, previous[-1] if previous else None, app_id)
         else:
-            companions = iza_companions(head, main, app_id, project, tag, assets)
-    except (IncompatibleRelease, OSError, HTTPException) as error:
+            launcher = main.row(f"launcher.{new_kind}")
+            if main.url == build.url and launcher == build.files[0]:
+                return build
+            head = verified_header(main)
+            companions = []
+            if new_kind == "nro":
+                validate_nro(head)
+            else:
+                companions = iza_companions(head, main, app_id, project, tag, assets, limit)
+            files = (launcher, *(asset.row(asset.name) for asset in companions))
+    except (IncompatibleRelease, OSError, HTTPException, BadZipFile, EOFError, ZlibError) as error:
         print(f"Keeping {app_id}/{kind}: {error}")
         return build
-    app = (*build.app[:3], version, *build.app[4:])
-    files = (launcher, *(asset.row(asset.name) for asset in companions))
+    if zip_feed and tag == "latest":
+        # Rolling releases reuse the URL. Give each uploaded build a numeric
+        # version so Cheese can put changed packages in its Updates list.
+        stamp = matches[0].get("updated_at", "")
+        match = re.fullmatch(r"(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2}):(\d{2})Z", stamp)
+        if match:
+            version = ".".join(match.groups()[:3]) + "." + "".join(match.groups()[3:])
+    app = (*build.app[:2], new_kind, version, *build.app[4:])
     return Build(app, build.repository, files, main.url)
 
 
@@ -353,7 +473,7 @@ def refresh_catalogs(directory, dry_run, sort_only=False):
             if sort_only or app_id == "moader" or (app_id == "iz2s-cheese" and name == "catalog.tsv"):
                 updated.append(build)
                 continue
-            candidate = find_update(build)
+            candidate = find_update(build, CATALOGS[name] == "IZSTORE4")
             if candidate != build:
                 print(f"{name}: {app_id}/{kind} {version} -> {candidate.app[3]}")
             updated.append(candidate)
@@ -378,7 +498,7 @@ def refresh_catalogs(directory, dry_run, sort_only=False):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--dry-run", action="store_true", help="Check releases without changing either catalog")
+    parser.add_argument("--dry-run", action="store_true", help="Check releases without changing any catalog")
     parser.add_argument("--sort-only", action="store_true", help="Sort the current entries without checking for new releases")
     args = parser.parse_args()
     refresh_catalogs(CATALOG_DIR, args.dry_run, args.sort_only)
