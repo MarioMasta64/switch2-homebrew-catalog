@@ -79,3 +79,7 @@ app	ppsspp-xitrix	REPLACE	0.1.0	PPSSPP (XITRIX GameShare)	XITRIX / PPSSPP contri
 repository	https://github.com/XITRIX/ppsspp-nx2
 file	66816508	9351dbb8cc4950c204d8ddf9d962fdaab05e6ed28e2ace754d3a25d79afdaff3	launcher.nro
 github	https://github.com/XITRIX/ppsspp-nx2/releases/download/v0.1.0/PPSSPP-NX2.nro
+app	sw2transfer	REPLACE	2.0.2	SW2Transfer	Rodpad	Tools	Multi-connection file transfer and file management server for Switch 2. Use the upstream sw2xfer.py client on your PC; see the repository for setup.
+repository	https://github.com/Rodpad/SW2Transfer
+file	21380645	7738e3263b0396a182c9088d0ff4531702019d3c887d81a5e245b39c323e3854	launcher.nro
+github	https://github.com/Rodpad/SW2Transfer/releases/download/v2.0.2/sw2transfer.nro
