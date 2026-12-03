@@ -1,5 +1,5 @@
 IZSTORE4
-app	iz2s-cheese	nro	0.9.0	IZ2S Cheese	IZMYSH	Tools	Browse and install Switch 2 homebrew.
-repository	https://github.com/byizmysh/iz2s-cheese
-file	2102019	dde6b2dcad10f27ffd28b0f99f0c58c88bb82a0995b31612cdacd7f79fc0e3d7	launcher.nro
-github	https://github.com/byizmysh/iz2s-cheese/releases/download/v0.9.0/iz2s-cheese.nro
+app	vacootube	iza	1.5.7	VacooTube	IZMYSH	Media	Watch YouTube on Switch 2 with a TV-style interface. Requires VacooTube on a Linux PC and an active IZ2S connection.
+repository	https://github.com/byizmysh/VacooTube
+file	509940	2291046770bc487b16b20704196de6bb961150c16209132268a7faf9a6cb39c2	launcher.iza
+github	https://github.com/byizmysh/VacooTube/releases/download/v1.5.7/vacootube-1.5.7.iza
