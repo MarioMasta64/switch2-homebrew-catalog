@@ -7,14 +7,14 @@ app	blitbun	iza	1.15.8	BlitBun	IZMYSH	Tools	Stream PC video and audio to Switch 
 repository	https://github.com/byizmysh/BlitBun
 file	516376	d9457fe53d4b32456a20d6d418c9bf5300acaa3418e860175cc8f9db7199cbb3	launcher.iza
 github	https://github.com/byizmysh/BlitBun/releases/download/v1.15.8/blitbun-1.15.8.iza
-app	iz2s-cheese	iza	0.9.0	IZ2S Cheese	IZMYSH	Tools	Browse and install Switch 2 homebrew.
+app	iz2s-cheese	iza	0.8.7	IZ2S Cheese	IZMYSH	Tools	Browse and install Switch 2 homebrew.
 repository	https://github.com/byizmysh/iz2s-cheese
-file	351056	cd8d73cca9842a90ad72116593ac63e7c382f6d1a842901608130f1f309284ab	launcher.iza
-github	https://github.com/byizmysh/iz2s-cheese/releases/download/v0.9.0/iz2s-cheese.iza
-app	iz2s-cheese	nro	0.9.0	IZ2S Cheese	IZMYSH	Tools	Browse and install Switch 2 homebrew.
+file	907512	cc4bb45228d8218831810885927f736eab30d7705f6076b969907565a261aef7	launcher.iza
+github	https://github.com/byizmysh/iz2s-cheese/releases/download/v0.8.7/iz2s-cheese.iza
+app	iz2s-cheese	nro	0.8.7	IZ2S Cheese	IZMYSH	Tools	Browse and install Switch 2 homebrew.
 repository	https://github.com/byizmysh/iz2s-cheese
-file	2102019	dde6b2dcad10f27ffd28b0f99f0c58c88bb82a0995b31612cdacd7f79fc0e3d7	launcher.nro
-github	https://github.com/byizmysh/iz2s-cheese/releases/download/v0.9.0/iz2s-cheese.nro
+file	1279419	09d99bc8b935ec0618874f999d063fafb313f91c3cd8a84676e0eb9a7328aa80	launcher.nro
+github	https://github.com/byizmysh/iz2s-cheese/releases/download/v0.8.7/iz2s-cheese.nro
 app	nup-library	nro	0.5	NX2 BreRun	IZMYSH / nx2-relink contributors	Emulators	Browse and launch compatible Nintendo Switch 2 game backups in NUP format from the SD card. Use dumps of games you own.
 repository	https://github.com/byizmysh/nx2-brewrun
 file	31866796	f172cfdab3375754696628400785e1ca730ad7dae7aeba9bfe907e204b5cf3c4	launcher.nro
