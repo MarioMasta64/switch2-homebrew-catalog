@@ -51,3 +51,7 @@ app	game-vault	REPLACE	0.4.5	Game Vault	flex36ty / Game Vault contributors	Tools
 repository	https://github.com/flex36ty/switch2-gamevault
 file	2289863	d52106c5881a298ad72c2a8e5b62d7a0259204d19d3a8ddcaceedb58c66f2f43	launcher.nro
 github	https://github.com/flex36ty/switch2-gamevault/releases/download/v0.4.5/game-vault-v045.nro
+app	cheeky-nands	REPLACE	0.2	Cheeky NANDs	s8n	Tools	Back up storage partitions from your Switch 2. Check the upstream guide for storage requirements and supported backup destinations.
+repository	https://github.com/s8n/cheeky-nands
+file	465093	2678c16289142725fbe35cb6420227fca56d9917a1d819ab93e22927b5ae9587	launcher.nro
+github	https://github.com/s8n/cheeky-nands/releases/download/v0.2/cheeky-nands-switch2.nro
