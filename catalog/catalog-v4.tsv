@@ -39,10 +39,20 @@ app	vita3k-nx2	nro	1.4.3	Vita3K-nx2	NaGaa95 / Vita3K contributors	Emulators	Play
 repository	https://github.com/NaGaa95/Vita3K-nx
 file	81120144	e292bf3819a697d339583c8a035208cb1403b2dad5b87687b7aa3427288cbea1	launcher.nro
 github	https://github.com/NaGaa95/Vita3K-nx/releases/download/1.4.3/Vita3K-NX2.nro
+app	gmca	nro-zip	1.5.0	GMCA	thcolin	Media	Gamepad Media Center Aggregator. Browse and play media with a controller. The Switch 2 build is in beta.
+repository	https://github.com/thcolin/gamepad-media-center-aggregator
+file	49144265	0dc61b231450aab1093b5f62f0f35cc32e772ba7ff369083175664f6d194893c	launcher.nro
+zip	21482244	a97bd6f5a4ae9fa96be36bc7fc6bdfa79d5de4fe38c6ad7e56908687003165f8	GMCA-switch2.nro
+github	https://github.com/thcolin/gamepad-media-center-aggregator/releases/download/v1.5.0/GMCA-switch2.nro.zip
 app	chromium-nx	nro	0.2.0	Chromium NX (Switch 2)	shodowlo	Tools	Chromium browser for Switch 2 under kaiHEN. The first launch downloads a Chromium image of about 411 MiB. If it fails to start after installing through Cheese, use the manual path /switch/chromium-nx/chromium-nx2.nro.
 repository	https://github.com/shodowlo/chromium-nx
 file	39704030	68652106987d72abd3423b43fff5e4d5f1499ff167e8197c178559e49f0aeab2	launcher.nro
 github	https://github.com/shodowlo/chromium-nx/releases/download/v0.2.0/chromium-nx2.nro
+app	yataidon	nro-zip	latest	YataiDON	Yonokid	Games	Taiko-style rhythm game and TJA chart player. Supply your own songs and charts.
+repository	https://github.com/Yonokid/YataiDON
+file	42463009	24ab402b15f60865df4a3725008df068ad5837ed83dc0e8aff442c1063fea113	launcher.nro
+zip	24616451	2c403b7d20edf5df1464da247fc20f625dd7431b307642106cf3463f595b5da8	switch/YataiDON/YataiDON.nro
+github	https://github.com/Yonokid/YataiDON/releases/download/latest/YataiDON-Switch2.zip
 app	blacklist-tool	nro	1.1.0	blacklist-tool	s8n	Tools	System utility to inspect or modify the Switch 2 FunctionBlackList. Write operations persist across reboots and may affect Nintendo service access. Follow the upstream instructions. This is the latest release with a published Switch 2 NRO.
 repository	https://github.com/s8n/blacklist-tool
 file	477381	4f49a482668fa2560188c4cb409534e9c802a3e273d2e9a4fc057966f3b7d381	launcher.nro
@@ -107,6 +117,11 @@ app	ouncemtp	nro	1.0.0	OunceMTP	venustrikes	Tools	USB MTP file transfer between 
 repository	https://github.com/venustrikes/ouncemtp
 file	485320	7b4ffab4396f6d94f9832f8301ccf3dff5fdf20ae3f8c0ff6e91a04a58acab17	launcher.nro
 github	https://github.com/venustrikes/ouncemtp/releases/download/v1.0.0/ouncemtp.nro
+app	reset-launch-version	nro-zip	latest	Reset Launch Version	cainan-c	Tools	View the recorded launch version of installed titles and reset it for a selected title.
+repository	https://github.com/cainan-c/reset-launch-version
+file	1904323	e7daac825161b6a17fe1b4d1a489e7a1580a239051db2658ee84ba931aae62f3	launcher.nro
+zip	961135	da6a82226f22375a7589b5d356f81a03d2d0d1c58926c4b87bb9e62974cecdf6	switch/reset-launch-version.nro
+github	https://github.com/cainan-c/reset-launch-version/releases/download/latest/dist.zip
 app	sw2ps2	nro	1.7.0	SW2PS2	Rodpad / OunceSX2 contributors	Emulators	Early PlayStation 2 emulator for Switch 2 under kaiHEN, based on OunceSX2. Supply your own BIOS in /bios/ps2 and game dumps in /roms/ps2, or configure other folders. Includes per-game settings, save states and experimental Multitap support.
 repository	https://github.com/Rodpad/SW2PS2
 file	54897641	fd0ffcbc5b1e0a22586decee3b862c39200145d642484abf5bd7ad87d398d9a2	launcher.nro
