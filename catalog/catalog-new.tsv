@@ -3,3 +3,7 @@ app	vacootube	REPLACE	1.5.7	VacooTube	IZMYSH	Media	Watch YouTube on Switch 2 wit
 repository	https://github.com/byizmysh/VacooTube
 file	509940	2291046770bc487b16b20704196de6bb961150c16209132268a7faf9a6cb39c2	launcher.iza
 github	https://github.com/byizmysh/VacooTube/releases/download/v1.5.7/vacootube-1.5.7.iza
+app	blitbun	REPLACE	1.15.8	BlitBun	IZMYSH	Tools	Stream PC video and audio to Switch 2. Requires BlitBun on a Linux PC and an active IZ2S connection.
+repository	https://github.com/byizmysh/BlitBun
+file	516376	d9457fe53d4b32456a20d6d418c9bf5300acaa3418e860175cc8f9db7199cbb3	launcher.iza
+github	https://github.com/byizmysh/BlitBun/releases/download/v1.15.8/blitbun-1.15.8.iza
