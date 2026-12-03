@@ -147,3 +147,11 @@ app	nxgallery	nro	2.0.0-switch2-1	NXGallery	iUltimateLP / wowilookgood	Media	Vie
 repository	https://github.com/wowilookgood/NXGallery
 file	20421866	86574515d2a5d61cbbb44411503ac888a2725375d9d864c8f0cec0efd3e9e0a2	launcher.nro
 github	https://github.com/wowilookgood/NXGallery/releases/download/2.0.0-switch2-1/NXGallery-hen.nro
+app	ouncecord	nro	0.2-beta	OunceCord	nyathea	Media	Experimental third-party Discord client for Switch 2 under kaiHEN. Supports sign-in with 2FA, messages, reactions and console capture sharing. Requires a Discord account and network access. Upstream warns that third-party clients conflict with Discord's terms and may put accounts at risk.
+repository	https://github.com/nyathea/OunceCord
+file	29577330	e1250043b893e22549cd069ab9e4c082f62baab9a9d3e93005e30864c0c94043	launcher.nro
+github	https://github.com/nyathea/OunceCord/releases/download/v0.2-beta/OunceCord.nro
+app	nhse	nro	4.2.0	NHSE	sh00kapic / NHSE contributors	Tools	Animal Crossing: New Horizons save editor for Switch 2. Close the game before editing; saves are backed up when opened and written when you confirm Save. Includes console and SD save editing; some desktop features are unavailable.
+repository	https://github.com/sh00kapic/nhse
+file	9690681	06325e61cf5753e972f8126dbaaaaff10c1db0f1ffcf37d9d8b6fa3213320b1d	launcher.nro
+github	https://github.com/sh00kapic/nhse/releases/download/v4.2.0/nhse.nro
