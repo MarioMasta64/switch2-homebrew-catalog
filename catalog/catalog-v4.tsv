@@ -83,3 +83,7 @@ app	sw2transfer	nro	2.0.2	SW2Transfer	Rodpad	Tools	Multi-connection file transfe
 repository	https://github.com/Rodpad/SW2Transfer
 file	21380645	7738e3263b0396a182c9088d0ff4531702019d3c887d81a5e245b39c323e3854	launcher.nro
 github	https://github.com/Rodpad/SW2Transfer/releases/download/v2.0.2/sw2transfer.nro
+app	eden	nro	0.7.0	Eden (Switch 2 PoC)	Olmectron / Eden contributors	Emulators	Experimental Switch 1 emulator running on Switch 2 under kaiHEN. Supply your own games and keys in /switch/eden/.local/share/eden/keys/. Expect crashes, stutter and missing graphics; one player, no touch or guest networking. No games, keys or firmware are included.
+repository	https://github.com/Olmectron/eden-switch2-poc
+file	42547397	6e690fcf5f6942bf52bbf1d455d344f3c8fd42309dcda9cc11f71bfcc691877c	launcher.nro
+github	https://github.com/Olmectron/eden-switch2-poc/releases/download/v0.7.0/eden.nro
