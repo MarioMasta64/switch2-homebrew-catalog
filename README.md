@@ -4,28 +4,30 @@ A community homebrew catalog for Nintendo Switch 2, designed for [IZ2S Cheese](h
 
 ## Catalog URLs
 
-In Cheese 0.8.7, open **Catalogs → Add URL**. In Cheese 0.8.1, use **Settings → Catalog URL**.
+**IZ2S Cheese 0.9.0 and later — IZSTORE4**
 
-**IZ2S Cheese 0.8.2 and later**
+```text
+https://raw.githubusercontent.com/dadadush/switch2-homebrew-catalog/main/catalog/catalog-v4.tsv
+```
+
+Open **Catalogs → Add URL** and paste the address above. If you already use an older version of this catalog, disable its entry in **Catalogs** and refresh. The new feed includes the earlier apps, ZIP-only Switch 2 builds with their resources, and files up to 512 MiB each.
+
+**IZ2S Cheese 0.8.2–0.8.7 — IZSTORE3**
 
 ```text
 https://raw.githubusercontent.com/dadadush/switch2-homebrew-catalog/main/catalog/catalog-new.tsv
 ```
 
-**IZ2S Cheese 0.8.1**
+**IZ2S Cheese 0.8.0–0.8.1 — IZSTORE2**
 
 ```text
 https://raw.githubusercontent.com/dadadush/switch2-homebrew-catalog/main/catalog/catalog.tsv
 ```
 
-Cheese 0.8.0 can read up to 24 apps in the legacy format. Use 0.8.1 or later for the full catalog.
+In Cheese 0.8.7, open **Catalogs → Add URL**. In 0.8.1, use **Settings → Catalog URL**. Cheese 0.8.0 can read up to 24 apps. Both older feeds retain the 128 MiB file limit.
 
-IZ2S Cheese downloads `artwork.bin` from the same folder for both catalogs. Press **Y → Refresh** in the catalog to get the latest list and thumbnails.
+## Downloads and updates
 
-## Files
+Cheese downloads applications from tagged releases in their developers' repositories. The catalog updater checks GitHub hourly. It prefers a standalone Switch 2 NRO. When the Switch 2 build is only available as a ZIP, the feed records the size and SHA-256 of both the archive and the NRO inside. Cheese installs the executable and its accompanying resources in the app folder. For apps that look for resources at a fixed path under `/switch/`, use the NRO edition of Cheese in kaiHEN. Packages that require files outside the app folder need a different installation layout.
 
-- `catalog/catalog.tsv` — application details, download links and checksums in IZSTORE2 format.
-- `catalog/catalog-new.tsv` — the IZSTORE3 catalog. It can group a single app's IZA and NRO builds under one entry.
-- `catalog/artwork.bin` — application thumbnails.
-
-Application files are downloaded from their developers' release pages.
+All three feeds share the thumbnails in `catalog/artwork.bin`.

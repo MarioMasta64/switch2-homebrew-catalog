@@ -25,12 +25,12 @@ jobs:
       - name: Publish catalog changes
         shell: bash
         run: |
-          if git diff --quiet -- catalog/catalog.tsv catalog/catalog-new.tsv; then
-            echo "Both catalogs are up to date."
+          if git diff --quiet -- ':(glob)catalog/*.tsv'; then
+            echo "Catalogs are up to date."
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- catalog/catalog.tsv catalog/catalog-new.tsv
+          git add -u -- ':(glob)catalog/*.tsv'
           git commit -m 'Refresh verified Switch 2 catalog releases'
           git push origin HEAD:main
