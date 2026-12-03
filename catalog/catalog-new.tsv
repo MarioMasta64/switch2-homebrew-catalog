@@ -71,3 +71,7 @@ app	cemu-nx2	REPLACE	1.4.1	Cemu-NX2 (TheAJLive)	TheAJLive / Cemu team	Emulators	
 repository	https://github.com/TheAJLive/Cemu-NX2
 file	89892006	2e3faff528d0928bf48c5bd48743d62c31e58a45dd4d5b8fe080804a2c81643d	launcher.nro
 github	https://github.com/TheAJLive/Cemu-NX2/releases/download/v1.4.1/cemu-switch2.nro
+app	sw2nes	REPLACE	2.17.0	MISSING	MISSING
+repository	https://github.com/Rodpad/SW2NES
+file	23378150	093acc7d96bb1fb9b477fca8fdd1ba69afa116ecde18e793afe371eb7b91e456	launcher.nro
+github	https://github.com/Rodpad/SW2NES/releases/download/v2.17.0/sw2nes.nro
