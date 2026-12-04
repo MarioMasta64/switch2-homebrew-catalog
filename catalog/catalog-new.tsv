@@ -255,13 +255,13 @@ app	devilutionx	REPLACE	Switch-2-port	DevilutionX	Cerebral-Context / DevilutionX
 repository	https://github.com/Cerebral-Context/DevilutionX
 file	33746527	a359e948c6940bec70bc6b619bedf5e676717093aaa07dee5af64adf24f397ff	launcher.nro
 github	https://github.com/Cerebral-Context/DevilutionX/releases/download/Switch-2-port/devilutionx.nro
-app	pkforge-switch2	REPLACE	0.7.5	MISSING	MISSING
+app	pkforge-animated	REPLACE	0.7.5	PKForge (Animated)	sh00kapic	Tools	Offline Pokemon save editor with animated sprites and portraits. Use exported save copies and keep backups of the originals.
 repository	https://github.com/sh00kapic/PKForge-Switch2
 file	214915473	1dd4695cb8b2ec9516f6aa57e30dc168290077040afa27dbecd69f8dc5424cd9	launcher.nro
 github	https://github.com/sh00kapic/PKForge-Switch2/releases/download/v0.7.5/PKForge-AIO-Animated.nro
-app	pkforge-switch2	REPLACE	0.7.5	MISSING	MISSING
+app	pkforge	REPLACE	0.7.5	PKForge (Switch 2)	sh00kapic / PKForge contributors	Tools	Offline Pokemon save editor for Switch 2. Place exported save copies in /switch/PKForge/saves/ and export edits to /switch/PKForge/exports/. Optional portraits and local Mystery Gift catalogs are configured separately; editing works without them. Keep backups of your original saves.
 repository	https://github.com/sh00kapic/PKForge-Switch2
-file	214915473	1dd4695cb8b2ec9516f6aa57e30dc168290077040afa27dbecd69f8dc5424cd9	launcher.nro
+file	69384189	e72bb8e80dc16ee517e7a4c58b5079264d2a8a37c1e8075f9cdc95f5de29357c	launcher.nro
 github	https://github.com/sh00kapic/PKForge-Switch2/releases/download/v0.7.5/PKForge-2D.nro
 app	punktfunk	REPLACE	0.1.0	PunktFunk	d0vere / punktfunk contributors	Media	Stream PC games to Switch 2 over your home network. Requires the punktfunk host on your PC, kaiHEN and full application memory. Handheld mode is recommended by the port author; pair with the PIN shown by your host.
 repository	https://github.com/d0vere/punktfunk-client-switch2
