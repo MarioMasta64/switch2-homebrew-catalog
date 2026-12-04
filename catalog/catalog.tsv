@@ -7,14 +7,14 @@ app	blitbun	iza	1.15.8	BlitBun	IZMYSH	Tools	Stream PC video and audio to Switch 
 repository	https://github.com/byizmysh/BlitBun
 file	516376	d9457fe53d4b32456a20d6d418c9bf5300acaa3418e860175cc8f9db7199cbb3	launcher.iza
 github	https://github.com/byizmysh/BlitBun/releases/download/v1.15.8/blitbun-1.15.8.iza
-app	iz2s-cheese	iza	0.8.7	IZ2S Cheese	IZMYSH	Tools	Browse and install Switch 2 homebrew.
+app	iz2s-cheese	iza	0.9.0	IZ2S Cheese	IZMYSH	Tools	Browse and install Switch 2 homebrew.
 repository	https://github.com/byizmysh/iz2s-cheese
-file	907512	cc4bb45228d8218831810885927f736eab30d7705f6076b969907565a261aef7	launcher.iza
-github	https://github.com/byizmysh/iz2s-cheese/releases/download/v0.8.7/iz2s-cheese.iza
-app	iz2s-cheese	nro	0.8.7	IZ2S Cheese	IZMYSH	Tools	Browse and install Switch 2 homebrew.
+file	351056	cd8d73cca9842a90ad72116593ac63e7c382f6d1a842901608130f1f309284ab	launcher.iza
+github	https://github.com/byizmysh/iz2s-cheese/releases/download/v0.9.0/iz2s-cheese.iza
+app	iz2s-cheese	nro	0.9.0	IZ2S Cheese	IZMYSH	Tools	Browse and install Switch 2 homebrew.
 repository	https://github.com/byizmysh/iz2s-cheese
-file	1279419	09d99bc8b935ec0618874f999d063fafb313f91c3cd8a84676e0eb9a7328aa80	launcher.nro
-github	https://github.com/byizmysh/iz2s-cheese/releases/download/v0.8.7/iz2s-cheese.nro
+file	2102019	dde6b2dcad10f27ffd28b0f99f0c58c88bb82a0995b31612cdacd7f79fc0e3d7	launcher.nro
+github	https://github.com/byizmysh/iz2s-cheese/releases/download/v0.9.0/iz2s-cheese.nro
 app	nup-library	nro	0.5	NX2 BreRun	IZMYSH / nx2-relink contributors	Emulators	Browse and launch compatible Nintendo Switch 2 game backups in NUP format from the SD card. Use dumps of games you own.
 repository	https://github.com/byizmysh/nx2-brewrun
 file	31866796	f172cfdab3375754696628400785e1ca730ad7dae7aeba9bfe907e204b5cf3c4	launcher.nro
@@ -135,10 +135,10 @@ app	kaivideo	nro	1.18.0	KaiVideo	mizuiroame	Media	Play videos from the SD card, 
 repository	https://github.com/mizuiroame/kaivideo
 file	29192236	7a94072ad17215197650d9e4aae8f4827443ae0bcf79943e9072aaaf870ac540	launcher.nro
 github	https://github.com/mizuiroame/kaivideo/releases/download/v1.18.0/KaiVideo.nro
-app	moader	nro	0.1.2	Moader	H644b	Tools	Mod manager with console and browser interfaces. Requires a compatible Moader resident backend and matched patched HEN, installed separately. This download installs the console app only; follow the repository installation guide.
+app	moader	nro	4.0.0	Moader	H644b	Tools	Mod manager with console and browser interfaces. Requires a compatible Moader resident backend and matched patched HEN, installed separately. This download installs the console app only; follow the repository installation guide.
 repository	https://github.com/H644b/Moader
-file	1937336	e251020bcd550afc72982ac80bf54a1060ff6aca8b3ffdb401a36c01c44ae9eb	launcher.nro
-github	https://github.com/H644b/Moader/releases/download/v0.1.2/Moader.nro
+file	3073629	ceb8f9684ec906dc8e29f127abbb64b348b6185e295b190b488bc6f0f044c535	launcher.nro
+github	https://github.com/H644b/Moader/releases/download/v4.0.0/Moader.nro
 app	dekopon	nro	0.9.1	Dekopon for Switch 2	Olmectron / Dekopon contributors	Emulators	Nintendo 3DS emulator, using the Switch 2 port by Olmectron. Supply your own games. Shader caches rebuild after updating; asynchronous shader compilation is experimental.
 repository	https://github.com/Olmectron/dekopon
 file	32831532	7828ce82d466ade272260f1351dd7a9f82e64e9e51f409782280e73c413ced9c	launcher.nro
