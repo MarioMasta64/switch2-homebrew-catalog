@@ -214,3 +214,11 @@ app	ouncesx2	nro	1.1	OunceSX2	nyathea / ARMSX2 contributors	Emulators	PlayStatio
 repository	https://github.com/nyathea/OunceSX2
 file	43124194	5365cdec6953b6ae95b9ff083a97fbb71fb3ba11ad2287b155fe413a726b2f2f	launcher.nro
 github	https://github.com/nyathea/OunceSX2/releases/download/1.1/OunceSX2.nro
+app	stremnx2	nro	0.3.2	MISSING	MISSING
+repository	https://github.com/davidkalil10/StremNX2
+file	41582595	f333ee836ba596e8fa596eaa854e09c0b00efdc859f14604394c7adeb5d47fd7	launcher.nro
+github	https://github.com/davidkalil10/StremNX2/releases/download/v0.3.2/stremnx-switch2.nro
+app	switch2homebrew-store	nro	0.5.2	Switch2Homebrew Store	coldbreathAI	Tools	Browse and install homebrew from the Switch2Homebrew.com catalog directly on Switch 2.
+repository	https://github.com/coldbreathAI/Switch2Homebrew-Store
+file	46272577	bc33efd71e467b810cda71467e5710331e8f35aa780d7acdfc3cd448b0689a2d	launcher.nro
+github	https://github.com/coldbreathAI/Switch2Homebrew-Store/releases/download/v0.5.2/Switch2Homebrew-Store-v0.5.2.nro
