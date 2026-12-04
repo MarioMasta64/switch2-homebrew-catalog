@@ -91,7 +91,7 @@ file	23378150	093acc7d96bb1fb9b477fca8fdd1ba69afa116ecde18e793afe371eb7b91e456	l
 github	https://github.com/Rodpad/SW2NES/releases/download/v2.17.0/sw2nes.nro
 app	ppsspp-davidkalil	nro	0.1.0	PPSSPP (davidkalil10)	davidkalil10 / PPSSPP contributors	Emulators	PSP emulator port for Switch 2 with Vulkan and kaiHEN JIT. Supply your own games and launch with full application memory. This is davidkalil10's fork; the separate XITRIX fork adds experimental GameShare. Optional frame generation needs your own Lossless.dll.
 repository	https://github.com/XITRIX/ppsspp-nx2
-file	67165694	5ada96c313055aa56391c0468efc72ea46a33944dea8436e420318b33a45948f	launcher.nro
+file	66816508	9351dbb8cc4950c204d8ddf9d962fdaab05e6ed28e2ace754d3a25d79afdaff3	launcher.nro
 github	https://github.com/XITRIX/ppsspp-nx2/releases/download/v0.1.0/PPSSPP-NX2.nro
 app	sw2transfer	nro	2.0.2	SW2Transfer	Rodpad	Tools	Multi-connection file transfer and file management server for Switch 2. Use the upstream sw2xfer.py client on your PC; see the repository for setup.
 repository	https://github.com/Rodpad/SW2Transfer
