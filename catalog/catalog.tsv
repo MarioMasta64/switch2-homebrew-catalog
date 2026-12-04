@@ -81,7 +81,7 @@ file	23378150	093acc7d96bb1fb9b477fca8fdd1ba69afa116ecde18e793afe371eb7b91e456	l
 github	https://github.com/Rodpad/SW2NES/releases/download/v2.17.0/sw2nes.nro
 app	ppsspp-davidkalil	nro	0.1.0	PPSSPP (davidkalil10)	davidkalil10 / PPSSPP contributors	Emulators	PSP emulator port for Switch 2 with Vulkan and kaiHEN JIT. Supply your own games and launch with full application memory. This is davidkalil10's fork; the separate XITRIX fork adds experimental GameShare. Optional frame generation needs your own Lossless.dll.
 repository	https://github.com/XITRIX/ppsspp-nx2
-file	66816508	9351dbb8cc4950c204d8ddf9d962fdaab05e6ed28e2ace754d3a25d79afdaff3	launcher.nro
+file	67165694	5ada96c313055aa56391c0468efc72ea46a33944dea8436e420318b33a45948f	launcher.nro
 github	https://github.com/XITRIX/ppsspp-nx2/releases/download/v0.1.0/PPSSPP-NX2.nro
 app	sw2transfer	nro	2.0.2	SW2Transfer	Rodpad	Tools	Multi-connection file transfer and file management server for Switch 2. Use the upstream sw2xfer.py client on your PC; see the repository for setup.
 repository	https://github.com/Rodpad/SW2Transfer
@@ -239,3 +239,7 @@ app	chocolate-doom	nro	20261114	Chocolate Doom	kurumuz / Chocolate Doom contribu
 repository	https://github.com/kurumuz/chocolate-doom-nx
 file	19391430	fead81ce9a3c6303f874453c6e402a62a350c9b42a9b5a3384b3fbfb56310108	launcher.nro
 github	https://github.com/kurumuz/chocolate-doom-nx/releases/download/20261114/doom.nro
+app	internal-speakers	nro	1.0.0-ounce	Force Internal Speakers	souldbminerr / paulocode	Tools	Route sound to the built-in speakers while the console is docked.
+repository	https://github.com/souldbminerr/switch_internal_speakers_nro
+file	364711	4c2c1eab0f6114122a5216938ff027d70c7e27ded3ab728b35317ba09d1d9bff	launcher.nro
+github	https://github.com/souldbminerr/switch_internal_speakers_nro/releases/download/v1.0.0-ounce/switch_internal_speakers_nro.nro
