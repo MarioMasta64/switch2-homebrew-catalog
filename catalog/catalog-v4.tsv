@@ -314,3 +314,8 @@ repository	https://github.com/Netfreak25/scummvm-s2
 file	124621954	6c3f489673a275da106134cf85f4548f8f4b0d80903becdc516ed71e3130c53d	launcher.nro
 zip	121614261	0b82c8cae25bab4aaafbcc1283b8292a51b483631ba9d8ad990d752a29e88a08	scummvm/scummvm.nro
 github	https://github.com/Netfreak25/scummvm-s2/releases/download/v2026.4.0-s2.5/scummvm-s2-2026.4.0-s2.5-default-engines.zip
+app	sdbench	nro-zip	1.0.0	SD Bench	OverkillLabs3	Tools	Measure read and write performance on your Switch 2 microSD card.
+repository	https://github.com/OverkillLabs3/sdbench-nx2
+file	18511151	1c2d32d4e17c9e97ab380e8395192382b6b36c57d32cff34ca9d5abb2ce04609	launcher.nro
+zip	6272776	6828ce9ac7a0a6dcac2586f7b317876bf2d4462c42a4b69e3916d65357908b90	switch/sdbench.nro
+github	https://github.com/OverkillLabs3/sdbench-nx2/releases/download/v1.0.0/sdbench-nx2-1.0.0.zip
