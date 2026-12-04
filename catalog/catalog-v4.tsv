@@ -194,3 +194,7 @@ app	switchfin-nx2	nro	1.0.3	Switchfin NX2	Lucaspec72 / Switchfin contributors	Me
 repository	https://github.com/Lucaspec72/switchfin
 file	42790523	3b21d33743423385313411fcc890932ce186f846ee3752d782dbcf6428b53e9e	launcher.nro
 github	https://github.com/Lucaspec72/switchfin/releases/download/1.0.3/SwitchfinNX2.nro
+app	bad-apple	nro	bad_apple_ounce	bad_apple_ounce	Bad Apple!	souldbminerr	Media	Bad Apple audiovisual demo, using the dedicated Ounce build for Switch 2. This is the Switch 2 release, not the separate Switch 1 binary.
+repository	https://github.com/souldbminerr/bad-apple-switch
+file	59259489	8f097312ab4ebe073aa70edf6830a085255e8880bfa351befedb01321e6f9c02	launcher.nro
+github	https://github.com/souldbminerr/bad-apple-switch/releases/download/bad_apple_ounce/bad-apple-switch.nro
