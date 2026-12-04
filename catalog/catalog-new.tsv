@@ -15,6 +15,14 @@ app	iz2s-cheese	REPLACE	0.9.0	IZ2S Cheese	IZMYSH	Tools	Browse and install Switch
 repository	https://github.com/byizmysh/iz2s-cheese
 file	2102019	dde6b2dcad10f27ffd28b0f99f0c58c88bb82a0995b31612cdacd7f79fc0e3d7	launcher.nro
 github	https://github.com/byizmysh/iz2s-cheese/releases/download/v0.9.0/iz2s-cheese.nro
+app	izpsx-emulator	REPLACE	0.5.3	MISSING	MISSING
+repository	https://github.com/byizmysh/IZPSX-emulator
+file	160696	7257c46bb8a018849cf25d2e38591fbddb5a1083303c9ee859bf1ab2edb86a3b	launcher.iza
+github	https://github.com/byizmysh/IZPSX-emulator/releases/download/v0.5.3/launcher.iza
+app	izps2-emulator	REPLACE	0.5.0	MISSING	MISSING
+repository	https://github.com/byizmysh/IZPS2-emulator
+file	180636	c57b8667a7165642f361d50752c7970c88975eb76bd7bc205dfa8f13165824cb	launcher.iza
+github	https://github.com/byizmysh/IZPS2-emulator/releases/download/v0.5.0/izps2-launcher-0.5.0.iza
 app	nup-library	REPLACE	0.5	NX2 BreRun	IZMYSH / nx2-relink contributors	Emulators	Browse and launch compatible Nintendo Switch 2 game backups in NUP format from the SD card. Use dumps of games you own.
 repository	https://github.com/byizmysh/nx2-brewrun
 file	31866796	f172cfdab3375754696628400785e1ca730ad7dae7aeba9bfe907e204b5cf3c4	launcher.nro
