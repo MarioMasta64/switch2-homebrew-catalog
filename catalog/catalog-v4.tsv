@@ -347,8 +347,3 @@ repository	https://github.com/OverkillLabs3/sdbench-nx2
 file	18511151	1c2d32d4e17c9e97ab380e8395192382b6b36c57d32cff34ca9d5abb2ce04609	launcher.nro
 zip	6272776	6828ce9ac7a0a6dcac2586f7b317876bf2d4462c42a4b69e3916d65357908b90	switch/sdbench.nro
 github	https://github.com/OverkillLabs3/sdbench-nx2/releases/download/v1.0.0/sdbench-nx2-1.0.0.zip
-app	sphaira	nro-zip	1.1.2	Sphaira	NaGaa95	Tools	A homebrew menu for the Nintendo Switch.
-repository	https://github.com/NaGaa95/sphaira
-file	4650417	653868228e4b45c483560b93bfbd2661449b64ca8f10b473399114427b42c9e9	launcher.nro
-zip	4602246	6f51373b3b7e34691626e1a2eb4a74f3e2596d83ac8c34ed0fbf293d3a7971e1	nx2/switch/sphaira/sphaira.nro
-github	https://github.com/NaGaa95/sphaira/releases/download/1.1.2/sphaira.zip
