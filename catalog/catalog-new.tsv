@@ -135,10 +135,10 @@ app	kaivideo	REPLACE	1.18.0	KaiVideo	mizuiroame	Media	Play videos from the SD ca
 repository	https://github.com/mizuiroame/kaivideo
 file	29192236	7a94072ad17215197650d9e4aae8f4827443ae0bcf79943e9072aaaf870ac540	launcher.nro
 github	https://github.com/mizuiroame/kaivideo/releases/download/v1.18.0/KaiVideo.nro
-app	moader	REPLACE	4.0.0	Moader	H644b	Tools	Mod manager with console and browser interfaces. Requires a compatible Moader resident backend and matched patched HEN, installed separately. This download installs the console app only; follow the repository installation guide.
+app	moader	REPLACE	0.1.2	Moader	H644b	Tools	Mod manager with console and browser interfaces. Requires a compatible Moader resident backend and matched patched HEN, installed separately. This download installs the console app only; follow the repository installation guide.
 repository	https://github.com/H644b/Moader
 file	3073629	ceb8f9684ec906dc8e29f127abbb64b348b6185e295b190b488bc6f0f044c535	launcher.nro
-github	https://github.com/H644b/Moader/releases/download/v4.0.0/Moader.nro
+github	https://github.com/H644b/Moader/releases/download/v0.1.2/Moader.nro
 app	dekopon	REPLACE	0.9.1	Dekopon for Switch 2	Olmectron / Dekopon contributors	Emulators	Nintendo 3DS emulator, using the Switch 2 port by Olmectron. Supply your own games. Shader caches rebuild after updating; asynchronous shader compilation is experimental.
 repository	https://github.com/Olmectron/dekopon
 file	32831532	7828ce82d466ade272260f1351dd7a9f82e64e9e51f409782280e73c413ced9c	launcher.nro

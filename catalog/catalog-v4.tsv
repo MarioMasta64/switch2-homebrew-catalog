@@ -150,10 +150,10 @@ app	kaivideo	nro	1.18.0	KaiVideo	mizuiroame	Media	Play videos from the SD card, 
 repository	https://github.com/mizuiroame/kaivideo
 file	29192236	7a94072ad17215197650d9e4aae8f4827443ae0bcf79943e9072aaaf870ac540	launcher.nro
 github	https://github.com/mizuiroame/kaivideo/releases/download/v1.18.0/KaiVideo.nro
-app	moader	nro	4.0.0	Moader	H644b	Tools	Mod manager with console and browser interfaces. Requires a compatible Moader resident backend and matched patched HEN, installed separately. This download installs the console app only; follow the repository installation guide.
+app	moader	nro	0.1.2	Moader	H644b	Tools	Mod manager with console and browser interfaces. Requires a compatible Moader resident backend and matched patched HEN, installed separately. This download installs the console app only; follow the repository installation guide.
 repository	https://github.com/H644b/Moader
 file	3073629	ceb8f9684ec906dc8e29f127abbb64b348b6185e295b190b488bc6f0f044c535	launcher.nro
-github	https://github.com/H644b/Moader/releases/download/v4.0.0/Moader.nro
+github	https://github.com/H644b/Moader/releases/download/v0.1.2/Moader.nro
 app	dekopon	nro	0.9.1	Dekopon for Switch 2	Olmectron / Dekopon contributors	Emulators	Nintendo 3DS emulator, using the Switch 2 port by Olmectron. Supply your own games. Shader caches rebuild after updating; asynchronous shader compilation is experimental.
 repository	https://github.com/Olmectron/dekopon
 file	32831532	7828ce82d466ade272260f1351dd7a9f82e64e9e51f409782280e73c413ced9c	launcher.nro
@@ -327,7 +327,7 @@ repository	https://github.com/OverkillLabs3/sdbench-nx2
 file	18511151	1c2d32d4e17c9e97ab380e8395192382b6b36c57d32cff34ca9d5abb2ce04609	launcher.nro
 zip	6272776	6828ce9ac7a0a6dcac2586f7b317876bf2d4462c42a4b69e3916d65357908b90	switch/sdbench.nro
 github	https://github.com/OverkillLabs3/sdbench-nx2/releases/download/v1.0.0/sdbench-nx2-1.0.0.zip
-app	sphaira	nro-zip	1.1.2	Sphaira	NaGaa95	Games	A homebrew menu for the Nintendo Switch.
+app	sphaira	nro-zip	1.1.2	Sphaira	NaGaa95	Tools	A homebrew menu for the Nintendo Switch.
 repository	https://github.com/NaGaa95/sphaira
 file	4650417	653868228e4b45c483560b93bfbd2661449b64ca8f10b473399114427b42c9e9	launcher.nro
 zip	4602246	6f51373b3b7e34691626e1a2eb4a74f3e2596d83ac8c34ed0fbf293d3a7971e1	nx2/switch/sphaira/sphaira.nro
