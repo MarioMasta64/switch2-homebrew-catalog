@@ -85,10 +85,10 @@ app	cemu-nx2	REPLACE	1.4.1	Cemu-NX2 (TheAJLive)	TheAJLive / Cemu team	Emulators	
 repository	https://github.com/TheAJLive/Cemu-NX2
 file	89892006	2e3faff528d0928bf48c5bd48743d62c31e58a45dd4d5b8fe080804a2c81643d	launcher.nro
 github	https://github.com/TheAJLive/Cemu-NX2/releases/download/v1.4.1/cemu-switch2.nro
-app	sw2nes	REPLACE	2.17.0	SW2NES	Rodpad	Emulators	Play your local NES and Famicom games on Switch 2. Includes save states and on-screen playback settings.
+app	sw2nes	REPLACE	2.18.0	SW2NES	Rodpad	Emulators	Play your local NES and Famicom games on Switch 2. Includes save states and on-screen playback settings.
 repository	https://github.com/Rodpad/SW2NES
-file	23378150	093acc7d96bb1fb9b477fca8fdd1ba69afa116ecde18e793afe371eb7b91e456	launcher.nro
-github	https://github.com/Rodpad/SW2NES/releases/download/v2.17.0/sw2nes.nro
+file	23399030	0f3ec8dd8f8c498fccf8e0a523c08bd81989ba125fa61c022d3d0216910cf468	launcher.nro
+github	https://github.com/Rodpad/SW2NES/releases/download/v2.18.0/sw2nes.nro
 app	sw2transfer	REPLACE	2.0.2	SW2Transfer	Rodpad	Tools	Multi-connection file transfer and file management server for Switch 2. Use the upstream sw2xfer.py client on your PC; see the repository for setup.
 repository	https://github.com/Rodpad/SW2Transfer
 file	21380645	7738e3263b0396a182c9088d0ff4531702019d3c887d81a5e245b39c323e3854	launcher.nro
@@ -237,10 +237,10 @@ app	ppsspp-davidkalil	REPLACE	1.1.9	PPSSPP (davidkalil10)	davidkalil10 / PPSSPP 
 repository	https://github.com/davidkalil10/ppsspp-nx2
 file	67165694	5ada96c313055aa56391c0468efc72ea46a33944dea8436e420318b33a45948f	launcher.nro
 github	https://github.com/davidkalil10/ppsspp-nx2/releases/download/v1.1.9/PPSSPP-switch2.nro
-app	sw2snes	REPLACE	1.5.0	SW2SNES	Rodpad / Snes9x contributors	Emulators	SNES emulator for Switch 2 based on Snes9x. Includes save states, rewind, shaders and a cover grid. Supply your own games in /roms/snes or choose another folder in Settings.
+app	sw2snes	REPLACE	1.6.0	SW2SNES	Rodpad / Snes9x contributors	Emulators	SNES emulator for Switch 2 based on Snes9x. Includes save states, rewind, shaders and a cover grid. Supply your own games in /roms/snes or choose another folder in Settings.
 repository	https://github.com/Rodpad/SW2SNES
-file	23082312	4476715fbe30cee0576a4f67a64c9db80515a23201542f13e75a217c8dd93d95	launcher.nro
-github	https://github.com/Rodpad/SW2SNES/releases/download/v1.5.0/sw2snes.nro
+file	23107288	b2dbb0efce6d496812c89528724749ac4ffc42de0375a7793f5ec55211ea130d	launcher.nro
+github	https://github.com/Rodpad/SW2SNES/releases/download/v1.6.0/sw2snes.nro
 app	switch2iptv	REPLACE	1.0.8	Switch2 IPTV	davidkalil10	Media	Watch TV from your own M3U playlists or Xtream Codes service. Supports program guides, favourites and playback history. The interface is in Portuguese.
 repository	https://github.com/davidkalil10/switch2iptv
 file	47106853	70b76e5a8f8c9df425936c5a8d3d6b9ade049863398b5fd2ac2d52810957074b	launcher.nro
