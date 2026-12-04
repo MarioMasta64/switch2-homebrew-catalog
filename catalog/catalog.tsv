@@ -79,7 +79,7 @@ app	sw2nes	nro	2.17.0	SW2NES	Rodpad	Emulators	Play your local NES and Famicom ga
 repository	https://github.com/Rodpad/SW2NES
 file	23378150	093acc7d96bb1fb9b477fca8fdd1ba69afa116ecde18e793afe371eb7b91e456	launcher.nro
 github	https://github.com/Rodpad/SW2NES/releases/download/v2.17.0/sw2nes.nro
-app	ppsspp-xitrix	nro	0.1.0	PPSSPP (XITRIX GameShare)	XITRIX / PPSSPP contributors	Emulators	Separate PPSSPP port for Switch 2 under kaiHEN. Includes experimental GameShare for local multiplayer with a second, unmodified Switch. Supply your own PSP games; see upstream for supported GameShare setup. This is distinct from davidkalil10's fork.
+app	ppsspp-davidkalil	nro	0.1.0	PPSSPP (davidkalil10)	davidkalil10 / PPSSPP contributors	Emulators	PSP emulator port for Switch 2 with Vulkan and kaiHEN JIT. Supply your own games and launch with full application memory. This is davidkalil10's fork; the separate XITRIX fork adds experimental GameShare. Optional frame generation needs your own Lossless.dll.
 repository	https://github.com/XITRIX/ppsspp-nx2
 file	66816508	9351dbb8cc4950c204d8ddf9d962fdaab05e6ed28e2ace754d3a25d79afdaff3	launcher.nro
 github	https://github.com/XITRIX/ppsspp-nx2/releases/download/v0.1.0/PPSSPP-NX2.nro
@@ -219,3 +219,11 @@ app	nces	nro	release	Nic Cage Eats Stuff	PennyLoafer / Cart1416	Games	Switch 2 p
 repository	https://github.com/PennyLoafer5/nces-switch2
 file	22086845	92325e17e71faa6d8f74a9e941c0b82b19118b31d0024c2131ebd3ec6b8fa384	launcher.nro
 github	https://github.com/PennyLoafer5/nces-switch2/releases/download/release/nces-switch2.nro
+app	ounce-donut	nro	1.0	Ounce Donut	Rix565	Games	A small animated ASCII donut demo for Switch 2.
+repository	https://github.com/Rix565/ouncedonut
+file	24994521	8f8c1cd79a2b21f0d57ae349b971bd35ebee8cf15400da62fe22208e8f07882f	launcher.nro
+github	https://github.com/Rix565/ouncedonut/releases/download/v1.0/Donut.nro
+app	ppsspp-davidkalil	nro	1.1.9	PPSSPP (davidkalil10)	davidkalil10 / PPSSPP contributors	Emulators	PSP emulator port for Switch 2 with Vulkan and kaiHEN JIT. Supply your own games and launch with full application memory. This is davidkalil10's fork; the separate XITRIX fork adds experimental GameShare. Optional frame generation needs your own Lossless.dll.
+repository	https://github.com/davidkalil10/ppsspp-nx2
+file	67165694	5ada96c313055aa56391c0468efc72ea46a33944dea8436e420318b33a45948f	launcher.nro
+github	https://github.com/davidkalil10/ppsspp-nx2/releases/download/v1.1.9/PPSSPP-switch2.nro
