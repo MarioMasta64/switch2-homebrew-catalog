@@ -2,6 +2,10 @@
 
 A community homebrew catalog for Nintendo Switch 2, designed for [IZ2S Cheese](https://github.com/byizmysh/iz2s-cheese).
 
+# Recommendations
+
+I recommend using [https://github.com/dadadush/switch2-homebrew-catalog](https://github.com/dadadush/switch2-homebrew-catalog) instead as i will be updating this repo very often
+
 ## Catalog URLs
 
 **IZ2S Cheese 0.9.0 and later — IZSTORE4**

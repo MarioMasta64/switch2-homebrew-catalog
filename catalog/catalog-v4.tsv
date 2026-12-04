@@ -266,3 +266,7 @@ app	melonds-nx2	nro	1.0-beta	melonDS-NX2	Clutch0011 / melonDS contributors	Emula
 repository	https://github.com/Clutch0011/melonDS-NX2
 file	20903462	15dec1c3d0e760b8ac0d7b4b883c7987e78a85465dedaf821ccaa7c99402b81d	launcher.nro
 github	https://github.com/Clutch0011/melonDS-NX2/releases/download/v1.0-beta/melonDS-NX2.nro
+app	devilutionx	nro	Switch-2-port	DevilutionX	Cerebral-Context / DevilutionX contributors	Games	Switch 2 port of the DevilutionX engine. Requires kaiHEN and game data from your own Diablo installation. Put DIABDAT.MPQ next to the installed NRO.
+repository	https://github.com/Cerebral-Context/DevilutionX
+file	33746527	a359e948c6940bec70bc6b619bedf5e676717093aaa07dee5af64adf24f397ff	launcher.nro
+github	https://github.com/Cerebral-Context/DevilutionX/releases/download/Switch-2-port/devilutionx.nro
