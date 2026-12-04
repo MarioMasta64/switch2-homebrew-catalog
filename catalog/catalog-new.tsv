@@ -263,3 +263,7 @@ app	wiliwili-plus	REPLACE	1.6.3	wiliwili-plus	thedavidweng / wiliwili contributo
 repository	https://github.com/thedavidweng/wiliwili-plus
 file	42032383	4170ab02530cdf7bc9869d04bc6e7c403af91431c119525eb839fdc3dd9eb157	launcher.nro
 github	https://github.com/thedavidweng/wiliwili-plus/releases/download/v1.6.3/wiliwili-plus.nro
+app	buttonbreak-switch2	REPLACE	1.0	Button Break	StrongEnough295	Games	Switch 2 port of Button Break, a short homebrew game about pressing the right buttons.
+repository	https://github.com/StrongEnough295/ButtonBreakSwitch2
+file	525828	9b294f303d44dc0e5c71f18087609e1be9e6cf8897bc1366ba785c31743c2947	launcher.nro
+github	https://github.com/StrongEnough295/ButtonBreakSwitch2/releases/download/v1.0/ButtonBreakSwitch2.nro
