@@ -191,3 +191,11 @@ app	kaireader	nro	1.3.0	KaiReader	mizuiroame	Media	Read DRM-free EPUB, PDF and c
 repository	https://github.com/mizuiroame/kaireader
 file	27298530	5cfe652f4a3e56e41814ffe177411cb98046c92f94953a170a45c68c6dd0987b	launcher.nro
 github	https://github.com/mizuiroame/kaireader/releases/download/v1.3.0/KaiReader.nro
+app	openrct2	nro	1.0-ounce	OpenRCT2	souldbminerr / OpenRCT2 team	Games	Switch 2 port of OpenRCT2 with mouse and gamepad controls. Requires your own RollerCoaster Tycoon data in /switch/openrct2/rct2/ (or rct1/ for RCT1). The download contains the engine, not the original game.
+repository	https://github.com/souldbminerr/OpenRCT2-Switch
+file	34373336	9c129e383c5f48186ca46a10e7ed1c221e4057b8e4943bff01a8a2d18a7782f4	launcher.nro
+github	https://github.com/souldbminerr/OpenRCT2-Switch/releases/download/v1.0-ounce/openrct2.nro
+app	ouncesx2	nro	1.1	OunceSX2	nyathea / ARMSX2 contributors	Emulators	PlayStation 2 emulator for Switch 2 under kaiHEN, based on ARMSX2 and PCSX2. Supply your own BIOS and game dumps. This is the OunceSX2 release from nyathea.
+repository	https://github.com/nyathea/OunceSX2
+file	43124194	5365cdec6953b6ae95b9ff083a97fbb71fb3ba11ad2287b155fe413a726b2f2f	launcher.nro
+github	https://github.com/nyathea/OunceSX2/releases/download/1.1/OunceSX2.nro
