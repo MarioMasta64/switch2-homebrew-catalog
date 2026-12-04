@@ -198,3 +198,7 @@ app	bad-apple	nro	bad_apple_ounce	Bad Apple!	souldbminerr	Media	Bad Apple audiov
 repository	https://github.com/souldbminerr/bad-apple-switch
 file	59259489	8f097312ab4ebe073aa70edf6830a085255e8880bfa351befedb01321e6f9c02	launcher.nro
 github	https://github.com/souldbminerr/bad-apple-switch/releases/download/bad_apple_ounce/bad-apple-switch.nro
+app	kailocale	nro	0.1.1	KaiLocale	thedavidweng	Tools	Change the Switch 2 system language from homebrew. Lists languages reported by the console and works offline. Tested upstream on firmware 23.0.1 with kaiHEN.
+repository	https://github.com/thedavidweng/kailocale
+file	2938427	5d1c92bed97978d747e80b3f3714b8788e3fbc5333bcbb174d0dd5b2a0f93983	launcher.nro
+github	https://github.com/thedavidweng/kailocale/releases/download/v0.1.1/KaiLocale.nro
