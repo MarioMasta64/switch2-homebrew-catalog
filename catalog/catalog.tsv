@@ -187,3 +187,7 @@ app	kailocale	nro	0.1.1	KaiLocale	thedavidweng	Tools	Change the Switch 2 system 
 repository	https://github.com/thedavidweng/kailocale
 file	2938427	5d1c92bed97978d747e80b3f3714b8788e3fbc5333bcbb174d0dd5b2a0f93983	launcher.nro
 github	https://github.com/thedavidweng/kailocale/releases/download/v0.1.1/KaiLocale.nro
+app	kaireader	nro	1.3.0	KaiReader	mizuiroame	Media	Read DRM-free EPUB, PDF and comics from the SD card, network folders or an OPDS book server. Also supports RSS and Atom feeds.
+repository	https://github.com/mizuiroame/kaireader
+file	27298530	5cfe652f4a3e56e41814ffe177411cb98046c92f94953a170a45c68c6dd0987b	launcher.nro
+github	https://github.com/mizuiroame/kaireader/releases/download/v1.3.0/KaiReader.nro
