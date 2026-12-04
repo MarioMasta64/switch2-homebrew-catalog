@@ -171,3 +171,11 @@ app	mgba	nro	1.0.0	mGBA	jackspence7 / mGBA team	Emulators	Native mGBA port for S
 repository	https://github.com/jackspence7/GBA-kaiHEN
 file	18192371	d36444da81498d6cae058745117f659a3cfb3d2fffb609bfbcf05a4a98c820ae	launcher.nro
 github	https://github.com/jackspence7/GBA-kaiHEN/releases/download/v1.0.0/mgba.nro
+app	pksm	nro	10.4.0-switch2-1	PKSM	FlagBrew / wowilookgood	Tools	Manage compatible Pokemon game saves and organize local collections.
+repository	https://github.com/wowilookgood/PKSM
+file	28274964	5d406215feba4c33483829855b21eaad18be5e2142b0ab3204dc2e3d63a2f860	launcher.nro
+github	https://github.com/wowilookgood/PKSM/releases/download/10.4.0-switch2-1/PKSM-hen.nro
+app	switchfin-nx2	nro	1.0.3	Switchfin NX2	Lucaspec72 / Switchfin contributors	Media	Native Jellyfin client using the Switch 2 port by Lucaspec72. Requires access to your Jellyfin server. This is the dedicated Switch 2 build.
+repository	https://github.com/Lucaspec72/switchfin
+file	42790523	3b21d33743423385313411fcc890932ce186f846ee3752d782dbcf6428b53e9e	launcher.nro
+github	https://github.com/Lucaspec72/switchfin/releases/download/1.0.3/SwitchfinNX2.nro
