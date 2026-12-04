@@ -309,3 +309,8 @@ app	nxengine-evo	nro	2.6.5-oz	NXEngine-evo (Switch 2)	ya-v-ia / NXEngine-evo con
 repository	https://github.com/ya-v-ia/ounce-nxengine-evo
 file	58013138	47d456b3b221db54b6a2f8ada0d0c56549f90f9d0a8808df1ce1bb440256e30f	launcher.nro
 github	https://github.com/ya-v-ia/ounce-nxengine-evo/releases/download/v2.6.5-oz/Ounce-NXEngine-Evo-2.6.5.nro
+app	scummvm	nro-zip	2026.4.0-s2.5	ScummVM-S2	Netfreak25	Emulators	Prerelease with the default engine set and Joy-Con 2 mouse support. Supply your own adventure game files.
+repository	https://github.com/Netfreak25/scummvm-s2
+file	124621954	6c3f489673a275da106134cf85f4548f8f4b0d80903becdc516ed71e3130c53d	launcher.nro
+zip	121614261	0b82c8cae25bab4aaafbcc1283b8292a51b483631ba9d8ad990d752a29e88a08	scummvm/scummvm.nro
+github	https://github.com/Netfreak25/scummvm-s2/releases/download/v2026.4.0-s2.5/scummvm-s2-2026.4.0-s2.5-default-engines.zip
