@@ -276,7 +276,7 @@ app	melonds-nx2	nro	1.0-beta	melonDS-NX2	Clutch0011 / melonDS contributors	Emula
 repository	https://github.com/Clutch0011/melonDS-NX2
 file	20903462	15dec1c3d0e760b8ac0d7b4b883c7987e78a85465dedaf821ccaa7c99402b81d	launcher.nro
 github	https://github.com/Clutch0011/melonDS-NX2/releases/download/v1.0-beta/melonDS-NX2.nro
-app	ounsu	nro-zip	2026.1117.0	NoelleTGS	Games	Experimental osu! lazer port for Switch 2. Beatmaps and settings are stored in /switch/ounsu/osu/.
+app	ounsu	nro-zip	2026.1117.0	ounsu!	NoelleTGS	Games	Experimental osu! lazer port for Switch 2. Beatmaps and settings are stored in /switch/ounsu/osu/.
 repository	https://github.com/NoelleTGS/ounsu
 file	177836945	3fae5befe494f20b3049a3cda2afee555b87438346d50c3aff79a42f2132a94d	launcher.nro
 zip	186145460	f8ee9fdbb015dd516141382b25f6dd3a2d82c26119f6a92f2156b55eec169f8d	switch/ounsu/ounsu.nro
