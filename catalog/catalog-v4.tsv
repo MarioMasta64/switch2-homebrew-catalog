@@ -275,3 +275,7 @@ repository	https://github.com/ac1dburnz/melonDS-switch2
 file	18606615	a345f29e8ac4266e202d83bb85fad17394a9bc19b27b2386d56fa2e64ec9d97f	launcher.nro
 zip	5864631	1bc6c7029219a42cdb6e256a895724da952a6a1251054f4450b7c804cf6db275	switch/melonds/melonds-switch2.nro
 github	https://github.com/ac1dburnz/melonDS-switch2/releases/download/v0.8.3-s2-test.1/melonds-switch2-experimental.zip
+app	punktfunk	nro	0.1.0	PunktFunk	d0vere / punktfunk contributors	Media	Stream PC games to Switch 2 over your home network. Requires the punktfunk host on your PC, kaiHEN and full application memory. Handheld mode is recommended by the port author; pair with the PIN shown by your host.
+repository	https://github.com/d0vere/punktfunk-client-switch2
+file	41140096	7f8a533dd07cdd7a338cd0b1612982ccb4819d03cee1c7664349a030b2c28457	launcher.nro
+github	https://github.com/d0vere/punktfunk-client-switch2/releases/download/v0.1.0/punktfunk-switch2.nro
