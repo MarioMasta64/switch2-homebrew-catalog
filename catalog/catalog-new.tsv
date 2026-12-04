@@ -243,3 +243,11 @@ app	internal-speakers	REPLACE	1.0.0-ounce	Force Internal Speakers	souldbminerr /
 repository	https://github.com/souldbminerr/switch_internal_speakers_nro
 file	364711	4c2c1eab0f6114122a5216938ff027d70c7e27ded3ab728b35317ba09d1d9bff	launcher.nro
 github	https://github.com/souldbminerr/switch_internal_speakers_nro/releases/download/v1.0.0-ounce/switch_internal_speakers_nro.nro
+app	kairadio	REPLACE	1.7.0	KaiRadio	mizuiroame	Media	Listen to internet radio and podcasts on Switch 2 under kaiHEN. Browse stations by country or genre, search by name and save favourites. Requires an internet connection.
+repository	https://github.com/mizuiroame/kairadio
+file	22049107	c0945c76b63e65b82203abd0e387fd9f2a25ec252c23cf7330866327634c7534	launcher.nro
+github	https://github.com/mizuiroame/kairadio/releases/download/v1.7.0/KaiRadio.nro
+app	melonds-nx2	REPLACE	1.0-beta	melonDS-NX2	Clutch0011 / melonDS contributors	Emulators	Beta Nintendo DS emulator for Switch 2. Uses FreeBIOS by default and can also use your own BIOS and firmware. Supply your own DS games.
+repository	https://github.com/Clutch0011/melonDS-NX2
+file	20903462	15dec1c3d0e760b8ac0d7b4b883c7987e78a85465dedaf821ccaa7c99402b81d	launcher.nro
+github	https://github.com/Clutch0011/melonDS-NX2/releases/download/v1.0-beta/melonDS-NX2.nro
