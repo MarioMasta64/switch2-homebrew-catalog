@@ -289,3 +289,7 @@ repository	https://github.com/DidierSardine/UZDoom-NX2
 file	35959386	abdfa158ef98772b877be05c87800894bf520e4e6aa7780b9057adf52c16247a	launcher.nro
 zip	54037132	477f65b7a85bc35994556466e04b5a9177f17249d32dfcf48c1b195ea6ef07d8	switch/uzdoom-nx2/uzdoom-nx2.nro
 github	https://github.com/DidierSardine/UZDoom-NX2/releases/download/v0.1.4/UZDoom-NX2-0.1.4.zip
+app	wiliwili-plus	nro	1.6.3	wiliwili-plus	thedavidweng / wiliwili contributors	Media	Bilibili video client for Switch 2 with danmaku, playback settings and multiple CDN options. Requires kaiHEN and an internet connection.
+repository	https://github.com/thedavidweng/wiliwili-plus
+file	42032383	4170ab02530cdf7bc9869d04bc6e7c403af91431c119525eb839fdc3dd9eb157	launcher.nro
+github	https://github.com/thedavidweng/wiliwili-plus/releases/download/v1.6.3/wiliwili-plus.nro
