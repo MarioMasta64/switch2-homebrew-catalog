@@ -85,10 +85,6 @@ app	cemu-nx2	REPLACE	1.4.1	Cemu-NX2 (TheAJLive)	TheAJLive / Cemu team	Emulators	
 repository	https://github.com/TheAJLive/Cemu-NX2
 file	89892006	2e3faff528d0928bf48c5bd48743d62c31e58a45dd4d5b8fe080804a2c81643d	launcher.nro
 github	https://github.com/TheAJLive/Cemu-NX2/releases/download/v1.4.1/cemu-switch2.nro
-app	sw2nes	REPLACE	2.18.0	SW2NES	Rodpad	Emulators	Play your local NES and Famicom games on Switch 2. Includes save states and on-screen playback settings.
-repository	https://github.com/Rodpad/SW2NES
-file	23399030	0f3ec8dd8f8c498fccf8e0a523c08bd81989ba125fa61c022d3d0216910cf468	launcher.nro
-github	https://github.com/Rodpad/SW2NES/releases/download/v2.18.0/sw2nes.nro
 app	sw2transfer	REPLACE	2.0.2	SW2Transfer	Rodpad	Tools	Multi-connection file transfer and file management server for Switch 2. Use the upstream sw2xfer.py client on your PC; see the repository for setup.
 repository	https://github.com/Rodpad/SW2Transfer
 file	21380645	7738e3263b0396a182c9088d0ff4531702019d3c887d81a5e245b39c323e3854	launcher.nro
@@ -97,6 +93,10 @@ app	ppsspp-xitrix	REPLACE	0.1.0	PPSSPP (XITRIX GameShare)	XITRIX / PPSSPP contri
 repository	https://github.com/XITRIX/ppsspp-nx2
 file	66816508	9351dbb8cc4950c204d8ddf9d962fdaab05e6ed28e2ace754d3a25d79afdaff3	launcher.nro
 github	https://github.com/XITRIX/ppsspp-nx2/releases/download/v0.1.0/PPSSPP-NX2.nro
+app	sw2nes	REPLACE	2.18.0	SW2NES	Rodpad	Emulators	Play your local NES and Famicom games on Switch 2. Includes save states and on-screen playback settings.
+repository	https://github.com/Rodpad/SW2NES
+file	23399030	0f3ec8dd8f8c498fccf8e0a523c08bd81989ba125fa61c022d3d0216910cf468	launcher.nro
+github	https://github.com/Rodpad/SW2NES/releases/download/v2.18.0/sw2nes.nro
 app	eden	REPLACE	0.7.0	Eden (Switch 2 PoC)	Olmectron / Eden contributors	Emulators	Experimental Switch 1 emulator running on Switch 2 under kaiHEN. Supply your own games and keys in /switch/eden/.local/share/eden/keys/. Expect crashes, stutter and missing graphics; one player, no touch or guest networking. No games, keys or firmware are included.
 repository	https://github.com/Olmectron/eden-switch2-poc
 file	42547397	6e690fcf5f6942bf52bbf1d455d344f3c8fd42309dcda9cc11f71bfcc691877c	launcher.nro
