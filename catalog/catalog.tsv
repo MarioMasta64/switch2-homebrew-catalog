@@ -117,14 +117,14 @@ app	checkpoint	nro	5.3.0-switch2-3	Checkpoint	FlagBrew / wowilookgood	Tools	Back
 repository	https://github.com/wowilookgood/Checkpoint
 file	21403221	29ce2ebe25d5c2e2abfff034c35ea1d3b89cfd49c9e955face32e4945b51633b	launcher.nro
 github	https://github.com/wowilookgood/Checkpoint/releases/download/v5.3.0-switch2-3/Checkpoint-hen.nro
-app	ouncemtp	nro	1.0.0	OunceMTP	venustrikes	Tools	USB MTP file transfer between a PC and the Switch 2 SD card. Connect a USB data cable and use an MTP-capable file manager on the PC. No network connection is required.
-repository	https://github.com/venustrikes/ouncemtp
-file	485320	7b4ffab4396f6d94f9832f8301ccf3dff5fdf20ae3f8c0ff6e91a04a58acab17	launcher.nro
-github	https://github.com/venustrikes/ouncemtp/releases/download/v1.0.0/ouncemtp.nro
 app	jksv-ns2	nro	1.0.2	JKSV-NS2	Aster145 / J-D-K (JK)	Tools	Save manager port for Switch 2 under kaiHEN. Back up and restore saves; backups are stored in /JKSV/. Close games before restoring. The interface defaults to Simplified Chinese; English and Japanese are available in Settings after restarting.
 repository	https://github.com/Aster145/JKSV-NS2
 file	20666727	0ecc78915df63cefba0229102e7b378d1fefcbcfe424345125e2998553ca317c	launcher.nro
 github	https://github.com/Aster145/JKSV-NS2/releases/download/v1.0.2/JKSV-NS2-1.0.2.nro
+app	ouncemtp	nro	1.0.0	OunceMTP	venustrikes	Tools	USB MTP file transfer between a PC and the Switch 2 SD card. Connect a USB data cable and use an MTP-capable file manager on the PC. No network connection is required.
+repository	https://github.com/venustrikes/ouncemtp
+file	485320	7b4ffab4396f6d94f9832f8301ccf3dff5fdf20ae3f8c0ff6e91a04a58acab17	launcher.nro
+github	https://github.com/venustrikes/ouncemtp/releases/download/v1.0.0/ouncemtp.nro
 app	sw2ps2	nro	1.8.0	SW2PS2	Rodpad / OunceSX2 contributors	Emulators	Early PlayStation 2 emulator for Switch 2 under kaiHEN, based on OunceSX2. Supply your own BIOS in /bios/ps2 and game dumps in /roms/ps2, or configure other folders. Includes per-game settings, save states and experimental Multitap support.
 repository	https://github.com/Rodpad/SW2PS2
 file	54924317	d22d53b2787a15524985641bbe71eaf3b1608d2813d4c8a0c22e91e1935596a7	launcher.nro
@@ -261,6 +261,10 @@ app	melonds-nx2	nro	1.1	melonDS-NX2	Clutch0011 / melonDS contributors	Emulators	
 repository	https://github.com/Clutch0011/melonDS-NX2
 file	21218854	2ffd0259d0dd15602b24cda6305780bede76bb48a8ef2198b5f8c5b82b54adee	launcher.nro
 github	https://github.com/Clutch0011/melonDS-NX2/releases/download/v1.1/melonDS-NX2.nro
+app	wiliwili-plus	nro	1.6.3	wiliwili-plus	thedavidweng / wiliwili contributors	Media	Bilibili video client for Switch 2 with danmaku, playback settings and multiple CDN options. Requires kaiHEN and an internet connection.
+repository	https://github.com/thedavidweng/wiliwili-plus
+file	42032383	4170ab02530cdf7bc9869d04bc6e7c403af91431c119525eb839fdc3dd9eb157	launcher.nro
+github	https://github.com/thedavidweng/wiliwili-plus/releases/download/v1.6.3/wiliwili-plus.nro
 app	devilutionx	nro	Switch-2-port	DevilutionX	Cerebral-Context / DevilutionX contributors	Games	Switch 2 port of the DevilutionX engine. Requires kaiHEN and game data from your own Diablo installation. Put DIABDAT.MPQ next to the installed NRO.
 repository	https://github.com/Cerebral-Context/DevilutionX
 file	33746527	a359e948c6940bec70bc6b619bedf5e676717093aaa07dee5af64adf24f397ff	launcher.nro
@@ -277,10 +281,6 @@ app	punktfunk	nro	0.1.0	PunktFunk	d0vere / punktfunk contributors	Media	Stream P
 repository	https://github.com/d0vere/punktfunk-client-switch2
 file	41140096	7f8a533dd07cdd7a338cd0b1612982ccb4819d03cee1c7664349a030b2c28457	launcher.nro
 github	https://github.com/d0vere/punktfunk-client-switch2/releases/download/v0.1.0/punktfunk-switch2.nro
-app	wiliwili-plus	nro	1.6.3	wiliwili-plus	thedavidweng / wiliwili contributors	Media	Bilibili video client for Switch 2 with danmaku, playback settings and multiple CDN options. Requires kaiHEN and an internet connection.
-repository	https://github.com/thedavidweng/wiliwili-plus
-file	42032383	4170ab02530cdf7bc9869d04bc6e7c403af91431c119525eb839fdc3dd9eb157	launcher.nro
-github	https://github.com/thedavidweng/wiliwili-plus/releases/download/v1.6.3/wiliwili-plus.nro
 app	buttonbreak-switch2	nro	1.0	Button Break	StrongEnough295	Games	Switch 2 port of Button Break, a short homebrew game about pressing the right buttons.
 repository	https://github.com/StrongEnough295/ButtonBreakSwitch2
 file	525828	9b294f303d44dc0e5c71f18087609e1be9e6cf8897bc1366ba785c31743c2947	launcher.nro
