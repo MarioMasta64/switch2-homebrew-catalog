@@ -75,10 +75,10 @@ app	cheeky-nands	nro	0.2	Cheeky NANDs	s8n	Tools	Back up storage partitions from 
 repository	https://github.com/s8n/cheeky-nands
 file	465093	2678c16289142725fbe35cb6420227fca56d9917a1d819ab93e22927b5ae9587	launcher.nro
 github	https://github.com/s8n/cheeky-nands/releases/download/v0.2/cheeky-nands-switch2.nro
-app	n-launcher	nro	0.0.33	N Launcher	davidkalil10	Tools	Prepare and launch your own Switch 2 game backups in NUP format. Switch 1 backup support is experimental. Requires a compatible kaiHEN runtime and the setup described by the developer.
+app	n-launcher	nro	0.0.34	N Launcher	davidkalil10	Tools	Prepare and launch your own Switch 2 game backups in NUP format. Switch 1 backup support is experimental. Requires a compatible kaiHEN runtime and the setup described by the developer.
 repository	https://github.com/davidkalil10/n-launcher
-file	20505799	81012822bc74b30c59a8bee8f7a72a59b02094f5547b39e119939543fa894961	launcher.nro
-github	https://github.com/davidkalil10/n-launcher/releases/download/v0.0.33/n-launcher.nro
+file	20509895	3910fef1511d02c2dd5c20f9a8db60db91bc747144d8d71b343bfc6cb8dbfcc3	launcher.nro
+github	https://github.com/davidkalil10/n-launcher/releases/download/v0.0.34/n-launcher.nro
 app	nx-torrent-player	nro	0.6.0	NX Torrent Player	shodowlo	Media	Native media player for Switch 2 with Stremio-style streaming features. This entry uses the dedicated NX2 binary; an internet connection and upstream setup may be required.
 repository	https://github.com/shodowlo/NX-torrent-player
 file	43724259	88ebc6e64373d5017d2f29ae04b44caca1dd8fbebe0fb7c0b806769735c9456c	launcher.nro
@@ -347,3 +347,8 @@ repository	https://github.com/OverkillLabs3/sdbench-nx2
 file	18511151	1c2d32d4e17c9e97ab380e8395192382b6b36c57d32cff34ca9d5abb2ce04609	launcher.nro
 zip	6272776	6828ce9ac7a0a6dcac2586f7b317876bf2d4462c42a4b69e3916d65357908b90	switch/sdbench.nro
 github	https://github.com/OverkillLabs3/sdbench-nx2/releases/download/v1.0.0/sdbench-nx2-1.0.0.zip
+app	sphaira	nro-zip	1.1.2	Sphaira	NaGaa95	Tools	A homebrew menu for the Nintendo Switch.
+repository	https://github.com/NaGaa95/sphaira
+file	4650417	653868228e4b45c483560b93bfbd2661449b64ca8f10b473399114427b42c9e9	launcher.nro
+zip	4602246	6f51373b3b7e34691626e1a2eb4a74f3e2596d83ac8c34ed0fbf293d3a7971e1	nx2/switch/sphaira/sphaira.nro
+github	https://github.com/NaGaa95/sphaira/releases/download/1.1.2/sphaira.zip
