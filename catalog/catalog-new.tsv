@@ -45,10 +45,10 @@ app	dolphin	REPLACE	1.2.3	Dolphin	NaGaa95 / Dolphin team	Emulators	GameCube and 
 repository	https://github.com/NaGaa95/dolphin-nx
 file	92144300	c90089f92356a2ee6d923a1a7721c4999dd9595cd26f2900d671a0dd2453c1f3	launcher.nro
 github	https://github.com/NaGaa95/dolphin-nx/releases/download/1.2.3/dolphin-nx2.nro
-app	vita3k-nx2	REPLACE	1.4.3	Vita3K-nx2	NaGaa95 / Vita3K contributors	Emulators	PlayStation Vita emulator for Switch 2 with Vulkan and GameShare. Use full application memory and supply your own firmware, fonts, games and licenses.
+app	vita3k-nx2	REPLACE	1.4.4	Vita3K-nx2	NaGaa95 / Vita3K contributors	Emulators	PlayStation Vita emulator for Switch 2 with Vulkan and GameShare. Use full application memory and supply your own firmware, fonts, games and licenses.
 repository	https://github.com/NaGaa95/Vita3K-nx
-file	81120144	e292bf3819a697d339583c8a035208cb1403b2dad5b87687b7aa3427288cbea1	launcher.nro
-github	https://github.com/NaGaa95/Vita3K-nx/releases/download/1.4.3/Vita3K-NX2.nro
+file	81394624	cb70ac724c7c0a8007b6218b19aaacb12b336612acfd009d8f6ad028e3bfd33b	launcher.nro
+github	https://github.com/NaGaa95/Vita3K-nx/releases/download/1.4.4/Vita3K-NX2.nro
 app	chromium-nx	REPLACE	0.2.0	Chromium NX (Switch 2)	shodowlo	Tools	Chromium browser for Switch 2 under kaiHEN. The first launch downloads a Chromium image of about 411 MiB. If it fails to start after installing through Cheese, use the manual path /switch/chromium-nx/chromium-nx2.nro.
 repository	https://github.com/shodowlo/chromium-nx
 file	39704030	68652106987d72abd3423b43fff5e4d5f1499ff167e8197c178559e49f0aeab2	launcher.nro
@@ -257,10 +257,10 @@ app	kairadio	REPLACE	1.7.0	KaiRadio	mizuiroame	Media	Listen to internet radio an
 repository	https://github.com/mizuiroame/kairadio
 file	22049107	c0945c76b63e65b82203abd0e387fd9f2a25ec252c23cf7330866327634c7534	launcher.nro
 github	https://github.com/mizuiroame/kairadio/releases/download/v1.7.0/KaiRadio.nro
-app	melonds-nx2	REPLACE	1.0-beta	melonDS-NX2	Clutch0011 / melonDS contributors	Emulators	Beta Nintendo DS emulator for Switch 2. Uses FreeBIOS by default and can also use your own BIOS and firmware. Supply your own DS games.
+app	melonds-nx2	REPLACE	1.1	melonDS-NX2	Clutch0011 / melonDS contributors	Emulators	Beta Nintendo DS emulator for Switch 2. Uses FreeBIOS by default and can also use your own BIOS and firmware. Supply your own DS games.
 repository	https://github.com/Clutch0011/melonDS-NX2
-file	20903462	15dec1c3d0e760b8ac0d7b4b883c7987e78a85465dedaf821ccaa7c99402b81d	launcher.nro
-github	https://github.com/Clutch0011/melonDS-NX2/releases/download/v1.0-beta/melonDS-NX2.nro
+file	21218854	2ffd0259d0dd15602b24cda6305780bede76bb48a8ef2198b5f8c5b82b54adee	launcher.nro
+github	https://github.com/Clutch0011/melonDS-NX2/releases/download/v1.1/melonDS-NX2.nro
 app	devilutionx	REPLACE	Switch-2-port	DevilutionX	Cerebral-Context / DevilutionX contributors	Games	Switch 2 port of the DevilutionX engine. Requires kaiHEN and game data from your own Diablo installation. Put DIABDAT.MPQ next to the installed NRO.
 repository	https://github.com/Cerebral-Context/DevilutionX
 file	33746527	a359e948c6940bec70bc6b619bedf5e676717093aaa07dee5af64adf24f397ff	launcher.nro
