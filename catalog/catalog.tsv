@@ -297,7 +297,7 @@ app	nxengine-evo	nro	2.6.5-oz	NXEngine-evo (Switch 2)	ya-v-ia / NXEngine-evo con
 repository	https://github.com/ya-v-ia/ounce-nxengine-evo
 file	58013138	47d456b3b221db54b6a2f8ada0d0c56549f90f9d0a8808df1ce1bb440256e30f	launcher.nro
 github	https://github.com/ya-v-ia/ounce-nxengine-evo/releases/download/v2.6.5-oz/Ounce-NXEngine-Evo-2.6.5.nro
-app	beatsaber	nro	1408-0.2.0	Beat Saber	RobinVRL	Games	Beatsaber port for the Nintendo Switch & Nintendo Switch 2. Needs your own Beat Saber Quest 1.40.8 APK and main.1716.com.beatgames.beatsaber.obb, staged into sdmc:/switch/beat-saber-1408/ with prepare-sd.ps1 (use -IncludeMods for MultiplayerCore/BeatTogether)
+app	beatsaber	nro	1408-0.2.0	Beat Saber	RobinVRL	Games	Beatsaber port for the Nintendo Switch & Nintendo Switch 2. Needs your own Beat Saber Quest 1.40.8 APK and main.1716.com.beatgames.beatsaber.obb, staged into sdmc:/switch/beat-saber-1408/ with prepare-sd.ps1 (use -IncludeMods for MultiplayerCore/BeatTogether).
 repository	https://github.com/RobinVRL/Beatsaber-NSW
 file	31646228	9e2d1defc6e5125dc235a73e3e1b9971c18610831128fd6625f5543c6b30bb93	launcher.nro
 github	https://github.com/RobinVRL/Beatsaber-NSW/releases/download/v1408-0.2.0/BeatSaber1408NS2.nro
@@ -305,19 +305,23 @@ app	local-update-tool	nro	1.1.0	Local Update Tool	AlexTech01	Tools	Homebrew tool
 repository	https://github.com/AlexTech01/local-update-tool
 file	559301	f2cb0f41845ad767e271fae0d83a7d03893a01ea32e09693a00255875846dadc	launcher.nro
 github	https://github.com/AlexTech01/local-update-tool/releases/download/1.1.0/local-update-tool.nro
-app	seedswap	nro	1.6.2	SeedSwap	Hinoaaaaaf212	Tools	Play your Switch 1 games on a Switch 2. SeedSwap runs them in place of Seedsow Lullaby or another game you have installed, or puts them on the HOME menu with their own icon. SeedSwap can brick your console. Nintendo can ban your console for putting games on the HOME menu
+app	seedswap	nro	1.6.2	SeedSwap	Hinoaaaaaf212	Tools	Play your Switch 1 games on a Switch 2. SeedSwap runs them in place of Seedsow Lullaby or another game you have installed, or puts them on the HOME menu with their own icon. SeedSwap can brick your console. Nintendo can ban your console for putting games on the HOME menu.
 repository	https://github.com/Hinoaaaaaf212/SeedSwap
 file	2246750	80d0cde46a397c2faad2d11aee4dede61571f1842efa3fa510015e67760fbeee	launcher.nro
 github	https://github.com/Hinoaaaaaf212/SeedSwap/releases/download/v1.6.2/seedswap.nro
-app	ns2-fwftp	nro	1.2.0	NS2 Firmware FTP	Onijuiku_	Tools	A kaiHEN homebrew app (NRO) that serves your Switch 2's installed system firmware (every system program and system data title) over read-only FTP on port 1337, so you can copy it to a PC. Nothing is written to the SD card except sdmc:/switch/ns2-fwftp/log.txt
+app	ns2-fwftp	nro	1.2.0	NS2 Firmware FTP	Onijuiku_	Tools	A kaiHEN homebrew app (NRO) that serves your Switch 2's installed system firmware (every system program and system data title) over read-only FTP on port 1337, so you can copy it to a PC. Nothing is written to the SD card except sdmc:/switch/ns2-fwftp/log.txt.
 repository	https://github.com/onijuiku-rgb/NS2-FWFTP
 file	425086	c6f620e00a3859da0203de6a4f59016b5f7258052cee83b80ccdd109f0f2a66d	launcher.nro
 github	https://github.com/onijuiku-rgb/NS2-FWFTP/releases/download/v1.2.0/ns2-fwftp.nro
-app	miiport	nro	0.2.0	MiiPort	 Arian Kordi	Tools	A Nintendo Switch homebrew for importing and exporting Miis. Supports Miis placed in sd:/MiiPort/Miis/ in the following formats: jpeg (requires mii qr key), charinfo (can be .bin), nfif (can be .dat), coredata, or storedata, see repo for more info
+app	miiport	nro	0.2.0	MiiPort	 Arian Kordi	Tools	A Nintendo Switch homebrew for importing and exporting Miis. Supports Miis placed in sd:/MiiPort/Miis/ in the following formats: jpeg (requires mii qr key), charinfo (can be .bin), nfif (can be .dat), coredata, or storedata, see repo for more info.
 repository	https://github.com/ariankordi/MiiPortS2
 file	18947841	2129a2d3e1a898b125fb6fec797ba5243c8b0459c487bf219bf48516d152c307	launcher.nro
 github	https://github.com/ariankordi/MiiPortS2/releases/download/0.2.0/MiiPort-Switch2.nro
-app	ouncecake	nro	0.2.8	OunceCake-KaiHen	 Yetoo123	Tools	OunceCake kaiHEN fork: dump base / updates / DLC / DLC-updates of installed titles. This fork adds an experimental kaiHEN NRO (kaihen/). Use it cautiously and at your own risk. It depends on kaiHEN, a homebrew enabler that its own authors describe as a work in progress with full system access that can brick a console. See repo for more info
+app	ouncecake	nro	0.2.8	OunceCake-KaiHen	 Yetoo123	Tools	OunceCake kaiHEN fork: dump base / updates / DLC / DLC-updates of installed titles. This fork adds an experimental kaiHEN NRO (kaihen/). Use it cautiously and at your own risk. It depends on kaiHEN, a homebrew enabler that its own authors describe as a work in progress with full system access that can brick a console. See repo for more info.
 repository	https://github.com/xiangpenpendexiaoye/OunceCake-kaiHEN-full
 file	867946	118e1640829f23c905360b7ee2b541f41df4bb924ba0e0f293e064c2010bc9d6	launcher.nro
 github	https://github.com/xiangpenpendexiaoye/OunceCake-kaiHEN-full/releases/download/v0.2.8/ouncecake-card.nro
+app	hozon	nro	0.2.4	Hozon - Switch 2 Save Sync	 TheOcarinaGuy	Tools	Hozon keeps a folder of save data in sync between a jailbroken Switch 2 and a PC. The console mounts its saves the way JKSV does and talks HTTP to a small server on the PC; that server exposes the folder you pick, so whatever you already use to move files between your machines (Syncthing, rsync, a NAS, a USB stick) carries the saves from there. See Repo for server.
+repository	https://github.com/theOcarinaGuy/hozon-switch2
+file	23401682	d041209e7900bb4a676bfc85c8495296b1f8175417abc6d626a922c6d04b1f81	launcher.nro
+github	https://github.com/theOcarinaGuy/hozon-switch2/releases/download/v0.2.4/hozon.nro
