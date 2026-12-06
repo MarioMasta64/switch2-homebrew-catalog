@@ -301,3 +301,11 @@ app	beatsaber	nro	1408-0.2.0	Beat Saber	RobinVRL	Games	Beatsaber port for the Ni
 repository	https://github.com/RobinVRL/Beatsaber-NSW
 file	31646228	9e2d1defc6e5125dc235a73e3e1b9971c18610831128fd6625f5543c6b30bb93	launcher.nro
 github	https://github.com/RobinVRL/Beatsaber-NSW/releases/download/v1408-0.2.0/BeatSaber1408NS2.nro
+app	local-update-tool	nro	1.1.0	Local Update Tool	AlexTech01	Tools	Homebrew tool for modded Switch 2s running kaiHEN to allow installing game updates from other consoles through "Match Version With Local Users" that would normally be rejected.
+repository	https://github.com/AlexTech01/local-update-tool
+file	559301	f2cb0f41845ad767e271fae0d83a7d03893a01ea32e09693a00255875846dadc	launcher.nro
+github	https://github.com/AlexTech01/local-update-tool/releases/download/1.1.0/local-update-tool.nro
+app	seedswap	nro	1.6.2	SeedSwap	Hinoaaaaaf212	Tools	Play your Switch 1 games on a Switch 2. SeedSwap runs them in place of Seedsow Lullaby or another game you have installed, or puts them on the HOME menu with their own icon. SeedSwap can brick your console. Nintendo can ban your console for putting games on the HOME menu
+repository	https://github.com/Hinoaaaaaf212/SeedSwap
+file	2246750	80d0cde46a397c2faad2d11aee4dede61571f1842efa3fa510015e67760fbeee	launcher.nro
+github	https://github.com/Hinoaaaaaf212/SeedSwap/releases/download/v1.6.2/seedswap.nro
