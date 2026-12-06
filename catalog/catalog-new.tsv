@@ -325,7 +325,23 @@ app	hozon	REPLACE	0.2.4	Hozon - Switch 2 Save Sync	 TheOcarinaGuy	Tools	Hozon ke
 repository	https://github.com/theOcarinaGuy/hozon-switch2
 file	23401682	d041209e7900bb4a676bfc85c8495296b1f8175417abc6d626a922c6d04b1f81	launcher.nro
 github	https://github.com/theOcarinaGuy/hozon-switch2/releases/download/v0.2.4/hozon.nro
-app	kaibench	REPLACE	0.1.0	KaiBench	 thedavidweng	Tools	KaiBench is an offline, controller-first performance benchmark and hardware diagnostics NRO for Nintendo Switch 2 consoles. It measures CPU, memory, and Vulkan (OunceVK) GPU subsystems with a Horizon-styled interface, and persists every run as an atomic JSON v1 report for local history and A/B comparison.
+app	kaibench	REPLACE	0.1.0	KaiBench	 thedavidweng	Tools	KaiBench is a performance benchmark and hardware diagnostics NRO for Nintendo Switch 2 consoles. It measures CPU, memory, and Vulkan (OunceVK) GPU subsystems with a Horizon-styled interface, and persists every run as an atomic JSON v1 report for local history and A/B comparison.
 repository	https://github.com/thedavidweng/kaibench
 file	13647547	dbbc39a3ddcbf6bc8cae3da99a0055f8ac3e1ecff4981819ba1b34e5501731d1	launcher.nro
 github	https://github.com/thedavidweng/kaibench/releases/download/v0.1.0/kaibench.nro
+app	kaiphotos	REPLACE	1.1.0	KaiPhotos	 mizuiroame	Media	Photo viewer for Switch 2 under kaiHEN: photos from the SD card, the console's captures and a network folder (SMB, WebDAV, Nextcloud), by date, album and folder. Read only. Configuration is stored next to the application.
+repository	https://github.com/mizuiroame/kaiphotos
+file	20019217	ae9fe31f4a93fb9146a7d7f7eed81d40097b74c42953894f3e049b0d6ce0e5d0	launcher.nro
+github	https://github.com/mizuiroame/kaiphotos/releases/download/v1.1.0/KaiPhotos.nro
+app	kaicanvas	REPLACE	1.1.0	KaiCanvas	 mizuiroame	Tools	Notes and drawing for Switch 2 under kaiHEN: notebooks with brushes, layers, text, shapes, symmetry and pixel art, by finger, sticks or a Joy-Con 2 as a mouse. Exports PNG and PDF. Configuration is stored next to the application.
+repository	https://github.com/mizuiroame/kaicanvas
+file	19981779	da4fe5e0af965820527b65e27021c374f3c7ffadbc11715df98f41d9a7b7814b	launcher.nro
+github	https://github.com/mizuiroame/kaicanvas/releases/download/v1.1.0/KaiCanvas.nro
+app	kaijam	REPLACE	1.1.0	KaiJam	 mizuiroame	Media	Metronome, practice tools and reference tones for musicians on Switch 2 under kaiHEN, with a speed trainer, polyrhythms and saved setups. The microphone tuner is a work in progress. Configuration is stored next to the application.
+repository	https://github.com/mizuiroame/kaijam
+file	18974443	c3fa35ca36d54dfb2a438ac39e3372361032824fff838a4c9a35faccac6322e4	launcher.nro
+github	https://github.com/mizuiroame/kaijam/releases/download/v1.1.0/KaiJam.nro
+app	kaijisho	REPLACE	1.1.0	KaiJisho	 mizuiroame	Tools	Offline Japanese dictionary for Switch 2 under kaiHEN: JMdict, kanji by handwriting, JLPT levels and example sentences. The dictionary (26 MB) downloads from the app on first launch; configuration and data are stored next to the application.
+repository	https://github.com/mizuiroame/kaijisho
+file	20361588	d2277c52817bdf6384cb5761f5ca7d2561351212dfa5b5a38855f4d87565d0e3	launcher.nro
+github	https://github.com/mizuiroame/kaijisho/releases/download/v1.1.0/KaiJisho.nro
