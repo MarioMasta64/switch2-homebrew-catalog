@@ -352,3 +352,7 @@ repository	https://github.com/NaGaa95/sphaira
 file	4650417	653868228e4b45c483560b93bfbd2661449b64ca8f10b473399114427b42c9e9	launcher.nro
 zip	4602246	6f51373b3b7e34691626e1a2eb4a74f3e2596d83ac8c34ed0fbf293d3a7971e1	nx2/switch/sphaira/sphaira.nro
 github	https://github.com/NaGaa95/sphaira/releases/download/1.1.2/sphaira.zip
+app	beatsaber-nsw	nro	1408-0.2.0	Beat Saber	RobinVRL	Games	Beatsaber port for the Nintendo Switch & Nintendo Switch 2. Needs your own Beat Saber Quest 1.40.8 APK and main.1716.com.beatgames.beatsaber.obb, staged into sdmc:/switch/beat-saber-1408/ with prepare-sd.ps1 (use -IncludeMods for MultiplayerCore/BeatTogether)
+repository	https://github.com/RobinVRL/Beatsaber-NSW
+file	31646228	9e2d1defc6e5125dc235a73e3e1b9971c18610831128fd6625f5543c6b30bb93	launcher.nro
+github	https://github.com/RobinVRL/Beatsaber-NSW/releases/download/v1408-0.2.0/BeatSaber1408NS2.nro
