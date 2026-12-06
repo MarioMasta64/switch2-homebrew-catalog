@@ -309,7 +309,11 @@ app	seedswap	nro	1.6.2	SeedSwap	Hinoaaaaaf212	Tools	Play your Switch 1 games on 
 repository	https://github.com/Hinoaaaaaf212/SeedSwap
 file	2246750	80d0cde46a397c2faad2d11aee4dede61571f1842efa3fa510015e67760fbeee	launcher.nro
 github	https://github.com/Hinoaaaaaf212/SeedSwap/releases/download/v1.6.2/seedswap.nro
-app	ns2-fwftp	nro	1.2.0	NS2 Firmware FTP	onijuiku-rgb	Tools	A kaiHEN homebrew app (NRO) that serves your Switch 2's installed system firmware (every system program and system data title) over read-only FTP on port 1337, so you can copy it to a PC. Nothing is written to the SD card except sdmc:/switch/ns2-fwftp/log.txt
+app	ns2-fwftp	nro	1.2.0	NS2 Firmware FTP	Onijuiku_	Tools	A kaiHEN homebrew app (NRO) that serves your Switch 2's installed system firmware (every system program and system data title) over read-only FTP on port 1337, so you can copy it to a PC. Nothing is written to the SD card except sdmc:/switch/ns2-fwftp/log.txt
 repository	https://github.com/onijuiku-rgb/NS2-FWFTP
 file	425086	c6f620e00a3859da0203de6a4f59016b5f7258052cee83b80ccdd109f0f2a66d	launcher.nro
 github	https://github.com/onijuiku-rgb/NS2-FWFTP/releases/download/v1.2.0/ns2-fwftp.nro
+app	miiport	nro	0.2.0	MiiPort	 Arian Kordi	Tools	A Nintendo Switch homebrew for importing and exporting Miis. Supports Miis placed in sd:/MiiPort/Miis/ in the following formats: jpeg (requires mii qr key), charinfo (can be .bin), nfif (can be .dat), coredata, or storedata, see repo for more info
+repository	https://github.com/ariankordi/MiiPortS2
+file	18947841	2129a2d3e1a898b125fb6fec797ba5243c8b0459c487bf219bf48516d152c307	launcher.nro
+github	https://github.com/ariankordi/MiiPortS2/releases/download/0.2.0/MiiPort-Switch2.nro
