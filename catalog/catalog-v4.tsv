@@ -372,3 +372,7 @@ app	miiport	nro	0.2.0	MiiPort	 Arian Kordi	Tools	A Nintendo Switch homebrew for 
 repository	https://github.com/ariankordi/MiiPortS2
 file	18947841	2129a2d3e1a898b125fb6fec797ba5243c8b0459c487bf219bf48516d152c307	launcher.nro
 github	https://github.com/ariankordi/MiiPortS2/releases/download/0.2.0/MiiPort-Switch2.nro
+app	ouncecake	nro	0.2.8	OunceCake-KaiHen	 xiangpenpendexiaoye	Tools	OunceCake kaiHEN fork: dump base / updates / DLC / DLC-updates of installed titles. This fork adds an experimental kaiHEN NRO (kaihen/). Use it cautiously and at your own risk. It depends on kaiHEN, a homebrew enabler that its own authors describe as a work in progress with full system access that can brick a console. See repo for more info
+repository	https://github.com/xiangpenpendexiaoye/OunceCake-kaiHEN-full
+file	867946	118e1640829f23c905360b7ee2b541f41df4bb924ba0e0f293e064c2010bc9d6	launcher.nro
+github	https://github.com/xiangpenpendexiaoye/OunceCake-kaiHEN-full/releases/download/v0.2.8/ouncecake-card.nro
