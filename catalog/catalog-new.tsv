@@ -345,3 +345,7 @@ app	kaijisho	REPLACE	1.1.0	KaiJisho	 mizuiroame	Tools	Offline Japanese dictionar
 repository	https://github.com/mizuiroame/kaijisho
 file	20361588	d2277c52817bdf6384cb5761f5ca7d2561351212dfa5b5a38855f4d87565d0e3	launcher.nro
 github	https://github.com/mizuiroame/kaijisho/releases/download/v1.1.0/KaiJisho.nro
+app	firefox-ounce	REPLACE	0.1.0	Firefox	 shodowlo	Tools	The Firefox web browser as a homebrew app for the Nintendo Switch 2. The Linux kernel runs as a library (LKL), and on it runs Debian's arm64 Firefox ESR, drawing with the console's GPU. This is experimental software.
+repository	https://github.com/shodowlo/firefox-ounce
+file	40351709	ca8894e57d2aa226343046104f93dc8952e1619bc666771a54146e796e1a3085	launcher.nro
+github	https://github.com/shodowlo/firefox-ounce/releases/download/v0.1.0/firefox-ounce.nro
