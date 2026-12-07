@@ -144,10 +144,10 @@ app	sw2ps2	nro	1.8.1	SW2PS2	Rodpad / OunceSX2 contributors	Emulators	Early PlayS
 repository	https://github.com/Rodpad/SW2PS2
 file	54998045	b6852203a8e36000e33dfdf9f2b92d72f7ffdc44886e39b4caadd8f9a0a225f7	launcher.nro
 github	https://github.com/Rodpad/SW2PS2/releases/download/v1.8.1/sw2ps2.nro
-app	kaitube	nro	1.0.0	KaiTube	Sank-kab	Media	Experimental native YouTube client for Switch 2.
+app	kaitube	nro	1.0.1	KaiTube	Sank-kab	Media	Experimental native YouTube client for Switch 2.
 repository	https://github.com/Sank-kab/KaiTube
-file	45817702	ff9728acb7a95ff6c993233ff8dfd96b479ae034c9f3ca4b80bac548ab6ff2fa	launcher.nro
-github	https://github.com/Sank-kab/KaiTube/releases/download/v1.0.0/KaiTube-1.0.0.nro
+file	45817702	cafcc0715125d1d7884dd36303d0a76136f1ce7defa03426dc2cca37456726a6	launcher.nro
+github	https://github.com/Sank-kab/KaiTube/releases/download/v1.0.1/KaiTube-1.0.1.nro
 app	toronja	nro	0.9.37	Toronja (Switch 2)	Olmectron / Azahar and Dekopon contributors	Emulators	Nintendo 3DS emulator fork with Switch 2 rendering improvements and experimental GameShare. Uses the dedicated Switch 2 build; provide your own game dumps. On first launch it can rename /switch/dekopon to /switch/toronja and move existing data; back up that folder if keeping both apps.
 repository	https://github.com/Olmectron/toronja
 file	33451020	8bf2a11853dfa1dcad1f5afe7c13f6f7fb375470283aac9339f4117273283b05	launcher.nro
