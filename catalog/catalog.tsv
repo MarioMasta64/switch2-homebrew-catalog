@@ -77,10 +77,10 @@ app	kaidump	nro	1.1.1	KaiDump	BlafKing	Tools	Export your installed games, update
 repository	https://github.com/BlafKing/KaiDump
 file	19840553	262a9d38cf2ac8ffc7e4ac79058685c9875fc46223d3a87e31ca4fba832036b0	launcher.nro
 github	https://github.com/BlafKing/KaiDump/releases/download/1.1.1/KaiDump.nro
-app	brewstore	nro	1.4.1	Brewstore	HerXayah	Tools	Homebrew catalog and downloader for Switch 2. Requires the upstream hbmenu/brewloader setup. This download installs brewstore.nro only; follow the repository instructions for the remaining setup.
+app	brewstore	nro	1.5.0	Brewstore	HerXayah	Tools	Homebrew catalog and downloader for Switch 2. Requires the upstream hbmenu/brewloader setup. This download installs brewstore.nro only; follow the repository instructions for the remaining setup.
 repository	https://github.com/HerXayah/brewstore
-file	1020966	d9ad323740e1fb9132cdc2a94af92a0adc4f3cbca4cddd7ebe7aa1599772fbb2	launcher.nro
-github	https://github.com/HerXayah/brewstore/releases/download/1.4.1/brewstore.nro
+file	1037350	4d5806db8f052c04b5bd7af5af497aceaaf0450b3e642522f3c16c9fc550cb5c	launcher.nro
+github	https://github.com/HerXayah/brewstore/releases/download/1.5.0/brewstore.nro
 app	cemu-nx2	nro	1.4.1	Cemu-NX2 (TheAJLive)	TheAJLive / Cemu team	Emulators	Wii U emulator for Switch 2. This is TheAJLive's fork. The NaGaa95 build is listed separately as Cemu (NaGaa95).
 repository	https://github.com/TheAJLive/Cemu-NX2
 file	89892006	2e3faff528d0928bf48c5bd48743d62c31e58a45dd4d5b8fe080804a2c81643d	launcher.nro
@@ -129,10 +129,10 @@ app	sw2ps2	nro	1.8.1	SW2PS2	Rodpad / OunceSX2 contributors	Emulators	Early PlayS
 repository	https://github.com/Rodpad/SW2PS2
 file	54998045	b6852203a8e36000e33dfdf9f2b92d72f7ffdc44886e39b4caadd8f9a0a225f7	launcher.nro
 github	https://github.com/Rodpad/SW2PS2/releases/download/v1.8.1/sw2ps2.nro
-app	kaitube	nro	1.0.1	KaiTube	Sank-kab	Media	Experimental native YouTube client for Switch 2.
+app	kaitube	nro	1.1.0	KaiTube	Sank-kab	Media	Experimental native YouTube client for Switch 2.
 repository	https://github.com/Sank-kab/KaiTube
-file	45817702	cafcc0715125d1d7884dd36303d0a76136f1ce7defa03426dc2cca37456726a6	launcher.nro
-github	https://github.com/Sank-kab/KaiTube/releases/download/v1.0.1/KaiTube-1.0.1.nro
+file	46332206	8aa45ff83e31f891db2d9132a959fb053fe99e79c785c37579eeede8e74057aa	launcher.nro
+github	https://github.com/Sank-kab/KaiTube/releases/download/v1.1.0/KaiTube-1.1.0.nro
 app	toronja	nro	0.9.37	Toronja (Switch 2)	Olmectron / Azahar and Dekopon contributors	Emulators	Nintendo 3DS emulator fork with Switch 2 rendering improvements and experimental GameShare. Uses the dedicated Switch 2 build; provide your own game dumps. On first launch it can rename /switch/dekopon to /switch/toronja and move existing data; back up that folder if keeping both apps.
 repository	https://github.com/Olmectron/toronja
 file	33451020	8bf2a11853dfa1dcad1f5afe7c13f6f7fb375470283aac9339f4117273283b05	launcher.nro
