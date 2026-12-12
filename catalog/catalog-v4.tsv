@@ -404,3 +404,7 @@ app	firefox-ounce	nro	0.1.0	Firefox	 shodowlo	Tools	The Firefox web browser as a
 repository	https://github.com/shodowlo/firefox-ounce
 file	40351709	ca8894e57d2aa226343046104f93dc8952e1619bc666771a54146e796e1a3085	launcher.nro
 github	https://github.com/shodowlo/firefox-ounce/releases/download/v0.1.0/firefox-ounce.nro
+app	hpak	nro	1.0.0	hpak	 Souldbminer	Tools	A Horizon OS package manager. Full package management with a clean console-first interface. Mouse mode, touch and various other functions are supported. The ability to use different repos for different packages. Packages can depend upon others, even if they are from different repos. View data and gameplay of apps and games.
+repository	https://github.com/ouncebrew/hpak
+file	6841389	79e6defc3890c22f1959b08da28cbb801792bf5f22e221ae7eb3fa04790e1bf8	launcher.nro
+github	https://github.com/ouncebrew/hpak/releases/download/1.0.0/hpak.nro
