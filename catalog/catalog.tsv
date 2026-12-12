@@ -102,6 +102,10 @@ app	eden	nro	0.7.0	Eden (Switch 2 PoC)	Olmectron / Eden contributors	Emulators	E
 repository	https://github.com/Olmectron/eden-switch2-poc
 file	42547397	6e690fcf5f6942bf52bbf1d455d344f3c8fd42309dcda9cc11f71bfcc691877c	launcher.nro
 github	https://github.com/Olmectron/eden-switch2-poc/releases/download/v0.7.0/eden.nro
+app	jksv-ns2	nro	1.0.2	JKSV-NS2	Aster145 / J-D-K (JK)	Tools	Save manager port for Switch 2 under kaiHEN. Back up and restore saves; backups are stored in /JKSV/. Close games before restoring. The interface defaults to Simplified Chinese; English and Japanese are available in Settings after restarting.
+repository	https://github.com/Aster145/JKSV-NS2
+file	20666727	0ecc78915df63cefba0229102e7b378d1fefcbcfe424345125e2998553ca317c	launcher.nro
+github	https://github.com/Aster145/JKSV-NS2/releases/download/v1.0.2/JKSV-NS2-1.0.2.nro
 app	kaizhar	nro	2126.2-kaizhar3	Kaizhar	wowilookgood / Azahar team	Emulators	Unofficial Azahar 3DS emulator for Switch 2 with Vulkan, JIT and several screen layouts. Put your own decrypted games in /switch/Kaizhar/roms. First launches compile shaders; encrypted CIA files are refused.
 repository	https://github.com/wowilookgood/kaizhar
 file	34447882	33ced15bae8b53cfbaaacca011175b3c41863dd8185b12dbab896e6e967cbb31	launcher.nro
@@ -110,10 +114,6 @@ app	checkpoint	nro	5.3.0-switch2-3	Checkpoint	FlagBrew / wowilookgood	Tools	Back
 repository	https://github.com/wowilookgood/Checkpoint
 file	21403221	29ce2ebe25d5c2e2abfff034c35ea1d3b89cfd49c9e955face32e4945b51633b	launcher.nro
 github	https://github.com/wowilookgood/Checkpoint/releases/download/v5.3.0-switch2-3/Checkpoint-hen.nro
-app	jksv-ns2	nro	1.0.2	JKSV-NS2	Aster145 / J-D-K (JK)	Tools	Save manager port for Switch 2 under kaiHEN. Back up and restore saves; backups are stored in /JKSV/. Close games before restoring. The interface defaults to Simplified Chinese; English and Japanese are available in Settings after restarting.
-repository	https://github.com/Aster145/JKSV-NS2
-file	20666727	0ecc78915df63cefba0229102e7b378d1fefcbcfe424345125e2998553ca317c	launcher.nro
-github	https://github.com/Aster145/JKSV-NS2/releases/download/v1.0.2/JKSV-NS2-1.0.2.nro
 app	sw2ps2	nro	1.8.2	SW2PS2	Rodpad / OunceSX2 contributors	Emulators	Early PlayStation 2 emulator for Switch 2 under kaiHEN, based on OunceSX2. Supply your own BIOS in /bios/ps2 and game dumps in /roms/ps2, or configure other folders. Includes per-game settings, save states and experimental Multitap support.
 repository	https://github.com/Rodpad/SW2PS2
 file	75685365	64311c45b81c1f5c663284e78f43ef2c09b09ce00bf4226fe01c0a567bcde192	launcher.nro
@@ -222,10 +222,10 @@ app	devilutionx	nro	Switch-2-port	DevilutionX	Cerebral-Context / DevilutionX con
 repository	https://github.com/Cerebral-Context/DevilutionX
 file	33746527	a359e948c6940bec70bc6b619bedf5e676717093aaa07dee5af64adf24f397ff	launcher.nro
 github	https://github.com/Cerebral-Context/DevilutionX/releases/download/Switch-2-port/devilutionx.nro
-app	melonds-nx2	nro	1.2	melonDS-NX2	Clutch0011 / melonDS contributors	Emulators	Beta Nintendo DS emulator for Switch 2. Uses FreeBIOS by default and can also use your own BIOS and firmware. Supply your own DS games.
+app	melonds-nx2	nro	2.0	melonDS-NX2	Clutch0011 / melonDS contributors	Emulators	Beta Nintendo DS emulator for Switch 2. Uses FreeBIOS by default and can also use your own BIOS and firmware. Supply your own DS games.
 repository	https://github.com/Clutch0011/melonDS-NX2
-file	21231142	946e8b13bc836229c53102037745234832c676c1c2b4ae31a519b0a30fe2e6f8	launcher.nro
-github	https://github.com/Clutch0011/melonDS-NX2/releases/download/v1.2/melonDS-NX2.nro
+file	21362214	10bd1934e3883c516bc55315d1d03ef6d10c5afb778e5b126776c1272053a923	launcher.nro
+github	https://github.com/Clutch0011/melonDS-NX2/releases/download/v2.0/melonDS-NX2.nro
 app	nces	nro	release	Nic Cage Eats Stuff	PennyLoafer / Cart1416	Games	Switch 2 port of Nic Cage Eats Stuff. A small arcade homebrew game published as a standalone NRO.
 repository	https://github.com/PennyLoafer5/nces-switch2
 file	22086845	92325e17e71faa6d8f74a9e941c0b82b19118b31d0024c2131ebd3ec6b8fa384	launcher.nro
