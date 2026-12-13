@@ -7,14 +7,10 @@ app	blitbun	iza	1.15.8	BlitBun	IZMYSH	Tools	Stream PC video and audio to Switch 
 repository	https://github.com/byizmysh/BlitBun
 file	516376	d9457fe53d4b32456a20d6d418c9bf5300acaa3418e860175cc8f9db7199cbb3	launcher.iza
 github	https://github.com/byizmysh/BlitBun/releases/download/v1.15.8/blitbun-1.15.8.iza
-app	iz2s-cheese	iza	0.9.0	IZ2S Cheese	IZMYSH	Tools	Browse and install Switch 2 homebrew.
+app	iz2s-cheese	nro	0.9.6	IZ2S Cheese	IZMYSH	Tools	Browse and install Switch 2 homebrew.
 repository	https://github.com/byizmysh/iz2s-cheese
-file	351056	cd8d73cca9842a90ad72116593ac63e7c382f6d1a842901608130f1f309284ab	launcher.iza
-github	https://github.com/byizmysh/iz2s-cheese/releases/download/v0.9.0/iz2s-cheese.iza
-app	iz2s-cheese	nro	0.9.0	IZ2S Cheese	IZMYSH	Tools	Browse and install Switch 2 homebrew.
-repository	https://github.com/byizmysh/iz2s-cheese
-file	2102019	dde6b2dcad10f27ffd28b0f99f0c58c88bb82a0995b31612cdacd7f79fc0e3d7	launcher.nro
-github	https://github.com/byizmysh/iz2s-cheese/releases/download/v0.9.0/iz2s-cheese.nro
+file	2142979	d609a6802161d01a6bcfcb1c7bbf0f984e2aa8a84ac5d45f8dab13c8b441f5e3	launcher.nro
+github	https://github.com/byizmysh/iz2s-cheese/releases/download/v0.9.6/iz2s-cheese.nro
 app	izpsx	iza	0.5.3	IZPSX	IZMYSH	Emulators	Play your PlayStation games on Switch 2. Requires IZ2S and your own BIOS and game files.
 repository	https://github.com/byizmysh/IZPSX-emulator
 file	160696	7257c46bb8a018849cf25d2e38591fbddb5a1083303c9ee859bf1ab2edb86a3b	launcher.iza
@@ -25,10 +21,10 @@ repository	https://github.com/byizmysh/IZPS2-emulator
 file	180636	c57b8667a7165642f361d50752c7970c88975eb76bd7bc205dfa8f13165824cb	launcher.iza
 file	42534144	b104b1fbb3fc4a50ea12d6966f4b512ed5fb6983c2bebd97ca9c10cdda41cb60	asset-b104b1fbb3fc4a50ea12d6966f4b512ed5fb6983c2bebd97ca9c10cdda41cb60.izdata
 github	https://github.com/byizmysh/IZPS2-emulator/releases/download/v0.5.0/izps2-launcher-0.5.0.iza
-app	nup-library	nro	0.5	NX2 BreRun	IZMYSH / nx2-relink contributors	Emulators	Browse and launch compatible Nintendo Switch 2 game backups in NUP format from the SD card. Use dumps of games you own.
-repository	https://github.com/byizmysh/nx2-brewrun
-file	31866796	f172cfdab3375754696628400785e1ca730ad7dae7aeba9bfe907e204b5cf3c4	launcher.nro
-github	https://github.com/byizmysh/nx2-brewrun/releases/download/v0.5/nup-library.nro
+app	nup-library	nro	1.0.1	NX2 BreRun	IZMYSH / nx2-relink contributors	Emulators	Browse and launch compatible Nintendo Switch 2 game backups in NUP format from the SD card. Use dumps of games you own.
+repository	https://github.com/byizmysh/nx2-brerun
+file	49405868	c2d9aafe84a24d39c9651783d291dd14305795e1f28ab0c4d30bc7483691f230	launcher.nro
+github	https://github.com/byizmysh/nx2-brerun/releases/download/v1.0.1/nx2-brerun-v1.0.1.nro
 app	iztwins2	nro	0.11.0	IZtwiNS2	IZMYSH	Media	Twitch client for Switch 2. Browse live streams, videos and clips with controller or touch navigation. Includes quality selection, subtitles and live chat.
 repository	https://github.com/byizmysh/IZtwiNS2
 file	65255242	57f64a054b4e6418d3ae394c65b6879e8cbc8a5166c92a9729c93d4ba8c2e767	launcher.nro
@@ -58,10 +54,10 @@ app	chromium-nx	nro	0.2.0	Chromium NX (Switch 2)	shodowlo	Tools	Chromium browser
 repository	https://github.com/shodowlo/chromium-nx
 file	39704030	68652106987d72abd3423b43fff5e4d5f1499ff167e8197c178559e49f0aeab2	launcher.nro
 github	https://github.com/shodowlo/chromium-nx/releases/download/v0.2.0/chromium-nx2.nro
-app	yataidon	nro-zip	2026.12.13.025608	YataiDON	Yonokid	Games	Taiko-style rhythm game and TJA chart player. Supply your own songs and charts.
+app	yataidon	nro-zip	latest	YataiDON	Yonokid	Games	Taiko-style rhythm game and TJA chart player. Supply your own songs and charts.
 repository	https://github.com/Yonokid/YataiDON
-file	42656398	5bf1ff28d560f6098fc7253792553a5e2148fac0214105e821f712e0b5f0a6fd	launcher.nro
-zip	24763655	03ddd37786395082527bf780e8e22cc43669ac3804508bf3b15664009760fca4	switch/YataiDON/YataiDON.nro
+file	42463009	24ab402b15f60865df4a3725008df068ad5837ed83dc0e8aff442c1063fea113	launcher.nro
+zip	24616451	2c403b7d20edf5df1464da247fc20f625dd7431b307642106cf3463f595b5da8	switch/YataiDON/YataiDON.nro
 github	https://github.com/Yonokid/YataiDON/releases/download/latest/YataiDON-Switch2.zip
 app	blacklist-tool	nro	1.1.0	blacklist-tool	s8n	Tools	System utility to inspect or modify the Switch 2 FunctionBlackList. Write operations persist across reboots and may affect Nintendo service access. Follow the upstream instructions. This is the latest release with a published Switch 2 NRO.
 repository	https://github.com/s8n/blacklist-tool
@@ -115,7 +111,7 @@ app	akira	nro	1.0.8	Akira	Chiaki-ng contributors	Media	Stream from your own Play
 repository	https://github.com/chiaki-ng/akira-ounce
 file	23228428	8d51274bf8534bc89aff09abdcfbe423acfcd04033e65d1a0fbd7a726eca0484	launcher.nro
 github	https://github.com/chiaki-ng/akira-ounce/releases/download/v1.0.8/akira.nro
-app	reset-launch-version	nro-zip	2026.11.21.212918	Reset Launch Version	cainan-c	Tools	View the recorded launch version of installed titles and reset it for a selected title.
+app	reset-launch-version	nro-zip	latest	Reset Launch Version	cainan-c	Tools	View the recorded launch version of installed titles and reset it for a selected title.
 repository	https://github.com/cainan-c/reset-launch-version
 file	1904323	e7daac825161b6a17fe1b4d1a489e7a1580a239051db2658ee84ba931aae62f3	launcher.nro
 zip	961135	da6a82226f22375a7589b5d356f81a03d2d0d1c58926c4b87bb9e62974cecdf6	switch/reset-launch-version.nro
@@ -347,3 +343,64 @@ repository	https://github.com/OverkillLabs3/sdbench-nx2
 file	18511151	1c2d32d4e17c9e97ab380e8395192382b6b36c57d32cff34ca9d5abb2ce04609	launcher.nro
 zip	6272776	6828ce9ac7a0a6dcac2586f7b317876bf2d4462c42a4b69e3916d65357908b90	switch/sdbench.nro
 github	https://github.com/OverkillLabs3/sdbench-nx2/releases/download/v1.0.0/sdbench-nx2-1.0.0.zip
+app	sphaira	nro-zip	1.1.2	Sphaira	NaGaa95	Tools	A homebrew menu for the Nintendo Switch.
+repository	https://github.com/NaGaa95/sphaira
+file	4650417	653868228e4b45c483560b93bfbd2661449b64ca8f10b473399114427b42c9e9	launcher.nro
+zip	4602246	6f51373b3b7e34691626e1a2eb4a74f3e2596d83ac8c34ed0fbf293d3a7971e1	nx2/switch/sphaira/sphaira.nro
+github	https://github.com/NaGaa95/sphaira/releases/download/1.1.2/sphaira.zip
+app	beatsaber	nro	1408-0.2.0	Beat Saber	RobinVRL	Games	Beatsaber port for the Nintendo Switch & Nintendo Switch 2. Needs your own Beat Saber Quest 1.40.8 APK and main.1716.com.beatgames.beatsaber.obb, staged into sdmc:/switch/beat-saber-1408/ with prepare-sd.ps1 (use -IncludeMods for MultiplayerCore/BeatTogether).
+repository	https://github.com/RobinVRL/Beatsaber-NSW
+file	31646228	9e2d1defc6e5125dc235a73e3e1b9971c18610831128fd6625f5543c6b30bb93	launcher.nro
+github	https://github.com/RobinVRL/Beatsaber-NSW/releases/download/v1408-0.2.0/BeatSaber1408NS2.nro
+app	local-update-tool	nro	1.1.0	Local Update Tool	AlexTech01	Tools	Homebrew tool for modded Switch 2s running kaiHEN to allow installing game updates from other consoles through "Match Version With Local Users" that would normally be rejected.
+repository	https://github.com/AlexTech01/local-update-tool
+file	559301	f2cb0f41845ad767e271fae0d83a7d03893a01ea32e09693a00255875846dadc	launcher.nro
+github	https://github.com/AlexTech01/local-update-tool/releases/download/1.1.0/local-update-tool.nro
+app	seedswap	nro	1.9.0	SeedSwap	Hinoaaaaaf212	Tools	Play your Switch 1 games on a Switch 2. SeedSwap runs them in place of Seedsow Lullaby or another game you have installed, or puts them on the HOME menu with their own icon. SeedSwap can brick your console. Nintendo can ban your console for putting games on the HOME menu.
+repository	https://github.com/Hinoaaaaaf212/SeedSwap
+file	2316382	545139902f6e742c28b7c5e5480420df97d6443e2d0357cc8e5cd2e0ac4c2bba	launcher.nro
+github	https://github.com/Hinoaaaaaf212/SeedSwap/releases/download/v1.9.0/seedswap.nro
+app	ns2-fwftp	nro	1.2.0	NS2 Firmware FTP	Onijuiku_	Tools	A kaiHEN homebrew app (NRO) that serves your Switch 2's installed system firmware (every system program and system data title) over read-only FTP on port 1337, so you can copy it to a PC. Nothing is written to the SD card except sdmc:/switch/ns2-fwftp/log.txt.
+repository	https://github.com/onijuiku-rgb/NS2-FWFTP
+file	425086	c6f620e00a3859da0203de6a4f59016b5f7258052cee83b80ccdd109f0f2a66d	launcher.nro
+github	https://github.com/onijuiku-rgb/NS2-FWFTP/releases/download/v1.2.0/ns2-fwftp.nro
+app	miiport	nro	0.2.0	MiiPort	 Arian Kordi	Tools	A Nintendo Switch homebrew for importing and exporting Miis. Supports Miis placed in sd:/MiiPort/Miis/ in the following formats: jpeg (requires mii qr key), charinfo (can be .bin), nfif (can be .dat), coredata, or storedata, see repo for more info.
+repository	https://github.com/ariankordi/MiiPortS2
+file	18947841	2129a2d3e1a898b125fb6fec797ba5243c8b0459c487bf219bf48516d152c307	launcher.nro
+github	https://github.com/ariankordi/MiiPortS2/releases/download/0.2.0/MiiPort-Switch2.nro
+app	ouncecake	nro	0.2.8	OunceCake-KaiHen	 Yetoo123	Tools	OunceCake kaiHEN fork: dump base / updates / DLC / DLC-updates of installed titles. This fork adds an experimental kaiHEN NRO (kaihen/). Use it cautiously and at your own risk. See repo for more info.
+repository	https://github.com/xiangpenpendexiaoye/OunceCake-kaiHEN-full
+file	867946	118e1640829f23c905360b7ee2b541f41df4bb924ba0e0f293e064c2010bc9d6	launcher.nro
+github	https://github.com/xiangpenpendexiaoye/OunceCake-kaiHEN-full/releases/download/v0.2.8/ouncecake-card.nro
+app	hozon	nro	0.2.4	Hozon - Switch 2 Save Sync	 TheOcarinaGuy	Tools	Hozon keeps a folder of save data in sync between a jailbroken Switch 2 and a PC. The console mounts its saves the way JKSV does and talks HTTP to a small server on the PC; that server exposes the folder you pick, so whatever you already use to move files between your machines.
+repository	https://github.com/theOcarinaGuy/hozon-switch2
+file	23401682	d041209e7900bb4a676bfc85c8495296b1f8175417abc6d626a922c6d04b1f81	launcher.nro
+github	https://github.com/theOcarinaGuy/hozon-switch2/releases/download/v0.2.4/hozon.nro
+app	kaibench	nro	0.1.0	KaiBench	 thedavidweng	Tools	KaiBench is a performance benchmark and hardware diagnostics NRO for Nintendo Switch 2 consoles. It measures CPU, memory, and Vulkan (OunceVK) GPU subsystems with a Horizon-styled interface, and persists every run as an atomic JSON v1 report for local history and A/B comparison.
+repository	https://github.com/thedavidweng/kaibench
+file	13647547	dbbc39a3ddcbf6bc8cae3da99a0055f8ac3e1ecff4981819ba1b34e5501731d1	launcher.nro
+github	https://github.com/thedavidweng/kaibench/releases/download/v0.1.0/kaibench.nro
+app	kaiphotos	nro	1.1.0	KaiPhotos	 mizuiroame	Media	Photo viewer for Switch 2 under kaiHEN: photos from the SD card, the console's captures and a network folder (SMB, WebDAV, Nextcloud), by date, album and folder. Read only. Configuration is stored next to the application.
+repository	https://github.com/mizuiroame/kaiphotos
+file	20019217	ae9fe31f4a93fb9146a7d7f7eed81d40097b74c42953894f3e049b0d6ce0e5d0	launcher.nro
+github	https://github.com/mizuiroame/kaiphotos/releases/download/v1.1.0/KaiPhotos.nro
+app	kaicanvas	nro	1.1.0	KaiCanvas	 mizuiroame	Tools	Notes and drawing for Switch 2 under kaiHEN: notebooks with brushes, layers, text, shapes, symmetry and pixel art, by finger, sticks or a Joy-Con 2 as a mouse. Exports PNG and PDF. Configuration is stored next to the application.
+repository	https://github.com/mizuiroame/kaicanvas
+file	19981779	da4fe5e0af965820527b65e27021c374f3c7ffadbc11715df98f41d9a7b7814b	launcher.nro
+github	https://github.com/mizuiroame/kaicanvas/releases/download/v1.1.0/KaiCanvas.nro
+app	kaijam	nro	1.1.0	KaiJam	 mizuiroame	Media	Metronome, practice tools and reference tones for musicians on Switch 2 under kaiHEN, with a speed trainer, polyrhythms and saved setups. The microphone tuner is a work in progress. Configuration is stored next to the application.
+repository	https://github.com/mizuiroame/kaijam
+file	18974443	c3fa35ca36d54dfb2a438ac39e3372361032824fff838a4c9a35faccac6322e4	launcher.nro
+github	https://github.com/mizuiroame/kaijam/releases/download/v1.1.0/KaiJam.nro
+app	kaijisho	nro	1.1.0	KaiJisho	 mizuiroame	Tools	Offline Japanese dictionary for Switch 2 under kaiHEN: JMdict, kanji by handwriting, JLPT levels and example sentences. The dictionary (26 MB) downloads from the app on first launch; configuration and data are stored next to the application.
+repository	https://github.com/mizuiroame/kaijisho
+file	20361588	d2277c52817bdf6384cb5761f5ca7d2561351212dfa5b5a38855f4d87565d0e3	launcher.nro
+github	https://github.com/mizuiroame/kaijisho/releases/download/v1.1.0/KaiJisho.nro
+app	firefox-ounce	nro	0.1.0	Firefox	 shodowlo	Tools	The Firefox web browser as a homebrew app for the Nintendo Switch 2. The Linux kernel runs as a library (LKL), and on it runs Debian's arm64 Firefox ESR, drawing with the console's GPU. This is experimental software.
+repository	https://github.com/shodowlo/firefox-ounce
+file	40351709	ca8894e57d2aa226343046104f93dc8952e1619bc666771a54146e796e1a3085	launcher.nro
+github	https://github.com/shodowlo/firefox-ounce/releases/download/v0.1.0/firefox-ounce.nro
+app	hpak	nro	1.0.0	hpak	 Souldbminer	Tools	A Horizon OS package manager with a clean console-first interface. Mouse mode, touch and various other functions are supported. The ability to use different repos for packages. Packages can depend upon others, even from different repos. View data and gameplay of apps and games.
+repository	https://github.com/ouncebrew/hpak
+file	6841389	79e6defc3890c22f1959b08da28cbb801792bf5f22e221ae7eb3fa04790e1bf8	launcher.nro
+github	https://github.com/ouncebrew/hpak/releases/download/1.0.0/hpak.nro
