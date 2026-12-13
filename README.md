@@ -18,6 +18,8 @@ If you ever want you can feel free to message me about this but i handle it most
 
 I also don’t (yet) limit the old feeds to the recommended 24 apps / 128MiB limit yet
 
+I also need to figure out how to rebase without deleting all my commit history as well
+
 ## Catalog URLs
 
 **IZ2S Cheese 0.9.0 and later — IZSTORE4**
