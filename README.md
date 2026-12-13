@@ -4,15 +4,25 @@ A community homebrew catalog for Nintendo Switch 2, designed for [IZ2S Cheese](h
 
 # Recommendations
 
-I recommend using [https://github.com/dadadush/switch2-homebrew-catalog](https://github.com/dadadush/switch2-homebrew-catalog) instead as i will be updating this repo very often
+I recommend using [https://github.com/dadadush/switch2-homebrew-catalog](https://github.com/dadadush/switch2-homebrew-catalog) instead as i will be updating this repo very very often
 
-The only plus to using this repo (as it misses things like icons) is that i will be adding and verifying the links manually instead of automatically if you prefer it, i break it sometimes however and sometimes my descriptions are too long and i havent fully figured out icons yet so it uses dadadush's icon pack but im working my best on it for a list of tools i use to help automate certain tasks make the process easier feel free to see [https://github.com/MarioMasta64/switch2-homebrew-catalog-generator](https://github.com/MarioMasta64/switch2-homebrew-catalog-generator) i am a paranoid type of person so generally i leave certain tasks to the human touch which will often make me fall behind at times when im not working on it directly and instead working on other projects, if you ever want you can feel free to message me about this but i handle it mostly for myself and my own needs
+The only plus to using this repo (as it misses things like icons) is that i will be adding and verifying the links manually instead of automatically if you prefer it
+
+I break it sometimes however and sometimes my descriptions are too long and i havent fully figured out icons yet so it uses dadadush's icon pack
+
+But im working my best on it for a list of tools i use to help automate certain tasks make the process easier feel free to see [https://github.com/MarioMasta64/switch2-homebrew-catalog-generator](https://github.com/MarioMasta64/switch2-homebrew-catalog-generator)
+
+I am a paranoid type of person so generally i leave certain tasks to the human touch which will often make me fall behind at times when im not working on it directly and instead working on other projects
+
+If you ever want you can feel free to message me about this but i handle it mostly for myself and my own needs
+
+I also don’t (yet) limit the old feeds to the recommended 24 apps / 128MiB limit yet
 
 ## Catalog URLs
 
 **IZ2S Cheese 0.9.0 and later — IZSTORE4**
 
-```text
+```
 https://raw.githubusercontent.com/MarioMasta64/switch2-homebrew-catalog/main/catalog/catalog-v4.tsv
 ```
 
@@ -20,16 +30,17 @@ Open **Catalogs → Add URL** and paste the address above. If you already use an
 
 **IZ2S Cheese 0.8.2–0.8.7 — IZSTORE3**
 
-```text
+```
 https://raw.githubusercontent.com/MarioMasta64/switch2-homebrew-catalog/main/catalog/catalog-new.tsv
 ```
 
 **IZ2S Cheese 0.8.0–0.8.1 — IZSTORE2**
 
-```text
+```
 https://raw.githubusercontent.com/MarioMasta64/switch2-homebrew-catalog/main/catalog/catalog.tsv
 ```
 
 In Cheese 0.8.7, open **Catalogs → Add URL**. In 0.8.1, use **Settings → Catalog URL**. Cheese 0.8.0 can read up to 24 apps. Both older feeds retain the 128 MiB file limit.
 
 All three feeds share the thumbnails in `catalog/artwork.bin`.
+
