@@ -58,10 +58,10 @@ app	chromium-nx	nro	0.2.0	Chromium NX (Switch 2)	shodowlo	Tools	Chromium browser
 repository	https://github.com/shodowlo/chromium-nx
 file	39704030	68652106987d72abd3423b43fff5e4d5f1499ff167e8197c178559e49f0aeab2	launcher.nro
 github	https://github.com/shodowlo/chromium-nx/releases/download/v0.2.0/chromium-nx2.nro
-app	yataidon	nro-zip	2026.12.12.194817	YataiDON	Yonokid	Games	Taiko-style rhythm game and TJA chart player. Supply your own songs and charts.
+app	yataidon	nro-zip	2026.12.13.025608	YataiDON	Yonokid	Games	Taiko-style rhythm game and TJA chart player. Supply your own songs and charts.
 repository	https://github.com/Yonokid/YataiDON
-file	42648206	7a40014dae8764bf09b19ba9b6f1b03fb7ea340d0fe2382246e48e2d5956f83c	launcher.nro
-zip	24756946	09f5727f8d72a1eb3e15d0f09c6e6977aac9125ed4606ca65ca7b76f3a3363e5	switch/YataiDON/YataiDON.nro
+file	42656398	5bf1ff28d560f6098fc7253792553a5e2148fac0214105e821f712e0b5f0a6fd	launcher.nro
+zip	24763655	03ddd37786395082527bf780e8e22cc43669ac3804508bf3b15664009760fca4	switch/YataiDON/YataiDON.nro
 github	https://github.com/Yonokid/YataiDON/releases/download/latest/YataiDON-Switch2.zip
 app	blacklist-tool	nro	1.1.0	blacklist-tool	s8n	Tools	System utility to inspect or modify the Switch 2 FunctionBlackList. Write operations persist across reboots and may affect Nintendo service access. Follow the upstream instructions. This is the latest release with a published Switch 2 NRO.
 repository	https://github.com/s8n/blacklist-tool
@@ -224,6 +224,10 @@ app	kaireader	nro	1.3.0	KaiReader	mizuiroame	Media	Read DRM-free EPUB, PDF and c
 repository	https://github.com/mizuiroame/kaireader
 file	27298530	5cfe652f4a3e56e41814ffe177411cb98046c92f94953a170a45c68c6dd0987b	launcher.nro
 github	https://github.com/mizuiroame/kaireader/releases/download/v1.3.0/KaiReader.nro
+app	melonds-nx2	nro	2.0	melonDS-NX2	Clutch0011 / melonDS contributors	Emulators	Beta Nintendo DS emulator for Switch 2. Uses FreeBIOS by default and can also use your own BIOS and firmware. Supply your own DS games.
+repository	https://github.com/Clutch0011/melonDS-NX2
+file	21362214	10bd1934e3883c516bc55315d1d03ef6d10c5afb778e5b126776c1272053a923	launcher.nro
+github	https://github.com/Clutch0011/melonDS-NX2/releases/download/v2.0/melonDS-NX2.nro
 app	openrct2	nro	1.0-ounce	OpenRCT2	souldbminerr / OpenRCT2 team	Games	Switch 2 port of OpenRCT2 with mouse and gamepad controls. Requires your own RollerCoaster Tycoon data in /switch/openrct2/rct2/ (or rct1/ for RCT1). The download contains the engine, not the original game.
 repository	https://github.com/souldbminerr/OpenRCT2-Switch
 file	34373336	9c129e383c5f48186ca46a10e7ed1c221e4057b8e4943bff01a8a2d18a7782f4	launcher.nro
@@ -248,10 +252,6 @@ app	devilutionx	nro	Switch-2-port	DevilutionX	Cerebral-Context / DevilutionX con
 repository	https://github.com/Cerebral-Context/DevilutionX
 file	33746527	a359e948c6940bec70bc6b619bedf5e676717093aaa07dee5af64adf24f397ff	launcher.nro
 github	https://github.com/Cerebral-Context/DevilutionX/releases/download/Switch-2-port/devilutionx.nro
-app	melonds-nx2	nro	2.0	melonDS-NX2	Clutch0011 / melonDS contributors	Emulators	Beta Nintendo DS emulator for Switch 2. Uses FreeBIOS by default and can also use your own BIOS and firmware. Supply your own DS games.
-repository	https://github.com/Clutch0011/melonDS-NX2
-file	21362214	10bd1934e3883c516bc55315d1d03ef6d10c5afb778e5b126776c1272053a923	launcher.nro
-github	https://github.com/Clutch0011/melonDS-NX2/releases/download/v2.0/melonDS-NX2.nro
 app	nces	nro	release	Nic Cage Eats Stuff	PennyLoafer / Cart1416	Games	Switch 2 port of Nic Cage Eats Stuff. A small arcade homebrew game published as a standalone NRO.
 repository	https://github.com/PennyLoafer5/nces-switch2
 file	22086845	92325e17e71faa6d8f74a9e941c0b82b19118b31d0024c2131ebd3ec6b8fa384	launcher.nro
