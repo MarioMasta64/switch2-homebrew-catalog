@@ -56,8 +56,8 @@ file	39704030	68652106987d72abd3423b43fff5e4d5f1499ff167e8197c178559e49f0aeab2	l
 github	https://github.com/shodowlo/chromium-nx/releases/download/v0.2.0/chromium-nx2.nro
 app	yataidon	nro-zip	latest	YataiDON	Yonokid	Games	Taiko-style rhythm game and TJA chart player. Supply your own songs and charts.
 repository	https://github.com/Yonokid/YataiDON
-file	42656398	5bf1ff28d560f6098fc7253792553a5e2148fac0214105e821f712e0b5f0a6fd	launcher.nro
-zip	24763655	03ddd37786395082527bf780e8e22cc43669ac3804508bf3b15664009760fca4	switch/YataiDON/YataiDON.nro
+file	42656398	fd52926710b3f15fbe6659a563dd49ddc6217a38e960c8ea1e379bbdd34a6a38	launcher.nro
+zip	24763438	762b774bcfb2f4500cdf4771a3588148757581300f0c7709f706a27da2fdebbc	switch/YataiDON/YataiDON.nro
 github	https://github.com/Yonokid/YataiDON/releases/download/latest/YataiDON-Switch2.zip
 app	blacklist-tool	nro	1.1.0	blacklist-tool	s8n	Tools	System utility to inspect or modify the Switch 2 FunctionBlackList. Write operations persist across reboots and may affect Nintendo service access. Follow the upstream instructions. This is the latest release with a published Switch 2 NRO.
 repository	https://github.com/s8n/blacklist-tool
@@ -404,3 +404,8 @@ app	hpak	nro	1.0.0	hpak	 Souldbminer	Tools	A Horizon OS package manager with a c
 repository	https://github.com/ouncebrew/hpak
 file	6841389	79e6defc3890c22f1959b08da28cbb801792bf5f22e221ae7eb3fa04790e1bf8	launcher.nro
 github	https://github.com/ouncebrew/hpak/releases/download/1.0.0/hpak.nro
+app	kodi	nro-zip	0.3.0-re39e	Kodi	 ignotusbucius	Media	Kodi 21.3 "Omega" as a native Switch 2 homebrew app, launched from hbmenu under kaiHEN. Hardware video decoding, 4K HDR10 and AV1, USB drives with hot-plug, Python add-ons and skins, docked and handheld.
+repository	https://github.com/ignotusbucius/kodi-ns2
+file	74692027	d42211ba1625932e2cd111bd93996d6e207c0da2aefda17a2ecf0609a1653426	launcher.nro
+zip	75260928	e3f355ab9c827be2a8afe8dcc97539a169e96af6ffa27c1d36b4840106fa260c	switch/kodi.nro
+github	https://github.com/ignotusbucius/kodi-ns2/releases/download/v0.3.0-rev39e/kodi-ns2-rev39e.zip
