@@ -409,3 +409,8 @@ repository	https://github.com/ignotusbucius/kodi-ns2
 file	74692027	d42211ba1625932e2cd111bd93996d6e207c0da2aefda17a2ecf0609a1653426	launcher.nro
 zip	75260928	e3f355ab9c827be2a8afe8dcc97539a169e96af6ffa27c1d36b4840106fa260c	switch/kodi.nro
 github	https://github.com/ignotusbucius/kodi-ns2/releases/download/v0.3.0-rev39e/kodi-ns2-rev39e.zip
+app	retroarch	nro-zip	switch2-0.5.4	RetroArch	 NerdsMcGee	Emulators	RetroArch port for Nintendo Switch 2 (libounce)
+repository	https://github.com/NerdsMcGee/retroarch-s2
+file	35603878	309eaf39495b851f913f5f7e720fa99dfe7db14bf1aec146d642c7814693e137	launcher.nro
+zip	480982401	2099f0acae313cf1665bff342f8bf6b578c64eb331358e9af76afb5c47db0129	switch/retroarch/retroarch_switch.nro
+github	https://github.com/NerdsMcGee/retroarch-s2/releases/download/switch2-v0.5.4/retroarch-switch2-v0.5.4.zip
