@@ -56,8 +56,8 @@ file	39704030	68652106987d72abd3423b43fff5e4d5f1499ff167e8197c178559e49f0aeab2	l
 github	https://github.com/shodowlo/chromium-nx/releases/download/v0.2.0/chromium-nx2.nro
 app	yataidon	nro-zip	latest	YataiDON	Yonokid	Games	Taiko-style rhythm game and TJA chart player. Supply your own songs and charts.
 repository	https://github.com/Yonokid/YataiDON
-file	42656398	fd52926710b3f15fbe6659a563dd49ddc6217a38e960c8ea1e379bbdd34a6a38	launcher.nro
-zip	24763438	762b774bcfb2f4500cdf4771a3588148757581300f0c7709f706a27da2fdebbc	switch/YataiDON/YataiDON.nro
+file	42660494	04a168b29118a1795205387586f0de8b3a99b84df600ff9ae0e14c6da4782c90	launcher.nro
+zip	24762672	81102f3c8cedb4d3a6271347531930022e70d7c99ec91672247791cd8c7c99b5	switch/YataiDON/YataiDON.nro
 github	https://github.com/Yonokid/YataiDON/releases/download/latest/YataiDON-Switch2.zip
 app	blacklist-tool	nro	1.1.0	blacklist-tool	s8n	Tools	System utility to inspect or modify the Switch 2 FunctionBlackList. Write operations persist across reboots and may affect Nintendo service access. Follow the upstream instructions. This is the latest release with a published Switch 2 NRO.
 repository	https://github.com/s8n/blacklist-tool
@@ -368,10 +368,10 @@ app	miiport	nro	0.2.0	MiiPort	 Arian Kordi	Tools	A Nintendo Switch homebrew for 
 repository	https://github.com/ariankordi/MiiPortS2
 file	18947841	2129a2d3e1a898b125fb6fec797ba5243c8b0459c487bf219bf48516d152c307	launcher.nro
 github	https://github.com/ariankordi/MiiPortS2/releases/download/0.2.0/MiiPort-Switch2.nro
-app	ouncecake	nro	0.2.8	OunceCake-KaiHen	 Yetoo123	Tools	OunceCake kaiHEN fork: dump base / updates / DLC / DLC-updates of installed titles. This fork adds an experimental kaiHEN NRO (kaihen/). Use it cautiously and at your own risk. See repo for more info.
+app	ouncecake	nro	0.2.17	OunceCake-KaiHen	 Yetoo123	Tools	OunceCake kaiHEN fork: dump base / updates / DLC / DLC-updates of installed titles. This fork adds an experimental kaiHEN NRO (kaihen/). Use it cautiously and at your own risk. See repo for more info.
 repository	https://github.com/xiangpenpendexiaoye/OunceCake-kaiHEN-full
-file	867946	118e1640829f23c905360b7ee2b541f41df4bb924ba0e0f293e064c2010bc9d6	launcher.nro
-github	https://github.com/xiangpenpendexiaoye/OunceCake-kaiHEN-full/releases/download/v0.2.8/ouncecake-card.nro
+file	1097322	bc2bd90dcef7ba0ba2af2508cdba61e0f7a4b8712390ed7f51941f822f6731b1	launcher.nro
+github	https://github.com/xiangpenpendexiaoye/OunceCake-kaiHEN-full/releases/download/v0.2.17/ouncecake-card.nro
 app	hozon	nro	0.2.4	Hozon - Switch 2 Save Sync	 TheOcarinaGuy	Tools	Hozon keeps a folder of save data in sync between a jailbroken Switch 2 and a PC. The console mounts its saves the way JKSV does and talks HTTP to a small server on the PC; that server exposes the folder you pick, so whatever you already use to move files between your machines.
 repository	https://github.com/theOcarinaGuy/hozon-switch2
 file	23401682	d041209e7900bb4a676bfc85c8495296b1f8175417abc6d626a922c6d04b1f81	launcher.nro
