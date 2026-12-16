@@ -343,11 +343,11 @@ repository	https://github.com/OverkillLabs3/sdbench-nx2
 file	18511151	1c2d32d4e17c9e97ab380e8395192382b6b36c57d32cff34ca9d5abb2ce04609	launcher.nro
 zip	6272776	6828ce9ac7a0a6dcac2586f7b317876bf2d4462c42a4b69e3916d65357908b90	switch/sdbench.nro
 github	https://github.com/OverkillLabs3/sdbench-nx2/releases/download/v1.0.0/sdbench-nx2-1.0.0.zip
-app	sphaira	nro-zip	1.1.3	Sphaira	NaGaa95	Tools	A homebrew menu for the Nintendo Switch.
+app	sphaira	nro-zip	1.1.4	Sphaira	NaGaa95	Tools	A homebrew menu for the Nintendo Switch.
 repository	https://github.com/NaGaa95/sphaira
-file	4680785	ccd33fcee425424655ef8cb29540bda63450a89f9e37c0d3aed3a5bc21b51373	launcher.nro
-zip	4512225	98569f4d3a56e88d07c73098d5f06304809583f9a261574da3ecf4e49871f41f	nx2/switch/sphaira/sphaira.nro
-github	https://github.com/NaGaa95/sphaira/releases/download/1.1.3/sphaira.zip
+file	3946645	17b55e08da952d0a00260308eb5fe44cd1db01c5b2e46122c97338f1f940a19e	launcher.nro
+zip	8943290	1f136a006a60877e5cbf08fe787548ca2c4c980e3cd77fda2b58526fb3c5b528	nx2/switch/sphaira/sphaira.nro
+github	https://github.com/NaGaa95/sphaira/releases/download/1.1.4/sphaira.zip
 app	beatsaber	nro	1408-0.2.0	Beat Saber	RobinVRL	Games	Beatsaber port for the Nintendo Switch & Nintendo Switch 2. Needs your own Beat Saber Quest 1.40.8 APK and main.1716.com.beatgames.beatsaber.obb, staged into sdmc:/switch/beat-saber-1408/ with prepare-sd.ps1 (use -IncludeMods for MultiplayerCore/BeatTogether).
 repository	https://github.com/RobinVRL/Beatsaber-NSW
 file	31646228	9e2d1defc6e5125dc235a73e3e1b9971c18610831128fd6625f5543c6b30bb93	launcher.nro
