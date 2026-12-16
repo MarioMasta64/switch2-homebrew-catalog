@@ -33,10 +33,10 @@ app	izdoom	REPLACE	0.2.0	IZDOOM	IZMYSH	Games	Play all nine maps of the original 
 repository	https://github.com/byizmysh/IZDOOM
 file	37316157	c5daaeb73900dcef2ed0dc0f7750b22a917d5ad784e325e9de7934719ae8c156	launcher.nro
 github	https://github.com/byizmysh/IZDOOM/releases/download/v0.2.0/izdoom.nro
-app	cemu-nx	REPLACE	1.3.4	Cemu (NaGaa95)	NaGaa95	Emulators	Wii U emulator maintained by NaGaa95. This is the native Switch 2 build. Supply your own Wii U games.
+app	cemu-nx	REPLACE	1.3.5	Cemu (NaGaa95)	NaGaa95	Emulators	Wii U emulator maintained by NaGaa95. This is the native Switch 2 build. Supply your own Wii U games.
 repository	https://github.com/NaGaa95/Cemu-nx
-file	152555894	d7bb6842506fab22b5ab7e973b2b7ed3fce4834d05dea9c1684f42541672ed12	launcher.nro
-github	https://github.com/NaGaa95/Cemu-nx/releases/download/1.3.4/cemu-nx2.nro
+file	152744310	366564941610254457addf87f5087152c472547df64373c6703c66e8cd487de0	launcher.nro
+github	https://github.com/NaGaa95/Cemu-nx/releases/download/1.3.5/cemu-nx2.nro
 app	dolphin	REPLACE	1.2.3	Dolphin	NaGaa95 / Dolphin team	Emulators	GameCube and Wii emulator for Switch 2 with Vulkan, OpenGL, Drako3D and GameShare. Supports Joy-Con mouse input. Supply your own games.
 repository	https://github.com/NaGaa95/dolphin-nx
 file	92208232	77b09e6130cddcef6c2d9f52e6fa71e4f4fa34ffdc380602c65a755712b6c712	launcher.nro
