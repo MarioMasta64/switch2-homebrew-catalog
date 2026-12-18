@@ -349,3 +349,7 @@ app	hpak	nro	1.0.0	hpak	 Souldbminer	Tools	A Horizon OS package manager with a c
 repository	https://github.com/ouncebrew/hpak
 file	6841389	79e6defc3890c22f1959b08da28cbb801792bf5f22e221ae7eb3fa04790e1bf8	launcher.nro
 github	https://github.com/ouncebrew/hpak/releases/download/1.0.0/hpak.nro
+app	seedsow-save-updater	nro	1.0.0	Seedsow Save Injector	 Shinygati	Tools	A Switch 2 homebrew (NRO) that installs and updates the Seedsow Lullaby exploit save for the Artemis launcher. It writes the launcher files directly into an existing game save and pulls the latest Lua modules over the internet, so there's no copying files by hand.
+repository	https://github.com/Shinygati/Seedsow-Save-Updater
+file	1077890	28918fa3705922b642184cadfeec9cb556f6b6b7904d37a48119329c5600a70d	launcher.nro
+github	https://github.com/Shinygati/Seedsow-Save-Updater/releases/download/v1.0.0/seedsow-save-updater.nro

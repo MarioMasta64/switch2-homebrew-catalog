@@ -56,8 +56,8 @@ file	39704030	68652106987d72abd3423b43fff5e4d5f1499ff167e8197c178559e49f0aeab2	l
 github	https://github.com/shodowlo/chromium-nx/releases/download/v0.2.0/chromium-nx2.nro
 app	yataidon	nro-zip	latest	YataiDON	Yonokid	Games	Taiko-style rhythm game and TJA chart player. Supply your own songs and charts.
 repository	https://github.com/Yonokid/YataiDON
-file	42660494	04a168b29118a1795205387586f0de8b3a99b84df600ff9ae0e14c6da4782c90	launcher.nro
-zip	24762672	e3ad59b457ac841f067ad4f17c78e861d4372ad37b6f5e1adfc9e97021f72c2e	switch/YataiDON/YataiDON.nro
+file	42922638	6056acbf47e4580b94b5be929116172a7456d24403a2acd0d0f37fb3b3279da7	launcher.nro
+zip	24900744	73cff6cc279c7892d23788cfe8243e2dc0d0a3781578353b5892be7863feca10	switch/YataiDON/YataiDON.nro
 github	https://github.com/Yonokid/YataiDON/releases/download/latest/YataiDON-Switch2.zip
 app	blacklist-tool	nro	1.1.0	blacklist-tool	s8n	Tools	System utility to inspect or modify the Switch 2 FunctionBlackList. Write operations persist across reboots and may affect Nintendo service access. Follow the upstream instructions. This is the latest release with a published Switch 2 NRO.
 repository	https://github.com/s8n/blacklist-tool
@@ -414,3 +414,7 @@ repository	https://github.com/NerdsMcGee/retroarch-s2
 file	35603878	309eaf39495b851f913f5f7e720fa99dfe7db14bf1aec146d642c7814693e137	launcher.nro
 zip	480982401	2099f0acae313cf1665bff342f8bf6b578c64eb331358e9af76afb5c47db0129	switch/retroarch/retroarch_switch.nro
 github	https://github.com/NerdsMcGee/retroarch-s2/releases/download/switch2-v0.5.4/retroarch-switch2-v0.5.4.zip
+app	seedsow-save-updater	nro	1.0.0	Seedsow Save Injector	 Shinygati	Tools	A Switch 2 homebrew (NRO) that installs and updates the Seedsow Lullaby exploit save for the Artemis launcher. It writes the launcher files directly into an existing game save and pulls the latest Lua modules over the internet, so there's no copying files by hand.
+repository	https://github.com/Shinygati/Seedsow-Save-Updater
+file	1077890	28918fa3705922b642184cadfeec9cb556f6b6b7904d37a48119329c5600a70d	launcher.nro
+github	https://github.com/Shinygati/Seedsow-Save-Updater/releases/download/v1.0.0/seedsow-save-updater.nro
