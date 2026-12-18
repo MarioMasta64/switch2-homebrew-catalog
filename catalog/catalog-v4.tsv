@@ -439,3 +439,7 @@ app	kaicheat-manager	nro	0.6.1	KaiCheat	 pdapandapda	Tools	Atmosphère-format ch
 repository	https://github.com/Bryce4643/KaiCheat
 file	1041230	07f0160cc60652e150726b4d1ea4974ca061fe8328d0a59335d35a67d93ddece	launcher.nro
 github	https://github.com/Bryce4643/KaiCheat/releases/download/v0.6.1/kaicheat-manager.nro
+app	kaihen-updater	nro	1.0.0	KaiHEN Updater	 Malev0	Tools	Updates or reloads kaiHEN on Switch 2 without restarting the console. Requires Kaihen with hot reload support [Supported since ~the start of december 2026].
+repository	https://github.com/ouncebrew/kaihen-updater
+file	413334	cfd39eac94bb88aa44cd52712c72fa8b9d401d1f605cb4fc6b42a842e55628a9	launcher.nro
+github	https://github.com/ouncebrew/kaihen-updater/releases/download/1.0.0/kaihen-updater.nro
