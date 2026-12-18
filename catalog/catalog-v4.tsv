@@ -435,3 +435,7 @@ app	kirikiroid2-nx2	nro	1.0.3	Kirikiroid2-NX	 pdapandapda	Media	Kirikiroid2 for 
 repository	https://github.com/pdapandapda/Kirikiroid2-NX2
 file	52832886	6e4408531b9201697c7f853fcb06b3e8a8f50db56777a63a82d3a418a3f7f5f7	launcher.nro
 github	https://github.com/pdapandapda/Kirikiroid2-NX2/releases/download/1.0.3/kirikiroid2-nx2.nro
+app	kaicheat-manager	nro	0.6.1	KaiCheat	 pdapandapda	Tools	Atmosphère-format cheats for Switch 1 games on a Switch 2 running kaiHEN, with an in-game menu to turn them on and off, and button-combo hotkeys. KaiCheat Manager, an hbmenu app, installs KaiCheat and cheat files for your games and downloads cheats for them.
+repository	https://github.com/Bryce4643/KaiCheat
+file	1041230	07f0160cc60652e150726b4d1ea4974ca061fe8328d0a59335d35a67d93ddece	launcher.nro
+github	https://github.com/Bryce4643/KaiCheat/releases/download/v0.6.1/kaicheat-manager.nro
