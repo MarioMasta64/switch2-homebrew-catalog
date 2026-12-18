@@ -76,9 +76,9 @@ repository	https://github.com/s8n/cheeky-nands
 file	465093	2678c16289142725fbe35cb6420227fca56d9917a1d819ab93e22927b5ae9587	launcher.nro
 github	https://github.com/s8n/cheeky-nands/releases/download/v0.2/cheeky-nands-switch2.nro
 app	nx-torrent-player	nro	0.6.0	NX Torrent Player	shodowlo	Media	Native media player for Switch 2 with Stremio-style streaming features. This entry uses the dedicated NX2 binary; an internet connection and upstream setup may be required.
-repository	https://github.com/shodowlo/NX-torrent-player
+repository	https://github.com/shodowlo/nx-torrent-player
 file	43724259	88ebc6e64373d5017d2f29ae04b44caca1dd8fbebe0fb7c0b806769735c9456c	launcher.nro
-github	https://github.com/shodowlo/NX-torrent-player/releases/download/v0.6.0/NX2-torrent-player.nro
+github	https://github.com/shodowlo/nx-torrent-player/releases/download/v0.6.0/NX2-torrent-player.nro
 app	kaidump	nro	1.1.1	KaiDump	BlafKing	Tools	Export your installed games, updates, DLC, ExeFS and RomFS to SD, FTP or USB. Requires kaiHEN 20261117b or newer and sufficient storage. Experimental; read the repository requirements before use.
 repository	https://github.com/BlafKing/KaiDump
 file	19840553	262a9d38cf2ac8ffc7e4ac79058685c9875fc46223d3a87e31ca4fba832036b0	launcher.nro
@@ -422,3 +422,8 @@ app	ounce-avatar-tool	nro	release	Ounce Avatar Tool	 0400c3f00006e000	Tools	Simp
 repository	https://github.com/0400c3f00006e000/ounce-avatar-tool
 file	376888	237cce09dfd6537fdac46ce79f77a9d2d32633cbb0435445735e817b9c82e07a	launcher.nro
 github	https://github.com/0400c3f00006e000/ounce-avatar-tool/releases/download/release/ounce-avatar-tool.nro
+app	ns2xusbdirect	nro-zip	0.6.1-RC1	NS2xUSBDirect	 blueshockz47	Tools	Copy files between your computer and your Nintendo Switch 2 microSD Express card over USB. NS2xUSBDirect runs in kaiHEN and exposes the SD card as an SD-only MTP portable device. No Wi-Fi, FTP, or companion PC app is needed.
+repository	https://github.com/blueshockz47/NS2xUSBDirect
+file	17214864	dc33878922d37da8b74edd77e7710060f05a8dab299209e8d0c9f05a62330f2d	launcher.nro
+zip	5696969	9d4d4654f7bb7f90952383c7e731974be0ed56d05078a01da2c2a68223d11507	switch/NS2xUSBDirect/NS2xUSBDirect.nro
+github	https://github.com/blueshockz47/NS2xUSBDirect/releases/download/v0.6.1-RC1/NS2xUSBDirect-v0.6.1-RC1.zip
