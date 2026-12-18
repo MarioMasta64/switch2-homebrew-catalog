@@ -431,3 +431,7 @@ app	milkytrackernx2	nro	1.0.0	MilkyTrackerNX2	 Lucaspec72	Tools	Unofficial Ninte
 repository	https://github.com/Lucaspec72/MilkyTrackerNX2
 file	19621509	ce73f3f3c18f4a723972e5ff250a3b193ecd8aa67995f8fd23d5e74e9b6f1f62	launcher.nro
 github	https://github.com/Lucaspec72/MilkyTrackerNX2/releases/download/1.0.0/MilkyTrackerNX2.nro
+app	kirikiroid2-nx2	nro	1.0.3	Kirikiroid2-NX	 pdapandapda	Media	Kirikiroid2 for Nintendo Switch - the first port of Kirikiroid2 (KiriKiri2/krkr visual novel player) to Switch homebrew.
+repository	https://github.com/pdapandapda/Kirikiroid2-NX2
+file	52832886	6e4408531b9201697c7f853fcb06b3e8a8f50db56777a63a82d3a418a3f7f5f7	launcher.nro
+github	https://github.com/pdapandapda/Kirikiroid2-NX2/releases/download/1.0.3/kirikiroid2-nx2.nro
