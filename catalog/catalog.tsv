@@ -357,3 +357,7 @@ app	ounce-avatar-tool	nro	release	Ounce Avatar Tool	 0400c3f00006e000	Tools	Simp
 repository	https://github.com/0400c3f00006e000/ounce-avatar-tool
 file	376888	237cce09dfd6537fdac46ce79f77a9d2d32633cbb0435445735e817b9c82e07a	launcher.nro
 github	https://github.com/0400c3f00006e000/ounce-avatar-tool/releases/download/release/ounce-avatar-tool.nro
+app	milkytrackernx2	nro	1.0.0	MilkyTrackerNX2	 Lucaspec72	Tools	Unofficial Nintendo Switch 2 port of MilkyTrackerNX, the Switch port of MilkyTracker. Ported by Lucaspec72 on top of the original MilkyTracker by Peter "pailes" Barth and the MilkyTracker contributors, and the original Switch port by p-sam (retronx-team/MilkyTrackerNX).
+repository	https://github.com/Lucaspec72/MilkyTrackerNX2
+file	19621509	ce73f3f3c18f4a723972e5ff250a3b193ecd8aa67995f8fd23d5e74e9b6f1f62	launcher.nro
+github	https://github.com/Lucaspec72/MilkyTrackerNX2/releases/download/1.0.0/MilkyTrackerNX2.nro
