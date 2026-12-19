@@ -381,3 +381,7 @@ app	game-key-card-placeholder-installer	REPLACE	0.1a	Game-Key Card Placeholder I
 repository	https://github.com/Kupie/game-key-card-placeholder-installer
 file	2014796	f1313172d98e2f1e9a3d96f2ea829b943d0f278328f5e262857604d995f191f8	launcher.nro
 github	https://github.com/Kupie/game-key-card-placeholder-installer/releases/download/0.1a/game-key-card-placeholder-installer.nro
+app	local-update-tool-gkc	REPLACE	1.1.1	Local Update Tool (GKC Support Fork)	 Kupie	Tools	Homebrew tool for modded Switch 2s running kaiHEN to allow installing game updates from other consoles through "Match Version With Local Users" that would normally be rejected.
+repository	https://github.com/Kupie/local-update-tool
+file	563397	ff00e5edf56f9f21ac1227e4a39a459c9b5f5a0a45c952dabb881342dd954a81	launcher.nro
+github	https://github.com/Kupie/local-update-tool/releases/download/1.1.1/local-update-tool.nro
