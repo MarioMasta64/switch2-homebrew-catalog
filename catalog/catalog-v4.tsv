@@ -447,3 +447,7 @@ app	jinki-save-updater	nro	1.0.0	Jinki Save Injector	 Shinygati/MarioMasta64	Too
 repository	https://github.com/MarioMasta64/Jinki-Save-Updater
 file	1081643	022a0dfb5e1fb65544028c115d74c2f5c000c2e68ec937e27a8556ceac602ade	launcher.nro
 github	https://github.com/MarioMasta64/Jinki-Save-Updater/releases/download/v1.0.0/jinki-save-injector.nro
+app	game-key-card-placeholder-installer	nro	0.1a	Game-Key Card Placeholder Installer	 Kupie	Tools	Registers an inserted game-key card's real Application key as a HOME menu placeholder so a cart-aware Local Update Tool can receive its update. The blank icon is expected; no base-game content is installed. Tested with Pokopia.
+repository	https://github.com/Kupie/game-key-card-placeholder-installer
+file	2014796	f1313172d98e2f1e9a3d96f2ea829b943d0f278328f5e262857604d995f191f8	launcher.nro
+github	https://github.com/Kupie/game-key-card-placeholder-installer/releases/download/0.1a/game-key-card-placeholder-installer.nro
