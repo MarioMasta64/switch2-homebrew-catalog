@@ -389,3 +389,7 @@ app	civ-autoloader	nro	1.7.0-beta	Civ-Autoloader	 SeanHeuc	Tools	Fully automatic
 repository	https://github.com/SeanHeuc/Civ-Autoloader
 file	3355404	2f747c9c4c4a2c2e915560ced47334390365dfba697d228930809a1128b489c5	launcher.nro
 github	https://github.com/SeanHeuc/Civ-Autoloader/releases/download/v1.7.0-beta/Civ-Autoloader-S2.nro
+app	kaivesper	nro	0.7.2-beta	KaiVesper	 Sank-kab	Tools	Native Switch 2 hbmenu app (kaivesper.nro) for patched kaiHEN - zero-reboot Hot-Swap, Console Host scanner, Save Isolation & Switch 1/2 ExeFS/RomFS.
+repository	https://github.com/Sank-kab/KaiVesper
+file	792269	cf909b9dfc3c004dbb5474f24b13834621dd81c64896916fe5e0fbc22755c267	launcher.nro
+github	https://github.com/Sank-kab/KaiVesper/releases/download/v0.7.2-beta/kaivesper.nro
