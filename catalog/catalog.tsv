@@ -301,10 +301,10 @@ app	local-update-tool	nro	1.1.0	Local Update Tool	AlexTech01	Tools	Homebrew tool
 repository	https://github.com/AlexTech01/local-update-tool
 file	559301	f2cb0f41845ad767e271fae0d83a7d03893a01ea32e09693a00255875846dadc	launcher.nro
 github	https://github.com/AlexTech01/local-update-tool/releases/download/1.1.0/local-update-tool.nro
-app	seedswap	nro	1.10.1	SeedSwap	Hinoaaaaaf212	Tools	Play your Switch 1 games on a Switch 2. SeedSwap runs them in place of Seedsow Lullaby or another game you have installed, or puts them on the HOME menu with their own icon. SeedSwap can brick your console. Nintendo can ban your console for putting games on the HOME menu.
+app	seedswap	nro	1.12.0	SeedSwap	Hinoaaaaaf212	Tools	Play your Switch 1 games on a Switch 2. SeedSwap runs them in place of Seedsow Lullaby or another game you have installed, or puts them on the HOME menu with their own icon. SeedSwap can brick your console. Nintendo can ban your console for putting games on the HOME menu.
 repository	https://github.com/Hinoaaaaaf212/SeedSwap
-file	2332766	cc253cf5bd20d37ee75157e75819b25cd416be7a2284e3ee04f13c1200eba201	launcher.nro
-github	https://github.com/Hinoaaaaaf212/SeedSwap/releases/download/v1.10.1/seedswap.nro
+file	2574430	25b82d888c113c8bbe7361bc2ede20569849465bd3bd09abe1db0d6052a79740	launcher.nro
+github	https://github.com/Hinoaaaaaf212/SeedSwap/releases/download/v1.12.0/seedswap.nro
 app	ns2-fwftp	nro	1.2.0	NS2 Firmware FTP	Onijuiku_	Tools	A kaiHEN homebrew app (NRO) that serves your Switch 2's installed system firmware (every system program and system data title) over read-only FTP on port 1337, so you can copy it to a PC. Nothing is written to the SD card except sdmc:/switch/ns2-fwftp/log.txt.
 repository	https://github.com/onijuiku-rgb/NS2-FWFTP
 file	425086	c6f620e00a3859da0203de6a4f59016b5f7258052cee83b80ccdd109f0f2a66d	launcher.nro
