@@ -21,10 +21,10 @@ repository	https://github.com/byizmysh/IZPS2-emulator
 file	180636	c57b8667a7165642f361d50752c7970c88975eb76bd7bc205dfa8f13165824cb	launcher.iza
 file	42534144	b104b1fbb3fc4a50ea12d6966f4b512ed5fb6983c2bebd97ca9c10cdda41cb60	asset-b104b1fbb3fc4a50ea12d6966f4b512ed5fb6983c2bebd97ca9c10cdda41cb60.izdata
 github	https://github.com/byizmysh/IZPS2-emulator/releases/download/v0.5.0/izps2-launcher-0.5.0.iza
-app	nup-library	REPLACE	1.0.1	NX2 BreRun	IZMYSH / nx2-relink contributors	Emulators	Browse and launch compatible Nintendo Switch 2 game backups in NUP format from the SD card. Use dumps of games you own.
+app	nup-library	REPLACE	1.2	NX2 BreRun	IZMYSH / nx2-relink contributors	Emulators	Browse and launch compatible Nintendo Switch 2 game backups in NUP format from the SD card. Use dumps of games you own.
 repository	https://github.com/byizmysh/nx2-brerun
-file	49405868	c2d9aafe84a24d39c9651783d291dd14305795e1f28ab0c4d30bc7483691f230	launcher.nro
-github	https://github.com/byizmysh/nx2-brerun/releases/download/v1.0.1/nx2-brerun-v1.0.1.nro
+file	41525164	82e6fa676515c6c83ea8d934745431b6ab4c2adf75d97859fb26e4140edd74da	launcher.nro
+github	https://github.com/byizmysh/nx2-brerun/releases/download/v1.2/nx2-brerun-v1.2.nro
 app	iztwins2	REPLACE	0.11.0	IZtwiNS2	IZMYSH	Media	Twitch client for Switch 2. Browse live streams, videos and clips with controller or touch navigation. Includes quality selection, subtitles and live chat.
 repository	https://github.com/byizmysh/IZtwiNS2
 file	65255242	57f64a054b4e6418d3ae394c65b6879e8cbc8a5166c92a9729c93d4ba8c2e767	launcher.nro
