@@ -375,7 +375,7 @@ file	413334	cfd39eac94bb88aa44cd52712c72fa8b9d401d1f605cb4fc6b42a842e55628a9	lau
 github	https://github.com/ouncebrew/kaihen-updater/releases/download/1.0.0/kaihen-updater.nro
 app	jinki-save-updater	REPLACE	1.0.0	Jinki Save Injector	 Shinygati/MarioMasta64	Tools	A Switch 2 homebrew (NRO) that installs and updates the Jinki Resurrection exploit save for the Artemis launcher. It writes the launcher files directly into an existing game save and pulls the latest Lua modules over the internet, so there's no copying files by hand.
 repository	https://github.com/MarioMasta64/Jinki-Save-Updater
-file	1081643	ce931a1945c45daced40fe88b72eccd3ea86191de9f5a39c54631044a09fcd6a	launcher.nro
+file	1081643	a1339e69ab4d39b30595a13022f1532582a5f905cf5cdeeb08151b33a234b2fa	launcher.nro
 github	https://github.com/MarioMasta64/Jinki-Save-Updater/releases/download/v1.0.0/jinki-save-injector.nro
 app	game-key-card-placeholder-installer	REPLACE	0.1a	Game-Key Card Placeholder Installer	 Kupie	Tools	Registers an inserted game-key card's real Application key as a HOME menu placeholder so a cart-aware Local Update Tool can receive its update. The blank icon is expected; no base-game content is installed. Tested with Pokopia.
 repository	https://github.com/Kupie/game-key-card-placeholder-installer
