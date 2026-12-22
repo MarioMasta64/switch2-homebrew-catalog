@@ -422,11 +422,6 @@ app	ounce-avatar-tool	nro	release	Ounce Avatar Tool	 0400c3f00006e000	Tools	Simp
 repository	https://github.com/0400c3f00006e000/ounce-avatar-tool
 file	376888	237cce09dfd6537fdac46ce79f77a9d2d32633cbb0435445735e817b9c82e07a	launcher.nro
 github	https://github.com/0400c3f00006e000/ounce-avatar-tool/releases/download/release/ounce-avatar-tool.nro
-app	ns2xusbdirect	nro-zip	0.6.1-RC1	NS2xUSBDirect	 blueshockz47	Tools	Copy files between your computer and your Nintendo Switch 2 microSD Express card over USB. NS2xUSBDirect runs in kaiHEN and exposes the SD card as an SD-only MTP portable device. No Wi-Fi, FTP, or companion PC app is needed.
-repository	https://github.com/blueshockz47/NS2xUSBDirect
-file	17214864	dc33878922d37da8b74edd77e7710060f05a8dab299209e8d0c9f05a62330f2d	launcher.nro
-zip	5696969	9d4d4654f7bb7f90952383c7e731974be0ed56d05078a01da2c2a68223d11507	switch/NS2xUSBDirect/NS2xUSBDirect.nro
-github	https://github.com/blueshockz47/NS2xUSBDirect/releases/download/v0.6.1-RC1/NS2xUSBDirect-v0.6.1-RC1.zip
 app	milkytrackernx2	nro	1.0.0	MilkyTrackerNX2	 Lucaspec72	Tools	Unofficial Nintendo Switch 2 port of MilkyTrackerNX, the Switch port of MilkyTracker. Ported by Lucaspec72 on top of the original MilkyTracker by Peter "pailes" Barth and the MilkyTracker contributors, and the original Switch port by p-sam (retronx-team/MilkyTrackerNX).
 repository	https://github.com/Lucaspec72/MilkyTrackerNX2
 file	19621509	ce73f3f3c18f4a723972e5ff250a3b193ecd8aa67995f8fd23d5e74e9b6f1f62	launcher.nro
@@ -467,18 +462,3 @@ app	sw2tide	nro	0.92	SW2Tide	 Rodpad	Media	A native unofficial TIDAL music playe
 repository	https://github.com/Rodpad/SW2Tide
 file	30412977	4c903c7ba0147e1cafd7dbfa88330271300ebc471028d6212fb318a9a2ec5ee5	launcher.nro
 github	https://github.com/Rodpad/SW2Tide/releases/download/v0.92/sw2tide.nro
-app	ns2xpcsx	nro-zip	1.0.0-Stable	NS2xPCSX-Enhanced	 blueshockz47	Emulators	A PlayStation (PS1) emulator for Nintendo Switch 2, powered by PCSX ReARMed. Designed for a clean, controller-friendly experience with local and NAS game libraries.
-repository	https://github.com/blueshockz47/NS2xPCSX-Enhanced
-file	6230539	6241b897a75fdc5a18b27346e8c7f00c42d77926d65316f4088472abecf5b9e7	launcher.nro
-zip	2867168	7e5df89d15a8927fd89f242126c0c7f423f89b582917c743351e5d7b32c3c157	switch/NS2xPCSX/NS2xPCSX.nro
-github	https://github.com/blueshockz47/NS2xPCSX-Enhanced/releases/download/v1.0.0-Stable/NS2xPCSX-v1.0.0-Stable.zip
-app	ns2xsnes9x	nro-zip	1.3.0	NS2xSNES9x	 blueshockz47	Emulators	A Super Nintendo emulator for Nintendo Switch 2, powered by Snes9x. Runs from hbmenu under kaiHEN.
-repository	https://github.com/blueshockz47/NS2xSNES9x
-file	25080326	990e7b6adaba5ebea156507b0acf9ab2ba8b1d3dab948c0dfd8568156ce0c6e5	launcher.nro
-zip	8592281	ccd5f5544814de410f6d588e761aac190382ab16ff4dd4a9e6a39766bc6b8f01	switch/NS2xSNES9x/NS2xSNES9x.nro
-github	https://github.com/blueshockz47/NS2xSNES9x/releases/download/v1.3.0/NS2xSNES9x-v1.3.0.zip
-app	ns2xn64	nro-zip	1.0.0-Stable	NS2xN64-Enhanced	 blueshockz47	Emulators	NS2xN64-Enhanced combines two Nintendo 64 emulator cores in one native Switch 2 homebrew app, featuring a GBX-style Liquid Glass game library, configurable graphics and audio, offline cheats, save states and local network storage support.
-repository	https://github.com/blueshockz47/NS2xN64-Enhanced
-file	28085348	19795d83a0fcf9be8b5c892407e107f3cb60bdc38abda31c268c341569e5a0b4	launcher.nro
-zip	10818734	3174e87f58bdf12fba9127db2f0fcc5fe4cb91886439360d8a9aa35537f3badd	switch/NS2xN64/NS2xN64.nro
-github	https://github.com/blueshockz47/NS2xN64-Enhanced/releases/download/v1.0.0-Stable/NS2xN64-v1.0.0-Stable-Install.zip
