@@ -180,10 +180,10 @@ app	nxgallery	nro	2.0.0-switch2-1	NXGallery	iUltimateLP / wowilookgood	Media	Vie
 repository	https://github.com/wowilookgood/NXGallery
 file	20421866	86574515d2a5d61cbbb44411503ac888a2725375d9d864c8f0cec0efd3e9e0a2	launcher.nro
 github	https://github.com/wowilookgood/NXGallery/releases/download/2.0.0-switch2-1/NXGallery-hen.nro
-app	ouncecord	nro	0.2.1-beta	OunceCord	nyathea	Media	Experimental third-party Discord client for Switch 2 under kaiHEN. Supports sign-in with 2FA, messages, reactions and console capture sharing. Requires a Discord account and network access. Upstream warns that third-party clients conflict with Discord's terms and may put accounts at risk.
+app	ouncecord	nro	0.3-beta	OunceCord	nyathea	Media	Experimental third-party Discord client for Switch 2 under kaiHEN. Supports sign-in with 2FA, messages, reactions and console capture sharing. Requires a Discord account and network access. Upstream warns that third-party clients conflict with Discord's terms and may put accounts at risk.
 repository	https://github.com/nyathea/OunceCord
-file	29593714	6c95b3f3bb23348e5927738ca5026f5c40b85ee3032b575ea83bc2103e0f5836	launcher.nro
-github	https://github.com/nyathea/OunceCord/releases/download/v0.2.1-beta/OunceCord.nro
+file	44789874	8dd88ec8b62cc9915b9fc01c622963a657a51c468f4a25fb514566a99035a241	launcher.nro
+github	https://github.com/nyathea/OunceCord/releases/download/v0.3-beta/OunceCord.nro
 app	90dns-tester	nro	1.0.5-Ounce	90DNS Tester	souldbminerr / 90DNS Tester contributors	Tools	Run DNS checks on Switch 2 to inspect Nintendo domain blocking. Displays test results; it does not change your console network settings.
 repository	https://github.com/souldbminerr/90DNS-Tester
 file	444366	a33cd6925822b5b890a1a7366ad2e433dd49e240508cd82f8f726465fad83316	launcher.nro
@@ -220,10 +220,10 @@ app	switchfin-nx2	nro	1.0.3	Switchfin NX2	Lucaspec72 / Switchfin contributors	Me
 repository	https://github.com/Lucaspec72/switchfin
 file	42790523	3b21d33743423385313411fcc890932ce186f846ee3752d782dbcf6428b53e9e	launcher.nro
 github	https://github.com/Lucaspec72/switchfin/releases/download/1.0.3/SwitchfinNX2.nro
-app	abreloaded	nro	1.0.2	Angry Birds Reloaded wrapper	githubuser77777 / aks796	Games	Native Android compatibility wrapper for Angry Birds Reloaded 2.2.16218. Requires your own APK libraries, assets and cursor images in /switch/abreloaded, plus kaiHEN ldr:ro support. This download installs only the wrapper; follow the repository setup guide.
+app	abreloaded	nro	1.0.0-4.8	Angry Birds Reloaded wrapper	githubuser77777 / aks796	Games	Native Android compatibility wrapper for Angry Birds Reloaded 2.2.16218. Requires your own APK libraries, assets and cursor images in /switch/abreloaded, plus kaiHEN ldr:ro support. This download installs only the wrapper; follow the repository setup guide.
 repository	https://github.com/githubuser77777/abreloaded_nx2
-file	18048453	9f276f2ab731a15db118ffd46d79b1086dd4f1dd7376ddabc95df1e4ee63e482	launcher.nro
-github	https://github.com/githubuser77777/abreloaded_nx2/releases/download/1.0.2/abreloaded_nx.nro
+file	18085317	98c308819a7f9a1927131492b28a864d4d87a6ab9af0bb344d59ced30c46ca84	launcher.nro
+github	https://github.com/githubuser77777/abreloaded_nx2/releases/download/1.0.0-v4.8/abreloaded_nx.nro
 app	bad-apple	nro	bad_apple_ounce	Bad Apple!	souldbminerr	Media	Bad Apple audiovisual demo, using the dedicated Ounce build for Switch 2. This is the Switch 2 release, not the separate Switch 1 binary.
 repository	https://github.com/souldbminerr/bad-apple-switch
 file	59259489	8f097312ab4ebe073aa70edf6830a085255e8880bfa351befedb01321e6f9c02	launcher.nro
@@ -356,10 +356,10 @@ app	local-update-tool	nro	1.1.0	Local Update Tool	AlexTech01	Tools	Homebrew tool
 repository	https://github.com/AlexTech01/local-update-tool
 file	559301	f2cb0f41845ad767e271fae0d83a7d03893a01ea32e09693a00255875846dadc	launcher.nro
 github	https://github.com/AlexTech01/local-update-tool/releases/download/1.1.0/local-update-tool.nro
-app	seedswap	nro	1.12.0	SeedSwap	Hinoaaaaaf212	Tools	Play your Switch 1 games on a Switch 2. SeedSwap runs them in place of Seedsow Lullaby or another game you have installed, or puts them on the HOME menu with their own icon. SeedSwap can brick your console. Nintendo can ban your console for putting games on the HOME menu.
+app	seedswap	nro	1.13.0	SeedSwap	Hinoaaaaaf212	Tools	Play your Switch 1 games on a Switch 2. SeedSwap runs them in place of Seedsow Lullaby or another game you have installed, or puts them on the HOME menu with their own icon. SeedSwap can brick your console. Nintendo can ban your console for putting games on the HOME menu.
 repository	https://github.com/Hinoaaaaaf212/SeedSwap
-file	2574430	25b82d888c113c8bbe7361bc2ede20569849465bd3bd09abe1db0d6052a79740	launcher.nro
-github	https://github.com/Hinoaaaaaf212/SeedSwap/releases/download/v1.12.0/seedswap.nro
+file	2623582	6ff3d028c55fc395e8bc595067ff11a3ced077e16ce0c1ffdb76099bcffd05e2	launcher.nro
+github	https://github.com/Hinoaaaaaf212/SeedSwap/releases/download/v1.13.0/seedswap.nro
 app	ns2-fwftp	nro	1.2.0	NS2 Firmware FTP	Onijuiku_	Tools	A kaiHEN homebrew app (NRO) that serves your Switch 2's installed system firmware (every system program and system data title) over read-only FTP on port 1337, so you can copy it to a PC. Nothing is written to the SD card except sdmc:/switch/ns2-fwftp/log.txt.
 repository	https://github.com/onijuiku-rgb/NS2-FWFTP
 file	425086	c6f620e00a3859da0203de6a4f59016b5f7258052cee83b80ccdd109f0f2a66d	launcher.nro
@@ -447,14 +447,14 @@ app	jinki-save-updater	nro	1.0.0	Jinki Save Injector	 Shinygati/MarioMasta64	Too
 repository	https://github.com/MarioMasta64/Jinki-Save-Updater
 file	1081643	a1339e69ab4d39b30595a13022f1532582a5f905cf5cdeeb08151b33a234b2fa	launcher.nro
 github	https://github.com/MarioMasta64/Jinki-Save-Updater/releases/download/v1.0.0/jinki-save-injector.nro
-app	game-key-card-placeholder-installer	nro	0.1a	Game-Key Card Placeholder Installer	 Kupie	Tools	Registers an inserted game-key card's real Application key as a HOME menu placeholder so a cart-aware Local Update Tool can receive its update. The blank icon is expected; no base-game content is installed. Tested with Pokopia.
+app	game-key-card-placeholder-installer	nro	0.2a	Game-Key Card Placeholder Installer	 Kupie	Tools	Registers an inserted game-key card's real Application key as a HOME menu placeholder so a cart-aware Local Update Tool can receive its update. The blank icon is expected; no base-game content is installed. Tested with Pokopia. This fork supports Game-Key Cards and Multi-Title Cards.
 repository	https://github.com/Kupie/game-key-card-placeholder-installer
-file	2014796	f1313172d98e2f1e9a3d96f2ea829b943d0f278328f5e262857604d995f191f8	launcher.nro
-github	https://github.com/Kupie/game-key-card-placeholder-installer/releases/download/0.1a/game-key-card-placeholder-installer.nro
-app	local-update-tool-gkc	nro	1.1.1	Local Update Tool (GKC Support Fork)	 Kupie	Tools	Homebrew tool for modded Switch 2s running kaiHEN to allow installing game updates from other consoles through "Match Version With Local Users" that would normally be rejected.
+file	2014796	02c588f86c997986226284ed31f8bbaa1db7be68e872341db3233670299071a9	launcher.nro
+github	https://github.com/Kupie/game-key-card-placeholder-installer/releases/download/0.2a/game-key-card-placeholder-installer.nro
+app	local-update-tool-gkc	nro	1.2.0	Local Update Tool (GKC Support Fork)	 Kupie	Tools	Homebrew tool for modded Switch 2s running kaiHEN to allow installing game updates from other consoles through "Match Version With Local Users" that would normally be rejected. This fork supports Game-Key Cards and Multi-Title Cards.
 repository	https://github.com/Kupie/local-update-tool
-file	563397	ff00e5edf56f9f21ac1227e4a39a459c9b5f5a0a45c952dabb881342dd954a81	launcher.nro
-github	https://github.com/Kupie/local-update-tool/releases/download/1.1.1/local-update-tool.nro
+file	563397	304b589c37e3dafc4c4142c0d48b4cc31226965457249f6835506d183c4a9e38	launcher.nro
+github	https://github.com/Kupie/local-update-tool/releases/download/1.2.0/local-update-tool.nro
 app	civ-autoloader	nro	1.7.0-beta	Civ-Autoloader	 SeanHeuc	Tools	Fully automatic Civ VII autoloader for Switch 2: one-time save install, then Load Game boots kaiHEN.
 repository	https://github.com/SeanHeuc/Civ-Autoloader
 file	3355404	2f747c9c4c4a2c2e915560ced47334390365dfba697d228930809a1128b489c5	launcher.nro
