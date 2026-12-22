@@ -467,3 +467,8 @@ app	sw2tide	nro	0.92	SW2Tide	 Rodpad	Media	A native unofficial TIDAL music playe
 repository	https://github.com/Rodpad/SW2Tide
 file	30412977	4c903c7ba0147e1cafd7dbfa88330271300ebc471028d6212fb318a9a2ec5ee5	launcher.nro
 github	https://github.com/Rodpad/SW2Tide/releases/download/v0.92/sw2tide.nro
+app	ns2xpcsx	nro-zip	1.0.0-Stable	NS2xPCSX	 blueshockz47	Emulators	A PlayStation (PS1) emulator for Nintendo Switch 2, powered by PCSX ReARMed. Designed for a clean, controller-friendly experience with local and NAS game libraries.
+repository	https://github.com/blueshockz47/NS2xPCSX-Enhanced
+file	6230539	6241b897a75fdc5a18b27346e8c7f00c42d77926d65316f4088472abecf5b9e7	launcher.nro
+zip	2867168	7e5df89d15a8927fd89f242126c0c7f423f89b582917c743351e5d7b32c3c157	switch/NS2xPCSX/NS2xPCSX.nro
+github	https://github.com/blueshockz47/NS2xPCSX-Enhanced/releases/download/v1.0.0-Stable/NS2xPCSX-v1.0.0-Stable.zip
