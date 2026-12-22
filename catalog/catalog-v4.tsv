@@ -343,6 +343,10 @@ repository	https://github.com/OverkillLabs3/sdbench-nx2
 file	18511151	1c2d32d4e17c9e97ab380e8395192382b6b36c57d32cff34ca9d5abb2ce04609	launcher.nro
 zip	6272776	6828ce9ac7a0a6dcac2586f7b317876bf2d4462c42a4b69e3916d65357908b90	switch/sdbench.nro
 github	https://github.com/OverkillLabs3/sdbench-nx2/releases/download/v1.0.0/sdbench-nx2-1.0.0.zip
+app	sw2tide	nro	0.92	SW2Tide	 Rodpad	Media	A native unofficial TIDAL music player for Nintendo Switch 2 homebrew. No browser and no Widevine. Sign in with a QR code and stream lossless FLAC with your Tidal account.
+repository	https://github.com/Rodpad/SW2Tide
+file	30412977	4c903c7ba0147e1cafd7dbfa88330271300ebc471028d6212fb318a9a2ec5ee5	launcher.nro
+github	https://github.com/Rodpad/SW2Tide/releases/download/v0.92/sw2tide.nro
 app	sphaira	nro-zip	1.1.5	Sphaira	NaGaa95	Tools	A homebrew menu for the Nintendo Switch.
 repository	https://github.com/NaGaa95/sphaira
 file	3977761	a747e14563373d9ee1ee7fb356f68c3619a329ec61d995b593ef0ce43b993fab	launcher.nro
