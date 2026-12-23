@@ -353,10 +353,10 @@ app	seedsow-save-updater	nro	1.0.0	Seedsow Save Injector	 Shinygati	Tools	A Swit
 repository	https://github.com/Shinygati/Seedsow-Save-Updater
 file	1077890	28918fa3705922b642184cadfeec9cb556f6b6b7904d37a48119329c5600a70d	launcher.nro
 github	https://github.com/Shinygati/Seedsow-Save-Updater/releases/download/v1.0.0/seedsow-save-updater.nro
-app	ounce-avatar-tool	nro	release	Ounce Avatar Tool	 0400c3f00006e000	Tools	Simple tool to change the avatar of a profile on your Switch 2 to a JPG from your SD card. Place a 256x256 JPG in sdmc:/avatars. Launch the tool, select your image and then the profile you would like to apply the image to.
+app	ounce-avatar-tool	nro	1.1.0	Ounce Avatar Tool	 0400c3f00006e000	Tools	Simple tool to change the avatar of a profile on your Switch 2 to a JPG from your SD card. Place a 512x512 JPG in sdmc:/avatars. Launch the tool, select your image and then the profile you would like to apply the image to.
 repository	https://github.com/0400c3f00006e000/ounce-avatar-tool
-file	376888	237cce09dfd6537fdac46ce79f77a9d2d32633cbb0435445735e817b9c82e07a	launcher.nro
-github	https://github.com/0400c3f00006e000/ounce-avatar-tool/releases/download/release/ounce-avatar-tool.nro
+file	379400	8639f27c3fc2837d468950e300465800e702658c02abe704ef7ca92a32fd31e8	launcher.nro
+github	https://github.com/0400c3f00006e000/ounce-avatar-tool/releases/download/v1.1.0/ounce-avatar-tool.nro
 app	milkytrackernx2	nro	1.0.0	MilkyTrackerNX2	 Lucaspec72	Tools	Unofficial Nintendo Switch 2 port of MilkyTrackerNX, the Switch port of MilkyTracker. Ported by Lucaspec72 on top of the original MilkyTracker by Peter "pailes" Barth and the MilkyTracker contributors, and the original Switch port by p-sam (retronx-team/MilkyTrackerNX).
 repository	https://github.com/Lucaspec72/MilkyTrackerNX2
 file	19621509	ce73f3f3c18f4a723972e5ff250a3b193ecd8aa67995f8fd23d5e74e9b6f1f62	launcher.nro
