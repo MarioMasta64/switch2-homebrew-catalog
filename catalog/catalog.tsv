@@ -93,10 +93,10 @@ app	sw2nes	nro	2.18.2	SW2NES	Rodpad	Emulators	Play your local NES and Famicom ga
 repository	https://github.com/Rodpad/SW2NES
 file	44150862	aa8b23f63d2b52524412ff37845005eb2fcfda7c67e528798c3685e584a9d429	launcher.nro
 github	https://github.com/Rodpad/SW2NES/releases/download/v2.18.2/sw2nes.nro
-app	akira	nro	1.0.9	Akira	Chiaki-ng contributors	Media	Stream from your own PlayStation over Remote Play.
+app	akira	nro	1.1.0	Akira	Chiaki-ng contributors	Media	Stream from your own PlayStation over Remote Play.
 repository	https://github.com/chiaki-ng/akira-ounce
-file	23479012	0072adb5060f145304b8aa74123a09447e36f07e57cdfb0ed7ccdfde7beb1f27	launcher.nro
-github	https://github.com/chiaki-ng/akira-ounce/releases/download/v1.0.9/akira.nro
+file	23307348	f68011bf74f9be5054deb4d7bc8882af4048a61eae7895526b8d4c2a955c3ce2	launcher.nro
+github	https://github.com/chiaki-ng/akira-ounce/releases/download/v1.1.0/akira.nro
 app	super-moonlight-nx2	nro	1.0.0	Super Moonlight NX2	davidkalil10 / Azkali	Media	Stream PC games from Sunshine over LAN or the built-in Tailscale tunnel. Requires a Sunshine host and kaiHEN 20261114c or newer. Select H.264 in Settings before streaming; the release notes report an AV1 startup issue.
 repository	https://github.com/davidkalil10/super-moonlight-nx2
 file	13822737	732efef01dae852adfffe2dfee9f027deaa38f2a3167501b1ca53654aef98328	launcher.nro
@@ -381,10 +381,10 @@ app	game-key-card-placeholder-installer	nro	0.2a	Game-Key Card Placeholder Insta
 repository	https://github.com/Kupie/game-key-card-placeholder-installer
 file	2014796	02c588f86c997986226284ed31f8bbaa1db7be68e872341db3233670299071a9	launcher.nro
 github	https://github.com/Kupie/game-key-card-placeholder-installer/releases/download/0.2a/game-key-card-placeholder-installer.nro
-app	local-update-tool-gkc	nro	1.2.0	Local Update Tool (GKC Support Fork)	 Kupie	Tools	Homebrew tool for modded Switch 2s running kaiHEN to allow installing game updates from other consoles through "Match Version With Local Users" that would normally be rejected. This fork supports Game-Key Cards and Multi-Title Cards.
+app	local-update-tool-gkc	nro	1.2.1	Local Update Tool (GKC Support Fork)	 Kupie	Tools	Homebrew tool for modded Switch 2s running kaiHEN to allow installing game updates from other consoles through "Match Version With Local Users" that would normally be rejected. This fork supports Game-Key Cards and Multi-Title Cards.
 repository	https://github.com/Kupie/local-update-tool
-file	563397	304b589c37e3dafc4c4142c0d48b4cc31226965457249f6835506d183c4a9e38	launcher.nro
-github	https://github.com/Kupie/local-update-tool/releases/download/1.2.0/local-update-tool.nro
+file	600261	a7e48ef3f0f82364d84ef102c268217f07d9a987d7ee62b248bc464949ef44ba	launcher.nro
+github	https://github.com/Kupie/local-update-tool/releases/download/1.2.1/local-update-tool.nro
 app	civ-autoloader	nro	1.7.0-beta	Civ-Autoloader	 SeanHeuc	Tools	Fully automatic Civ VII autoloader for Switch 2: one-time save install, then Load Game boots kaiHEN.
 repository	https://github.com/SeanHeuc/Civ-Autoloader
 file	3355404	2f747c9c4c4a2c2e915560ced47334390365dfba697d228930809a1128b489c5	launcher.nro
