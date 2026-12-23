@@ -397,3 +397,7 @@ app	sw2tide	nro	0.92	SW2Tide	 Rodpad	Media	A native unofficial TIDAL music playe
 repository	https://github.com/Rodpad/SW2Tide
 file	30412977	4c903c7ba0147e1cafd7dbfa88330271300ebc471028d6212fb318a9a2ec5ee5	launcher.nro
 github	https://github.com/Rodpad/SW2Tide/releases/download/v0.92/sw2tide.nro
+app	pokoedit	nro	0.9.0	PokoEdit	 mow20	Tools	PokoEdit is a native save editor for Pokémon Pokopia on Nintendo Switch 2. It runs as an NRO from hbmenu (libnx/libounce + SDL2) and edits the save directly on the microSD card. It is inspired by PokoHex and PKForge.
+repository	https://github.com/mow20/pokopia-save-editor
+file	21169981	45f2921e9c4b7fbd8c0263f2cd2db20bac9e9ec2b4e3b01c045d31821c31f9c6	launcher.nro
+github	https://github.com/mow20/pokopia-save-editor/releases/download/v0.9.0/PokoEdit.nro
