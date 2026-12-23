@@ -466,3 +466,11 @@ app	pokoedit	nro	0.9.0	PokoEdit	 mow20	Tools	PokoEdit is a native save editor fo
 repository	https://github.com/mow20/pokopia-save-editor
 file	21169981	45f2921e9c4b7fbd8c0263f2cd2db20bac9e9ec2b4e3b01c045d31821c31f9c6	launcher.nro
 github	https://github.com/mow20/pokopia-save-editor/releases/download/v0.9.0/PokoEdit.nro
+app	chiral-ftp	nro	1.3	Chiral-FTP	 Herbrax	Tools	File manager & FTP Toolbox for Android, Windows, MacOS, Linux and Jailbroken PS5s & Nintendo Switch & Switch 2.
+repository	https://github.com/Herbrax/Chiral-FTP
+file	4281999	7d3ab824cb55a5816512948d858b9252c0d2eb660237875f3d835cd016fa2850	launcher.nro
+github	https://github.com/Herbrax/Chiral-FTP/releases/download/v1.3/chiral-ftp-switch2.nro
+app	ns2-lang-tool	nro	1.1	NS2 Language Tool	 SeanHeuc	Tools	Switch 2 system language and region tool. After changing the language, most system UI will not be applied. But new games and system applets will use the new language. On JP-only consoles with 23.0.1 firmware, a restart resets the system language to Japanese while the region stays.
+repository	https://github.com/SeanHeuc/ns2-lang-tool
+file	466817	cf5b0a22a2ad5de13f3730e251f94ee77aaeb164c8638830d70cee6a345f86f3	launcher.nro
+github	https://github.com/SeanHeuc/ns2-lang-tool/releases/download/v1.1/ns2-lang-tool-1.1.nro
