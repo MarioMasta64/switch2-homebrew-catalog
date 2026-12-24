@@ -479,3 +479,8 @@ repository	https://github.com/Olmectron/nx2-flow
 file	35037788	af5aac1c685af0318e2896f954aa145fab168331966fb3f2040c2e78bc6aae64	launcher.nro
 zip	15527380	e46e1a1ede3a7496387f832eb685afc454c04f429b1a1df62e3759b7e9946ddd	switch/nx2-flow/nx2-flow.nro
 github	https://github.com/Olmectron/nx2-flow/releases/download/v0.9.2/nx2-flow-0.9.2.zip
+app	nx2pc	nro-zip	0.5.5	NX2PC	EreCore	Tools	NX2PC is a homebrew application. It runs a complete Linux® environment on the console itself, with a desktop, a web browser, a terminal and a package manager. Nothing is streamed, the system software stays as it is, and the microSD card needs no extra partition. BIG DOWNLOAD ~1.5GB.
+repository	https://github.com/EreCore/NX2PC
+file	52478346	9ab528c447ca8e4bd64615dc14e08ae50199b4deb741a264af174c37ffdec4d1	launcher.nro
+zip	1363198599	d5afaa88a59f6cacab0e21b24bf39632f739d4d55bea56dcebcd9e4e695bdfdb	switch/NX2PC/NX2PC.nro
+github	https://github.com/EreCore/NX2PC/releases/download/v0.5.5/NX2PC-0.5.5.zip
