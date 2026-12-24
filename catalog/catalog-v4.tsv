@@ -474,12 +474,8 @@ app	ns2-lang-tool	nro	1.1	NS2 Language Tool	 SeanHeuc	Tools	Switch 2 system lang
 repository	https://github.com/SeanHeuc/ns2-lang-tool
 file	466817	cf5b0a22a2ad5de13f3730e251f94ee77aaeb164c8638830d70cee6a345f86f3	launcher.nro
 github	https://github.com/SeanHeuc/ns2-lang-tool/releases/download/v1.1/ns2-lang-tool-1.1.nro
-app	nx2-flow	nro-zip	0.9.2	NX2-Flow	Olmectron	Tools	A WiiFlow-like shelf and loader that runs Switch 2 games straight from NUP files (homebrew, experimental). Requires SeanHuac's version of Kaihen. You can use hen-switcher to download this.
+app	nx2-flow	nro-zip	0.9.2	NX2-Flow	Olmectron	Tools	A WiiFlow-like shelf and loader that runs Switch 2 games straight from NUP files (homebrew, experimental). Requires SeanHuac's version of Kaihen.
 repository	https://github.com/Olmectron/nx2-flow
 file	35037788	af5aac1c685af0318e2896f954aa145fab168331966fb3f2040c2e78bc6aae64	launcher.nro
 zip	15527380	e46e1a1ede3a7496387f832eb685afc454c04f429b1a1df62e3759b7e9946ddd	switch/nx2-flow/nx2-flow.nro
 github	https://github.com/Olmectron/nx2-flow/releases/download/v0.9.2/nx2-flow-0.9.2.zip
-app	hen-switcher	nro	0.1.2	hen-switcher	Garnet0115	Tools	Switch between kaiHEN / okaihen / nx2-flow modified HEN profiles on Switch 2 — on-console, with snapshot, hash verification & rollback. Plugin manager included. JA/EN UI.
-repository	https://github.com/Garnet0115/hen-switcher
-file	5250434	eedb8a3cc07bb4ea2d11c574fdc9d2eee1adfca86d8eb8c386075d73b605b5d4	launcher.nro
-github	https://github.com/Garnet0115/hen-switcher/releases/download/v0.1.2/hen-switcher.nro
