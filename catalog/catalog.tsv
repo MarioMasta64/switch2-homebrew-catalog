@@ -409,7 +409,3 @@ app	ns2-lang-tool	nro	1.1	NS2 Language Tool	 SeanHeuc	Tools	Switch 2 system lang
 repository	https://github.com/SeanHeuc/ns2-lang-tool
 file	466817	cf5b0a22a2ad5de13f3730e251f94ee77aaeb164c8638830d70cee6a345f86f3	launcher.nro
 github	https://github.com/SeanHeuc/ns2-lang-tool/releases/download/v1.1/ns2-lang-tool-1.1.nro
-app	romm2nx	nro	V1.06	romM2NX	porkchopkilla	Tools	A native RomM client for the jailbroken Nintendo Switch 2 (kaiHEN / Ounce homebrew). Browse your self-hosted RomM library on the console, download games straight to the SD card, and hand them off to your emulators from one place.
-repository	https://github.com/porkchopkilla/romM2NX-Switch2
-file	17352533	194bb9c06e6288c770300ff1838e08eeca00c0b4681342540d3fc779dd04ee88	launcher.nro
-github	https://github.com/porkchopkilla/romM2NX-Switch2/releases/download/V1.06/romM2NX.nro
