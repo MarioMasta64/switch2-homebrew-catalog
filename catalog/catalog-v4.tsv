@@ -479,8 +479,3 @@ repository	https://github.com/Olmectron/nx2-flow
 file	35037788	af5aac1c685af0318e2896f954aa145fab168331966fb3f2040c2e78bc6aae64	launcher.nro
 zip	15527380	e46e1a1ede3a7496387f832eb685afc454c04f429b1a1df62e3759b7e9946ddd	switch/nx2-flow/nx2-flow.nro
 github	https://github.com/Olmectron/nx2-flow/releases/download/v0.9.2/nx2-flow-0.9.2.zip
-app	nx2-flow	nro-zip	0.9.2	NX2-Flow	Olmectron	Tools	A WiiFlow-like shelf and loader that runs Switch 2 games straight from NUP files (homebrew, experimental).
-repository	https://github.com/Olmectron/nx2-flow
-file	1953848	a483afbd05d013f83f7aac2be5822df10bc2d85d6266919f6196f2dc2c40e4ed	launcher.nro
-zip	15527380	e46e1a1ede3a7496387f832eb685afc454c04f429b1a1df62e3759b7e9946ddd	switch/nx2-flow/nx2-game.nro
-github	https://github.com/Olmectron/nx2-flow/releases/download/v0.9.2/nx2-flow-0.9.2.zip
