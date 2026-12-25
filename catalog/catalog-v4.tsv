@@ -56,8 +56,8 @@ file	39704030	68652106987d72abd3423b43fff5e4d5f1499ff167e8197c178559e49f0aeab2	l
 github	https://github.com/shodowlo/chromium-nx/releases/download/v0.2.0/chromium-nx2.nro
 app	yataidon	nro-zip	latest	YataiDON	Yonokid	Games	Taiko-style rhythm game and TJA chart player. Supply your own songs and charts.
 repository	https://github.com/Yonokid/YataiDON
-file	42951310	e9d7ee08e9ff5fa198c297090107b8d8f2268c5dacf37d76b74913a03e786a34	launcher.nro
-zip	24908567	27ff9a4239dc0df27a4c190ddea306f61652d3a2bf5babae107ecb5955ccc92f	switch/YataiDON/YataiDON.nro
+file	42971790	95d749f329652a45153620ea05c754b5f681642f66cf1fb652d321ea7dfa578b	launcher.nro
+zip	24920560	6256895f417c903ddcdd04c2f2488f0452209ae07f39dabad545286c266bd0a9	switch/YataiDON/YataiDON.nro
 github	https://github.com/Yonokid/YataiDON/releases/download/latest/YataiDON-Switch2.zip
 app	blacklist-tool	nro	1.1.0	blacklist-tool	s8n	Tools	System utility to inspect or modify the Switch 2 FunctionBlackList. Write operations persist across reboots and may affect Nintendo service access. Follow the upstream instructions. This is the latest release with a published Switch 2 NRO.
 repository	https://github.com/s8n/blacklist-tool
@@ -474,8 +474,13 @@ app	ns2-lang-tool	nro	1.1	NS2 Language Tool	 SeanHeuc	Tools	Switch 2 system lang
 repository	https://github.com/SeanHeuc/ns2-lang-tool
 file	466817	cf5b0a22a2ad5de13f3730e251f94ee77aaeb164c8638830d70cee6a345f86f3	launcher.nro
 github	https://github.com/SeanHeuc/ns2-lang-tool/releases/download/v1.1/ns2-lang-tool-1.1.nro
-app	nx2-flow	nro-zip	0.8.2	NX2-Flow	Olmectron	Tools	A WiiFlow-like shelf and loader that runs Switch 2 games straight from NUP files (homebrew, experimental). Requires SeanHuac's version of Kaihen.
+app	nx2-flow	nro-zip	0.8.2	NX2-Flow	Olmectron	Tools	A WiiFlow-like shelf and loader that runs Switch 2 games straight from NUP files (homebrew, experimental). Requires SeanHuac's version of Kaihen. You can use hen-switcher to download SeanHeuc's Kaihen.
 repository	https://github.com/Olmectron/nx2-flow
 file	33616476	5c27817ff75a4019ba64ad1039eb6881b06342954f226630b3b4eded17e8b04e	launcher.nro
 zip	14899050	a4aaf22cb39255985e237ff53f1102fe5c4ae7ef431c86714be977db103b5caa	switch/nx2-flow/nx2-flow.nro
 github	https://github.com/Olmectron/nx2-flow/releases/download/v0.8.2/nx2-flow-0.8.2.zip
+app	nx2pc	nro-zip	0.5.5	NX2PC	EreCore	Tools	NX2PC is a homebrew application. It runs a complete Linux® environment on the console itself, with a desktop, a web browser, a terminal and a package manager. Nothing is streamed, the system software stays as it is, and the microSD card needs no extra partition. BIG DOWNLOAD ~1.5GB.
+repository	https://github.com/EreCore/NX2PC
+file	52478346	9ab528c447ca8e4bd64615dc14e08ae50199b4deb741a264af174c37ffdec4d1	launcher.nro
+zip	1363198599	d5afaa88a59f6cacab0e21b24bf39632f739d4d55bea56dcebcd9e4e695bdfdb	switch/NX2PC/NX2PC.nro
+github	https://github.com/EreCore/NX2PC/releases/download/v0.5.5/NX2PC-0.5.5.zip
