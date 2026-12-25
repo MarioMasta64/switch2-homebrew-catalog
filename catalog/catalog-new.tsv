@@ -409,3 +409,7 @@ app	ns2-lang-tool	REPLACE	1.1	NS2 Language Tool	 SeanHeuc	Tools	Switch 2 system 
 repository	https://github.com/SeanHeuc/ns2-lang-tool
 file	466817	cf5b0a22a2ad5de13f3730e251f94ee77aaeb164c8638830d70cee6a345f86f3	launcher.nro
 github	https://github.com/SeanHeuc/ns2-lang-tool/releases/download/v1.1/ns2-lang-tool-1.1.nro
+app	hen-switcher	REPLACE	0.1.3	hen-switcher	Garnet0115	Tools	Switch between kaiHEN / okaihen / nx2-flow modified HEN profiles on Switch 2 — on-console, with snapshot, hash verification & rollback. Plugin manager included. JA/EN UI. Seems to be broken(?).
+repository	https://github.com/Garnet0115/hen-switcher
+file	5250434	848a543650ecf38e132fabef0119697c673904b1f599e64b56af399e1b21fe66	launcher.nro
+github	https://github.com/Garnet0115/hen-switcher/releases/download/v0.1.3/hen-switcher.nro

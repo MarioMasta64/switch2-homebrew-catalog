@@ -479,8 +479,7 @@ repository	https://github.com/Olmectron/nx2-flow
 file	33616476	5c27817ff75a4019ba64ad1039eb6881b06342954f226630b3b4eded17e8b04e	launcher.nro
 zip	14899050	a4aaf22cb39255985e237ff53f1102fe5c4ae7ef431c86714be977db103b5caa	switch/nx2-flow/nx2-flow.nro
 github	https://github.com/Olmectron/nx2-flow/releases/download/v0.8.2/nx2-flow-0.8.2.zip
-app	nx2pc	nro-zip	0.5.5	NX2PC	EreCore	Tools	NX2PC is a homebrew application. It runs a complete Linux® environment on the console itself, with a desktop, a web browser, a terminal and a package manager. Nothing is streamed, the system software stays as it is, and the microSD card needs no extra partition. BIG DOWNLOAD ~1.5GB.
-repository	https://github.com/EreCore/NX2PC
-file	52478346	9ab528c447ca8e4bd64615dc14e08ae50199b4deb741a264af174c37ffdec4d1	launcher.nro
-zip	1363198599	d5afaa88a59f6cacab0e21b24bf39632f739d4d55bea56dcebcd9e4e695bdfdb	switch/NX2PC/NX2PC.nro
-github	https://github.com/EreCore/NX2PC/releases/download/v0.5.5/NX2PC-0.5.5.zip
+app	hen-switcher	nro	0.1.3	hen-switcher	Garnet0115	Tools	Switch between kaiHEN / okaihen / nx2-flow modified HEN profiles on Switch 2 — on-console, with snapshot, hash verification & rollback. Plugin manager included. JA/EN UI. Seems to be broken(?).
+repository	https://github.com/Garnet0115/hen-switcher
+file	5250434	848a543650ecf38e132fabef0119697c673904b1f599e64b56af399e1b21fe66	launcher.nro
+github	https://github.com/Garnet0115/hen-switcher/releases/download/v0.1.3/hen-switcher.nro
