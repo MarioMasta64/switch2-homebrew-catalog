@@ -483,3 +483,8 @@ app	hen-switcher	nro	0.1.4	hen-switcher	Muse feat.Garnet	Tools	hen-switcher swit
 repository	https://github.com/Garnet0115/hen-switcher
 file	5258626	b8c39b2963b1f5ed38e99e0217c56c571b1810be148e23e70e40bbcf2c410aac	launcher.nro
 github	https://github.com/Garnet0115/hen-switcher/releases/download/v0.1.4/hen-switcher.nro
+app	ouncetube	nro-zip	0.15.2	OunceTube	nyathea	Media	A YouTube TV client for a Switch 2 using kaiHEN. It runs YouTube's official Cobalt 25 LTS (libcobalt.so, Evergreen arm64) as homebrew, with a loader and a Starboard 15 port. Not made or endorsed by Google or Nintendo.
+repository	https://github.com/nyathea/ouncetube
+file	52731643	a782055fae269f8999aad86180131032c8fcad8b34b03a2558e7cc6c3e1c8ff8	launcher.nro
+zip	50443662	40b80316c849ebf7a5dec628d090754b58e5f811005e51d2b9a512e1529a1c76	switch/ouncetube/ouncetube.nro
+github	https://github.com/nyathea/ouncetube/releases/download/v0.15.2/ouncetube-0.15.2.zip
