@@ -1,7 +1,7 @@
 IZSTORE4
 app	vacootube	iza	1.5.7	VacooTube	IZMYSH	Media	Watch YouTube on Switch 2 with a TV-style interface. Requires VacooTube on a Linux PC and an active IZ2S connection.
 repository	https://github.com/byizmysh/VacooTube
-file	509940	2291046770bc487b16b20704196de6bb961150c16209132268a7faf9a6cb39c2	launcher.iza
+file	509940	2291046770bc487b16b20704196de6bb961150c16209132268a7faf9a6cb39c2	launcher.
 github	https://github.com/byizmysh/VacooTube/releases/download/v1.5.7/vacootube-1.5.7.iza
 app	blitbun	iza	1.15.8	BlitBun	IZMYSH	Tools	Stream PC video and audio to Switch 2. Requires BlitBun on a Linux PC and an active IZ2S connection.
 repository	https://github.com/byizmysh/BlitBun
@@ -9,8 +9,12 @@ file	516376	d9457fe53d4b32456a20d6d418c9bf5300acaa3418e860175cc8f9db7199cbb3	lau
 github	https://github.com/byizmysh/BlitBun/releases/download/v1.15.8/blitbun-1.15.8.iza
 app	iz2s-cheese	nro	0.9.6	IZ2S Cheese	IZMYSH	Tools	Browse and install Switch 2 homebrew.
 repository	https://github.com/byizmysh/iz2s-cheese
-file	2142979	d609a6802161d01a6bcfcb1c7bbf0f984e2aa8a84ac5d45f8dab13c8b441f5e3	launcher.nro
+file	2142979	d609a6802161d01a6bcfcb1c7bbf0f984e2aa8a84ac5d45f8dab13c8b441f5e3	launcher.iza
 github	https://github.com/byizmysh/iz2s-cheese/releases/download/v0.9.6/iz2s-cheese.nro
+app	iz2s-cheese	iza	0.9.0	IZ2S Cheese	IZMYSH	Tools	Browse and install Switch 2 homebrew.
+repository	https://github.com/byizmysh/iz2s-cheese
+file	351056	cd8d73cca9842a90ad72116593ac63e7c382f6d1a842901608130f1f309284ab	launcher.nro
+github	https://github.com/byizmysh/iz2s-cheese/releases/download/v0.9.0/iz2s-cheese.iza
 app	izpsx	iza	0.5.3	IZPSX	IZMYSH	Emulators	Play your PlayStation games on Switch 2. Requires IZ2S and your own BIOS and game files.
 repository	https://github.com/byizmysh/IZPSX-emulator
 file	160696	7257c46bb8a018849cf25d2e38591fbddb5a1083303c9ee859bf1ab2edb86a3b	launcher.iza
@@ -23,7 +27,7 @@ file	42534144	b104b1fbb3fc4a50ea12d6966f4b512ed5fb6983c2bebd97ca9c10cdda41cb60	a
 github	https://github.com/byizmysh/IZPS2-emulator/releases/download/v0.5.0/izps2-launcher-0.5.0.iza
 app	nup-library	nro	1.2	NX2 BreRun	IZMYSH / nx2-relink contributors	Emulators	Browse and launch compatible Nintendo Switch 2 game backups in NUP format from the SD card. Use dumps of games you own.
 repository	https://github.com/byizmysh/nx2-brerun
-file	41525164	82e6fa676515c6c83ea8d934745431b6ab4c2adf75d97859fb26e4140edd74da	launcher.nro
+file	41525164	82e6fa676515c6c83ea8d934745431b6ab4c2adf75d97859fb26e4140edd74da	launcher.iza
 github	https://github.com/byizmysh/nx2-brerun/releases/download/v1.2/nx2-brerun-v1.2.nro
 app	iztwins2	nro	0.11.0	IZtwiNS2	IZMYSH	Media	Twitch client for Switch 2. Browse live streams, videos and clips with controller or touch navigation. Includes quality selection, subtitles and live chat.
 repository	https://github.com/byizmysh/IZtwiNS2
@@ -47,7 +51,7 @@ file	90418688	80a6091dc1e39ca9cd70550c9a9d6c1cc6e1cbb8850f90d8f12cbc605666241c	l
 github	https://github.com/NaGaa95/Vita3K-nx/releases/download/1.5.2/Vita3K-NX2.nro
 app	gmca	nro-zip	1.5.0	GMCA	thcolin	Media	Gamepad Media Center Aggregator. Browse and play media with a controller. The Switch 2 build is in beta.
 repository	https://github.com/thcolin/gamepad-media-center-aggregator
-file	49144265	0dc61b231450aab1093b5f62f0f35cc32e772ba7ff369083175664f6d194893c	launcher.zip
+file	49144265	0dc61b231450aab1093b5f62f0f35cc32e772ba7ff369083175664f6d194893c	launcher.nro
 zip	21482244	a97bd6f5a4ae9fa96be36bc7fc6bdfa79d5de4fe38c6ad7e56908687003165f8	GMCA-switch2.nro
 github	https://github.com/thcolin/gamepad-media-center-aggregator/releases/download/v1.5.0/GMCA-switch2.nro.zip
 app	chromium-nx	nro	0.2.0	Chromium NX (Switch 2)	shodowlo	Tools	Chromium browser for Switch 2 under kaiHEN. The first launch downloads a Chromium image of about 411 MiB. If it fails to start after installing through Cheese, use the manual path /switch/chromium-nx/chromium-nx2.nro.
@@ -56,12 +60,12 @@ file	39704030	68652106987d72abd3423b43fff5e4d5f1499ff167e8197c178559e49f0aeab2	c
 github	https://github.com/shodowlo/chromium-nx/releases/download/v0.2.0/chromium-nx2.nro
 app	yataidon	nro-zip	latest	YataiDON	Yonokid	Games	Taiko-style rhythm game and TJA chart player. Supply your own songs and charts.
 repository	https://github.com/Yonokid/YataiDON
-file	43152014	1e4bc878b96e59cef58fc9a5d4a064e9f840b53145b69b8bff2e03692340c6eb	launcher.zip
+file	43152014	1e4bc878b96e59cef58fc9a5d4a064e9f840b53145b69b8bff2e03692340c6eb	launcher.nro
 zip	25023338	19939c09a14eae1d03164bd576a3e68985622ca6b6018ba44fe34f44e48711ae	switch/YataiDON/YataiDON.nro
 github	https://github.com/Yonokid/YataiDON/releases/download/latest/YataiDON-Switch2.zip
 app	blacklist-tool	nro	1.1.0	blacklist-tool	s8n	Tools	System utility to inspect or modify the Switch 2 FunctionBlackList. Write operations persist across reboots and may affect Nintendo service access. Follow the upstream instructions. This is the latest release with a published Switch 2 NRO.
 repository	https://github.com/s8n/blacklist-tool
-file	477381	4f49a482668fa2560188c4cb409534e9c802a3e273d2e9a4fc057966f3b7d381	launcher.nro
+file	477381	4f49a482668fa2560188c4cb409534e9c802a3e273d2e9a4fc057966f3b7d381	launcher.zip
 github	https://github.com/s8n/blacklist-tool/releases/download/v1.1.0/blacklist-tool-switch2.nro
 app	n-launcher	nro	0.0.52	N Launcher	davidkalil10	Tools	Prepare and launch your own Switch 2 game backups in NUP format. Switch 1 backup support is experimental. Requires a compatible kaiHEN runtime and the setup described by the developer.
 repository	https://github.com/davidkalil10/n-launcher
@@ -101,12 +105,12 @@ file	22361205	970a3f876fc17b45c1164e82679a635225f2fc49ded02c2fa967c531de51d1c8	l
 github	https://github.com/Rodpad/SW2Transfer/releases/download/v2.2.2/sw2transfer.nro
 app	reset-launch-version	nro-zip	latest	Reset Launch Version	cainan-c	Tools	View the recorded launch version of installed titles and reset it for a selected title.
 repository	https://github.com/cainan-c/reset-launch-version
-file	1904323	e7daac825161b6a17fe1b4d1a489e7a1580a239051db2658ee84ba931aae62f3	launcher.zip
+file	1904323	e7daac825161b6a17fe1b4d1a489e7a1580a239051db2658ee84ba931aae62f3	launcher.nro
 zip	961135	da6a82226f22375a7589b5d356f81a03d2d0d1c58926c4b87bb9e62974cecdf6	switch/reset-launch-version.nro
 github	https://github.com/cainan-c/reset-launch-version/releases/download/latest/dist.zip
 app	sw2nes	nro	2.18.2	SW2NES	Rodpad	Emulators	Play your local NES and Famicom games on Switch 2. Includes save states and on-screen playback settings.
 repository	https://github.com/Rodpad/SW2NES
-file	44150862	aa8b23f63d2b52524412ff37845005eb2fcfda7c67e528798c3685e584a9d429	launcher.nro
+file	44150862	aa8b23f63d2b52524412ff37845005eb2fcfda7c67e528798c3685e584a9d429	launcher.zip
 github	https://github.com/Rodpad/SW2NES/releases/download/v2.18.2/sw2nes.nro
 app	akira	nro	1.2.0	Akira	Chiaki-ng contributors	Media	Stream from your own PlayStation over Remote Play.
 repository	https://github.com/chiaki-ng/akira-ounce
@@ -282,16 +286,16 @@ file	364711	4c2c1eab0f6114122a5216938ff027d70c7e27ded3ab728b35317ba09d1d9bff	lau
 github	https://github.com/souldbminerr/switch_internal_speakers_nro/releases/download/v1.0.0-ounce/switch_internal_speakers_nro.nro
 app	ounsu	nro-zip	2026.1225.0	ounsu!	NoelleTGS	Games	Experimental osu! lazer port for Switch 2. Beatmaps and settings are stored in /switch/ounsu/osu/.
 repository	https://github.com/NoelleTGS/ounsu
-file	179569553	6a903ae08f0f3091a2e8674870b16daa0782d6e6ff36b43a7cd0bde4a37b9fbd	launcher.zip
+file	179569553	6a903ae08f0f3091a2e8674870b16daa0782d6e6ff36b43a7cd0bde4a37b9fbd	launcher.nro
 zip	187036648	b916180874d4ef311e4a8909410b26665b09b6c679a6f46c5afe32257f2898f3	switch/ounsu/ounsu.nro
 github	https://github.com/NoelleTGS/ounsu/releases/download/2026.1225.0/ounsu-2026.1225.0.zip
 app	punktfunk	nro	0.1.0	PunktFunk	d0vere / punktfunk contributors	Media	Stream PC games to Switch 2 over your home network. Requires the punktfunk host on your PC, kaiHEN and full application memory. Handheld mode is recommended by the port author; pair with the PIN shown by your host.
 repository	https://github.com/d0vere/punktfunk-client-switch2
-file	41140096	7f8a533dd07cdd7a338cd0b1612982ccb4819d03cee1c7664349a030b2c28457	launcher.nro
+file	41140096	7f8a533dd07cdd7a338cd0b1612982ccb4819d03cee1c7664349a030b2c28457	launcher.zip
 github	https://github.com/d0vere/punktfunk-client-switch2/releases/download/v0.1.0/punktfunk-switch2.nro
 app	srb2-ounce	nro-zip	2.2.15	Sonic Robo Blast 2	misshexa66	Games	3D Sonic fan game for Switch 2. Includes the game data and character models.
 repository	https://github.com/misshexa66/SRB2-Ounce
-file	24565747	bbcd44c86fa91d7844bb415d2b2353e724f0e9736964fbc6fecf0fae8ff028ec	launcher.zip
+file	24565747	bbcd44c86fa91d7844bb415d2b2353e724f0e9736964fbc6fecf0fae8ff028ec	launcher.nro
 zip	181136482	019885900eb5429f29c6607df1b52dc5885e6fe064a4563079bef0c763977982	switch/srb2-ounce/srb2-ounce.nro
 github	https://github.com/misshexa66/SRB2-Ounce/releases/download/v2.2.15/SRB2-v2215-Ounce.zip
 app	melonds	nro-zip	0.8.3-s2-test.1	melonDS (ac1dburnz)	ac1dburnz	Emulators	Experimental Nintendo DS emulator with an interpreter core. Includes the ROM database and open-source BIOS replacements. Supply your own games.
@@ -301,7 +305,7 @@ zip	5864631	1bc6c7029219a42cdb6e256a895724da952a6a1251054f4450b7c804cf6db275	swi
 github	https://github.com/ac1dburnz/melonDS-switch2/releases/download/v0.8.3-s2-test.1/melonds-switch2-experimental.zip
 app	pkforge-animated	nro	0.7.5	PKForge (Animated)	sh00kapic	Tools	Offline Pokemon save editor with animated sprites and portraits. Use exported save copies and keep backups of the originals.
 repository	https://github.com/sh00kapic/PKForge-Switch2
-file	214915473	1dd4695cb8b2ec9516f6aa57e30dc168290077040afa27dbecd69f8dc5424cd9	launcher.nro
+file	214915473	1dd4695cb8b2ec9516f6aa57e30dc168290077040afa27dbecd69f8dc5424cd9	launcher.zip
 github	https://github.com/sh00kapic/PKForge-Switch2/releases/download/v0.7.5/PKForge-AIO-Animated.nro
 app	pkforge	nro	0.7.5	PKForge (Switch 2)	sh00kapic / PKForge contributors	Tools	Offline Pokemon save editor for Switch 2. Place exported save copies in /switch/PKForge/saves/ and export edits to /switch/PKForge/exports/. Optional portraits and local Mystery Gift catalogs are configured separately; editing works without them. Keep backups of your original saves.
 repository	https://github.com/sh00kapic/PKForge-Switch2
@@ -309,7 +313,7 @@ file	69384189	e72bb8e80dc16ee517e7a4c58b5079264d2a8a37c1e8075f9cdc95f5de29357c	l
 github	https://github.com/sh00kapic/PKForge-Switch2/releases/download/v0.7.5/PKForge-2D.nro
 app	smw	nro-zip	2.0.0-oz5	Super Mario War	HunterMario	Games	Multiplayer platform battle game. Includes game data, maps and music.
 repository	https://github.com/HunterMario/supermariowar-oz
-file	21280825	be4c31caa3d4e48962302ac48157991e1d513750d1df658890f0fb4909b562fe	launcher.zip
+file	21280825	be4c31caa3d4e48962302ac48157991e1d513750d1df658890f0fb4909b562fe	launcher.nro
 zip	44744391	baac1fb1c7df8ee4518007501c1431d677925bb5fe491236d77f11ef17f679c9	switch/smw.nro
 github	https://github.com/HunterMario/supermariowar-oz/releases/download/2.0.0-oz5/supermariowar-oz.zip
 app	uzdoom-nx2	nro-zip	0.1.4	UZDoom NX2	DidierSardine	Games	Experimental Doom source port with a profile and mod launcher. Includes Freedoom Phase 1 and Phase 2.
@@ -319,7 +323,7 @@ zip	54037132	477f65b7a85bc35994556466e04b5a9177f17249d32dfcf48c1b195ea6ef07d8	sw
 github	https://github.com/DidierSardine/UZDoom-NX2/releases/download/v0.1.4/UZDoom-NX2-0.1.4.zip
 app	buttonbreak-switch2	nro	1.0	Button Break	StrongEnough295	Games	Switch 2 port of Button Break, a short homebrew game about pressing the right buttons.
 repository	https://github.com/StrongEnough295/ButtonBreakSwitch2
-file	525828	9b294f303d44dc0e5c71f18087609e1be9e6cf8897bc1366ba785c31743c2947	launcher.nro
+file	525828	9b294f303d44dc0e5c71f18087609e1be9e6cf8897bc1366ba785c31743c2947	launcher.zip
 github	https://github.com/StrongEnough295/ButtonBreakSwitch2/releases/download/v1.0/ButtonBreakSwitch2.nro
 app	kaicards	nro	1.2.1	KaiCards	mizuiroame	Tools	Study your own Anki deck exports on Switch 2. Supports FSRS and SM-2 scheduling, cloze cards, images and audio.
 repository	https://github.com/mizuiroame/kaicards
@@ -335,7 +339,7 @@ file	58013138	47d456b3b221db54b6a2f8ada0d0c56549f90f9d0a8808df1ce1bb440256e30f	l
 github	https://github.com/ya-v-ia/ounce-nxengine-evo/releases/download/v2.6.5-oz/Ounce-NXEngine-Evo-2.6.5.nro
 app	scummvm	nro-zip	2026.4.0-s2.5	ScummVM-S2	Netfreak25	Emulators	Prerelease with the default engine set and Joy-Con 2 mouse support. Supply your own adventure game files.
 repository	https://github.com/Netfreak25/scummvm-s2
-file	124621954	6c3f489673a275da106134cf85f4548f8f4b0d80903becdc516ed71e3130c53d	launcher.zip
+file	124621954	6c3f489673a275da106134cf85f4548f8f4b0d80903becdc516ed71e3130c53d	launcher.nro
 zip	121614261	0b82c8cae25bab4aaafbcc1283b8292a51b483631ba9d8ad990d752a29e88a08	scummvm/scummvm.nro
 github	https://github.com/Netfreak25/scummvm-s2/releases/download/v2026.4.0-s2.5/scummvm-s2-2026.4.0-s2.5-default-engines.zip
 app	sdbench	nro-zip	1.0.0	SD Bench	OverkillLabs3	Tools	Measure read and write performance on your Switch 2 microSD card.
@@ -350,7 +354,7 @@ zip	9179013	872b5ae6c19cefd48c9c029a54137116c91898b9a5f54812f60882002a990e64	nx2
 github	https://github.com/NaGaa95/sphaira/releases/download/1.1.6/sphaira.zip
 app	beatsaber	nro	1408-0.2.0	Beat Saber	RobinVRL	Games	Beatsaber port for the Nintendo Switch & Nintendo Switch 2. Needs your own Beat Saber Quest 1.40.8 APK and main.1716.com.beatgames.beatsaber.obb, staged into sdmc:/switch/beat-saber-1408/ with prepare-sd.ps1 (use -IncludeMods for MultiplayerCore/BeatTogether).
 repository	https://github.com/RobinVRL/Beatsaber-NSW
-file	31646228	9e2d1defc6e5125dc235a73e3e1b9971c18610831128fd6625f5543c6b30bb93	launcher.nro
+file	31646228	9e2d1defc6e5125dc235a73e3e1b9971c18610831128fd6625f5543c6b30bb93	launcher.zip
 github	https://github.com/RobinVRL/Beatsaber-NSW/releases/download/v1408-0.2.0/BeatSaber1408NS2.nro
 app	local-update-tool	nro	1.1.0	Local Update Tool	AlexTech01	Tools	Homebrew tool for modded Switch 2s running kaiHEN to allow installing game updates from other consoles through "Match Version With Local Users" that would normally be rejected.
 repository	https://github.com/AlexTech01/local-update-tool
@@ -406,7 +410,7 @@ file	6841389	79e6defc3890c22f1959b08da28cbb801792bf5f22e221ae7eb3fa04790e1bf8	la
 github	https://github.com/ouncebrew/hpak/releases/download/1.0.0/hpak.nro
 app	kodi	nro-zip	0.3.0-rev39e	Kodi	 ignotusbucius	Media	Kodi 21.3 "Omega" as a native Switch 2 homebrew app, launched from hbmenu under kaiHEN. Hardware video decoding, 4K HDR10 and AV1, USB drives with hot-plug, Python add-ons and skins, docked and handheld. Note: Install is slow due to large amount of files.
 repository	https://github.com/ignotusbucius/kodi-ns2
-file	74692027	d42211ba1625932e2cd111bd93996d6e207c0da2aefda17a2ecf0609a1653426	launcher.zip
+file	74692027	d42211ba1625932e2cd111bd93996d6e207c0da2aefda17a2ecf0609a1653426	launcher.nro
 zip	75260928	e3f355ab9c827be2a8afe8dcc97539a169e96af6ffa27c1d36b4840106fa260c	switch/kodi.nro
 github	https://github.com/ignotusbucius/kodi-ns2/releases/download/v0.3.0-rev39e/kodi-ns2-rev39e.zip
 app	retroarch	nro-zip	switch2-v0.5.4	RetroArch	 NerdsMcGee	Emulators	RetroArch port for Nintendo Switch 2 (libounce). Note: Install is slow due to large amount of files.
@@ -416,7 +420,7 @@ zip	480982401	2099f0acae313cf1665bff342f8bf6b578c64eb331358e9af76afb5c47db0129	s
 github	https://github.com/NerdsMcGee/retroarch-s2/releases/download/switch2-v0.5.4/retroarch-switch2-v0.5.4.zip
 app	seedsow-save-updater	nro	1.0.0	Seedsow Save Injector	 Shinygati	Tools	A Switch 2 homebrew (NRO) that installs and updates the Seedsow Lullaby exploit save for the Artemis launcher. It writes the launcher files directly into an existing game save and pulls the latest Lua modules over the internet, so there's no copying files by hand.
 repository	https://github.com/Shinygati/Seedsow-Save-Updater
-file	1077890	28918fa3705922b642184cadfeec9cb556f6b6b7904d37a48119329c5600a70d	launcher.nro
+file	1077890	28918fa3705922b642184cadfeec9cb556f6b6b7904d37a48119329c5600a70d	launcher.zip
 github	https://github.com/Shinygati/Seedsow-Save-Updater/releases/download/v1.0.0/seedsow-save-updater.nro
 app	ounce-avatar-tool	nro	1.1.0	Ounce Avatar Tool	 0400c3f00006e000	Tools	Simple tool to change the avatar of a profile on your Switch 2 to a JPG from your SD card. Place a 512x512 JPG in sdmc:/avatars. Launch the tool, select your image and then the profile you would like to apply the image to.
 repository	https://github.com/0400c3f00006e000/ounce-avatar-tool
@@ -476,15 +480,15 @@ file	466817	cf5b0a22a2ad5de13f3730e251f94ee77aaeb164c8638830d70cee6a345f86f3	lau
 github	https://github.com/SeanHeuc/ns2-lang-tool/releases/download/v1.1/ns2-lang-tool-1.1.nro
 app	nx2-flow	nro-zip	0.8.2	NX2-Flow	Olmectron	Tools	A WiiFlow-like shelf and loader that runs Switch 2 games straight from NUP files (homebrew, experimental). Requires SeanHuac's version of Kaihen. You can use hen-switcher to download SeanHeuc's Kaihen.
 repository	https://github.com/Olmectron/nx2-flow
-file	33616476	5c27817ff75a4019ba64ad1039eb6881b06342954f226630b3b4eded17e8b04e	launcher.zip
+file	33616476	5c27817ff75a4019ba64ad1039eb6881b06342954f226630b3b4eded17e8b04e	launcher.nro
 zip	14899050	a4aaf22cb39255985e237ff53f1102fe5c4ae7ef431c86714be977db103b5caa	switch/nx2-flow/nx2-flow.nro
 github	https://github.com/Olmectron/nx2-flow/releases/download/v0.8.2/nx2-flow-0.8.2.zip
 app	hen-switcher	nro	0.1.4	hen-switcher	Muse feat.Garnet	Tools	hen-switcher switches kaiHEN profiles (official kaiHEN / SeanHeuc fork / okaihen / nx2-flow modified HEN) on Switch 2, manages plugins, and can download HEN builds from GitHub into stored profiles.
 repository	https://github.com/Garnet0115/hen-switcher
-file	5258626	b8c39b2963b1f5ed38e99e0217c56c571b1810be148e23e70e40bbcf2c410aac	launcher.nro
+file	5258626	b8c39b2963b1f5ed38e99e0217c56c571b1810be148e23e70e40bbcf2c410aac	launcher.zip
 github	https://github.com/Garnet0115/hen-switcher/releases/download/v0.1.4/hen-switcher.nro
 app	ouncetube	nro-zip	0.15.2	OunceTube	nyathea	Media	A YouTube TV client for a Switch 2 using kaiHEN. It runs YouTube's official Cobalt 25 LTS (libcobalt.so, Evergreen arm64) as homebrew, with a loader and a Starboard 15 port. Not made or endorsed by Google or Nintendo.
 repository	https://github.com/nyathea/ouncetube
-file	52731643	a782055fae269f8999aad86180131032c8fcad8b34b03a2558e7cc6c3e1c8ff8	launcher.zip
+file	52731643	a782055fae269f8999aad86180131032c8fcad8b34b03a2558e7cc6c3e1c8ff8	launcher.nro
 zip	50443662	40b80316c849ebf7a5dec628d090754b58e5f811005e51d2b9a512e1529a1c76	switch/ouncetube/ouncetube.nro
 github	https://github.com/nyathea/ouncetube/releases/download/v0.15.2/ouncetube-0.15.2.zip
