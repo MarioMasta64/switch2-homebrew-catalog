@@ -479,7 +479,7 @@ repository	https://github.com/Olmectron/nx2-flow
 file	33616476	5c27817ff75a4019ba64ad1039eb6881b06342954f226630b3b4eded17e8b04e	launcher.nro
 zip	14899050	a4aaf22cb39255985e237ff53f1102fe5c4ae7ef431c86714be977db103b5caa	switch/nx2-flow/nx2-flow.nro
 github	https://github.com/Olmectron/nx2-flow/releases/download/v0.8.2/nx2-flow-0.8.2.zip
-app	hen-switcher	nro	0.1.4	hen-switcher	Garnet0115	Tools	Switch between HEN profiles on Switch 2 — on-console, with snapshot, hash verification & rollback. Plugin manager included. JA/EN UI.
+app	hen-switcher	nro	0.1.4	hen-switcher	Muse feat.Garnet	Tools	hen-switcher switches kaiHEN profiles (official kaiHEN / SeanHeuc fork / okaihen / nx2-flow modified HEN) on Switch 2, manages plugins, and can download HEN builds from GitHub into stored profiles.
 repository	https://github.com/Garnet0115/hen-switcher
 file	5258626	b8c39b2963b1f5ed38e99e0217c56c571b1810be148e23e70e40bbcf2c410aac	launcher.nro
 github	https://github.com/Garnet0115/hen-switcher/releases/download/v0.1.4/hen-switcher.nro
