@@ -500,3 +500,11 @@ app	lunanx	nro	5.0.1	LunaNX	kazar-root	Tools	Play your Amazon Luna library direc
 repository	https://github.com/kazar-root/LunaNX
 file	27292923	25f527209c56c37014be7a3dff6b0a8767fdfff360d4347c87aafbac46489a20	launcher.nro
 github	https://github.com/kazar-root/LunaNX/releases/download/v5.0.1/LunaNX-Switch2.nro
+app	parsec-direct	nro	1.0.0	Parsec Direct	acronmd	Tools	Stream from a PC running Parsec directly to Nintendo Switch 2. Browse your computers and friends’ available computers, sign in with 2FA, and play with controller input or Joy-Con 2 mouse mode. Includes hardware H.264 playback, stereo audio, fit and integer scaling, and adjustable fixed or adaptive bitrate.
+repository	https://github.com/acronmd/parsec-direct
+file	19398935	07a87b464d14dd1a49c4c2da1b38258b698063d0f4075f3e5fda5f5c1e41fe07	launcher.nro
+github	https://github.com/acronmd/parsec-direct/releases/download/v1.0.0/parsec-direct-1.0.0-native.nro
+app	vanilla-nx2	nro	0.20.2	Vanilla-NX2	JULEKYO	Tools	Use your Nintendo Switch 2 as a Wii U GamePad. Vanilla-NX2 is an unofficial port of Vanilla with Cemu and experimental Wii U LAN support.
+repository	https://github.com/JULEKYO/Vanilla-NX2
+file	12905617	f2db4a510f802b4ebc1d18ee5e1d00ab13788b6b802c2fea838b0501d5a8a9a9	launcher.nro
+github	https://github.com/JULEKYO/Vanilla-NX2/releases/download/v0.20.2/Vanilla-NX2.nro
