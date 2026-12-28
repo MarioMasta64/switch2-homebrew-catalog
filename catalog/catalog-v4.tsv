@@ -25,10 +25,10 @@ repository	https://github.com/byizmysh/IZPS2-emulator
 file	180636	c57b8667a7165642f361d50752c7970c88975eb76bd7bc205dfa8f13165824cb	launcher.iza
 file	42534144	b104b1fbb3fc4a50ea12d6966f4b512ed5fb6983c2bebd97ca9c10cdda41cb60	asset-b104b1fbb3fc4a50ea12d6966f4b512ed5fb6983c2bebd97ca9c10cdda41cb60.izdata
 github	https://github.com/byizmysh/IZPS2-emulator/releases/download/v0.5.0/izps2-launcher-0.5.0.iza
-app	nup-library	nro	1.2	NX2 BreRun	IZMYSH / nx2-relink contributors	Emulators	Browse and launch compatible Nintendo Switch 2 game backups in NUP format from the SD card. Use dumps of games you own.
+app	nup-library	nro	1.3	NX2 BreRun	IZMYSH / nx2-relink contributors	Emulators	Browse and launch compatible Nintendo Switch 2 game backups in NUP format from the SD card. Use dumps of games you own.
 repository	https://github.com/byizmysh/nx2-brerun
-file	41525164	82e6fa676515c6c83ea8d934745431b6ab4c2adf75d97859fb26e4140edd74da	launcher.nro
-github	https://github.com/byizmysh/nx2-brerun/releases/download/v1.2/nx2-brerun-v1.2.nro
+file	37801900	674404e41a9d0a0956811d5a8c181803848c3c5962b1ce50bf041b95cae1946c	launcher.nro
+github	https://github.com/byizmysh/nx2-brerun/releases/download/v1.3/nx2-brerun-v1.3.nro
 app	iztwins2	nro	0.11.0	IZtwiNS2	IZMYSH	Media	Twitch client for Switch 2. Browse live streams, videos and clips with controller or touch navigation. Includes quality selection, subtitles and live chat.
 repository	https://github.com/byizmysh/IZtwiNS2
 file	65255242	57f64a054b4e6418d3ae394c65b6879e8cbc8a5166c92a9729c93d4ba8c2e767	launcher.nro
@@ -60,8 +60,8 @@ file	39704030	68652106987d72abd3423b43fff5e4d5f1499ff167e8197c178559e49f0aeab2	c
 github	https://github.com/shodowlo/chromium-nx/releases/download/v0.2.0/chromium-nx2.nro
 app	yataidon	nro-zip	latest	YataiDON	Yonokid	Games	Taiko-style rhythm game and TJA chart player. Supply your own songs and charts.
 repository	https://github.com/Yonokid/YataiDON
-file	43164302	6780e0561d9391dc8d967c07344ee37cddd675384b625a55c96593f7ecd6a13b	launcher.nro
-zip	25030001	a29fbb1dc9fe4028dadbfb1411e6a0daed2756e6aea32af7d2aee7b0aa4f6cdc	switch/YataiDON/YataiDON.nro
+file	43164302	c3c99158465a49505171f5401828cc962623cf3ff7f38296629f64f345ea46f2	launcher.nro
+zip	25028092	2037764ba922c71bbae0e368114aebfb54161618530f0ed44db9565431cc3822	switch/YataiDON/YataiDON.nro
 github	https://github.com/Yonokid/YataiDON/releases/download/latest/YataiDON-Switch2.zip
 app	blacklist-tool	nro	1.1.0	blacklist-tool	s8n	Tools	System utility to inspect or modify the Switch 2 FunctionBlackList. Write operations persist across reboots and may affect Nintendo service access. Follow the upstream instructions. This is the latest release with a published Switch 2 NRO.
 repository	https://github.com/s8n/blacklist-tool
