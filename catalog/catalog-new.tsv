@@ -417,3 +417,11 @@ app	hen-switcher	REPLACE	0.1.4	hen-switcher	Muse feat.Garnet	Tools	hen-switcher 
 repository	https://github.com/Garnet0115/hen-switcher
 file	5258626	b8c39b2963b1f5ed38e99e0217c56c571b1810be148e23e70e40bbcf2c410aac	launcher.nro
 github	https://github.com/Garnet0115/hen-switcher/releases/download/v0.1.4/hen-switcher.nro
+app	localsend	REPLACE	0.1.0	LocalSend	JohnUzoka	Tools	A native Switch homebrew app that speaks the LocalSend protocol v2.2, so a Switch can swap files and text messages with the LocalSend apps on phones and computers.
+repository	https://github.com/JohnUzoka/localsend-nx
+file	21605095	0c24aefe4f06f0ee09a05034282362e42a8dd4c04944ffe843e567f01523418d	launcher.nro
+github	https://github.com/JohnUzoka/localsend-nx/releases/download/v0.1.0/localsend-switch2.nro
+app	lunanx	REPLACE	5.0.1	LunaNX	kazar-root	Tools	Play your Amazon Luna library directly on a homebrew-enabled Nintendo Switch and Switch 2, with no PC streaming host required. Browse your games, sign in with an Amazon code and start playing with Joy-Con, a Pro Controller or the console in handheld mode.
+repository	https://github.com/kazar-root/LunaNX
+file	27292923	25f527209c56c37014be7a3dff6b0a8767fdfff360d4347c87aafbac46489a20	launcher.nro
+github	https://github.com/kazar-root/LunaNX/releases/download/v5.0.1/LunaNX-Switch2.nro
