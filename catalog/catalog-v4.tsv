@@ -516,3 +516,8 @@ app	allthatiskepttherenx2	nro	0.1.1	All That Is Kept There	CriticalThinkingHoriz
 repository	https://github.com/CriticalThinkingHorizon/AllThatIsKeptThereNX2
 file	661146	9a576378938c28779150156cefba618abd8b97226c28e66d6314069524eec837	launcher.nro
 github	https://github.com/CriticalThinkingHorizon/AllThatIsKeptThereNX2/releases/download/v0.1.1/AllThatIsKeptThere.nro
+app	winampnx2	nro-zip	0.6.0	WinampNX2	amariscalc	Media	A classic Winamp-style local music player for Nintendo Switch 2 with lossless decoding and SD card playback.
+repository	https://github.com/amariscalc/WinampNX2
+file	3541593	5c19637d4084e0188b6bb0998be091db469cfd0819c3c7f857d362b3dee2287e	launcher.nro
+zip	1731404	040ec0f4caa794796d008bd503a62b301a8ba2b4e65b0fc17b573afae9eebea2	switch/WinampNX2/WinampNX2.nro
+github	https://github.com/amariscalc/WinampNX2/releases/download/v0.6.0/WinampNX2-v0.6.0-SD.zip
