@@ -437,3 +437,7 @@ app	flashnx2	nro	2.3.0	FlashNX2	Lucaspec72	Tools	Homebrew Flash player for Ninte
 repository	https://github.com/Lucaspec72/FlashNX2
 file	32078140	d7519f5befe66e06c1abee6486749c96b7e96cc914b21e3f245b2d6d1ae63a26	launcher.nro
 github	https://github.com/Lucaspec72/FlashNX2/releases/download/v2.3.0/FlashNX2.nro
+app	allthatiskepttherenx2	nro	0.1.1	All That Is Kept There	CriticalThinkingHorizon	Tools	A strictly read-only Switch 2 telemetry, crash report, play history, news/BCAT, and factory calibration inspector, dumper, and PC visualizer. Read-Only by Design: It never writes, deletes, clears, or modifies anything.
+repository	https://github.com/CriticalThinkingHorizon/AllThatIsKeptThereNX2
+file	661146	9a576378938c28779150156cefba618abd8b97226c28e66d6314069524eec837	launcher.nro
+github	https://github.com/CriticalThinkingHorizon/AllThatIsKeptThereNX2/releases/download/v0.1.1/AllThatIsKeptThere.nro
