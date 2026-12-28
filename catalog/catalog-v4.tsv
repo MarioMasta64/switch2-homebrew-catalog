@@ -538,7 +538,7 @@ app	romm2nx	nro	V2.1.0	romM2NX	porkchopkilla	Tools	Browse your self-hosted RomM 
 repository	https://github.com/porkchopkilla/romM2NX-Switch2
 file	18290517	ab06e957e5108a3e62d06a8ae2ae52c33573ab31f63519ad42707018235cf3a5	launcher.nro
 github	https://github.com/porkchopkilla/romM2NX-Switch2/releases/download/V2.1.0/romM2NX.nro
-app	sw2-nro-forwarder	nro	1.1.1	SW2 NRO Forwarder	ImDella	OMGHI	Build and verify unencrypted Switch 2 (04...) custom .nsp forwarders for any .nro homebrew app directly on your console. Requires: kaiHEN 20261201.1+, SeedSwap v1.5.0+, sd:/switch/prod.keys, At least one installed Switch 2 (04...) game or demo added as a donor host in SeedSwap.
+app	sw2-nro-forwarder	nro	1.1.1	SW2 NRO Forwarder	ImDella	Tools	Build and verify unencrypted Switch 2 (04...) custom .nsp forwarders for any .nro homebrew app directly on your console. Requires: kaiHEN 20261201.1+, SeedSwap v1.5.0+, sd:/switch/prod.keys, At least one installed Switch 2 (04...) game or demo added as a donor host in SeedSwap.
 repository	https://github.com/ImDella/sw2-nro-forwarder
 file	597176	d6e4e0692fd8fa86517065f5affc52b93e33311e4c01fc9abb1c8883f87354e7	launcher.nro
 github	https://github.com/ImDella/sw2-nro-forwarder/releases/download/v1.1.1/sw2-nro-forwarder.nro
