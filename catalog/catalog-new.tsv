@@ -433,3 +433,7 @@ app	vanilla-nx2	REPLACE	0.20.2	Vanilla-NX2	JULEKYO	Tools	Use your Nintendo Switc
 repository	https://github.com/JULEKYO/Vanilla-NX2
 file	12905617	f2db4a510f802b4ebc1d18ee5e1d00ab13788b6b802c2fea838b0501d5a8a9a9	launcher.nro
 github	https://github.com/JULEKYO/Vanilla-NX2/releases/download/v0.20.2/Vanilla-NX2.nro
+app	flashnx2	REPLACE	2.3.0	FlashNX2	Lucaspec72	Tools	Homebrew Flash player for Nintendo Switch 2. Play your .swf games from the SD card. Powered by Ruffle.
+repository	https://github.com/Lucaspec72/FlashNX2
+file	32078140	d7519f5befe66e06c1abee6486749c96b7e96cc914b21e3f245b2d6d1ae63a26	launcher.nro
+github	https://github.com/Lucaspec72/FlashNX2/releases/download/v2.3.0/FlashNX2.nro
