@@ -525,11 +525,6 @@ app	ouncefin	nro	1.0.0-ounce	Switchfin	souldbminerr	Media	Switchfin is third-par
 repository	https://github.com/souldbminerr/ouncefin
 file	36618023	7cf3b4283724eff68281638be8624e6cd16a1ff112c3e25ab86d38a44674e849	launcher.nro
 github	https://github.com/souldbminerr/ouncefin/releases/download/v1.0.0-ounce/ouncefin.nro
-app	nx2-stremio	nro-zip	1.2.0	Stremio for Switch 2	capibawa	Media	The official Stremio app for Android TV, running natively on a Switch 2 with kaiHEN. This is an unofficial port, not made or supported by Stremio.
-repository	https://github.com/capibawa/nx2-stremio
-file	26358395	4d8a8d43a73586789300d838a582476f2a674c4ec49a502f4bb1cd97ffcf4004	launcher.nro
-zip	52086418	52e502a413d1af3c8b957df2964a2645e1230bf5d1de6d49476e4ded4a14acf8	switch/nx2-stremio/nx2-stremio.nro
-github	https://github.com/capibawa/nx2-stremio/releases/download/v1.2.0/nx2-stremio-1.2.0.zip
 app	ouncetv	nro	1.00-preview.1	OunceTV	JMUtechnologies	Media	OunceTV is for people with large IPTV libraries. Browse live groups, check the programme guide, pick up a series and see when an import hits a limit. Bring your own M3U playlist or Xtream account. No channels, subscriptions or account details are included.
 repository	https://github.com/JMUtechnologies/OunceTV
 file	29264607	854fad314b2e1f1a12e0bcc80ab344649ef1907fbede89ec92967c5fea7f72ed	launcher.nro
