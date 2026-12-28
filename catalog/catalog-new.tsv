@@ -1,1 +1,5 @@
 IZSTORE3
+app	ns2xzilla	REPLACE	1.0.5	NS2xZilla	 blueshockz47	Tools	NS2xZilla is an independent evolution of OunceShell, designed for convenient SD card management directly on your Switch 2 and reliable local file transfers from a computer or phone. It combines a touch-friendly interface, flexible screen orientation and an integrated FTP server, USBDirect and SMB network storage access in one homebrew application.
+repository	https://github.com/blueshockz47/NS2xZilla
+file	8424541	55f1230d108d84d27ffab724bd4bffa055915036b1e9ee6e4addad8f88228559	launcher.nro
+github	https://github.com/blueshockz47/NS2xZilla/releases/download/v1.0.5/NS2xZilla-v1.0.5-SMB5-Install.zip
