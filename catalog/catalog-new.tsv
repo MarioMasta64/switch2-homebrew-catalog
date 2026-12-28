@@ -445,3 +445,7 @@ app	ouncefin	REPLACE	1.0.0-ounce	Switchfin	souldbminerr	Media	Switchfin is third
 repository	https://github.com/souldbminerr/ouncefin
 file	36618023	7cf3b4283724eff68281638be8624e6cd16a1ff112c3e25ab86d38a44674e849	launcher.nro
 github	https://github.com/souldbminerr/ouncefin/releases/download/v1.0.0-ounce/ouncefin.nro
+app	ouncetv	REPLACE	1.00-preview.1	OunceTV	JMUtechnologies	Media	OunceTV is for people with large IPTV libraries. Browse live groups, check the programme guide, pick up a series and see when an import hits a limit. Bring your own M3U playlist or Xtream account. No channels, subscriptions or account details are included.
+repository	https://github.com/JMUtechnologies/OunceTV
+file	29264607	854fad314b2e1f1a12e0bcc80ab344649ef1907fbede89ec92967c5fea7f72ed	launcher.nro
+github	https://github.com/JMUtechnologies/OunceTV/releases/download/v1.00-preview.1/OunceTV.nro
