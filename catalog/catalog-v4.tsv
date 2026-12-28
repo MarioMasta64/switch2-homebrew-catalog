@@ -538,7 +538,7 @@ app	romm2nx	nro	V2.1.0	romM2NX	porkchopkilla	Tools	Browse your self-hosted RomM 
 repository	https://github.com/porkchopkilla/romM2NX-Switch2
 file	18290517	ab06e957e5108a3e62d06a8ae2ae52c33573ab31f63519ad42707018235cf3a5	launcher.nro
 github	https://github.com/porkchopkilla/romM2NX-Switch2/releases/download/V2.1.0/romM2NX.nro
-app	sw2-nro-forwarder	nro	1.1.1	SW2 NRO Forwarder	ImDella	Tools	Build and verify unencrypted Switch 2 (04...) custom .nsp forwarders for any .nro homebrew app directly on your console. Requires: kaiHEN 20261201.1+, SeedSwap v1.5.0+, sd:/switch/prod.keys, At least one installed Switch 2 (04...) game or demo added as a donor host in SeedSwap.
+app	sw2-nro-forwarder	nro	1.1.1	SW2 NRO Forwarder	ImDella	OMGHI	Build and verify unencrypted Switch 2 (04...) custom .nsp forwarders for any .nro homebrew app directly on your console. Requires: kaiHEN 20261201.1+, SeedSwap v1.5.0+, sd:/switch/prod.keys, At least one installed Switch 2 (04...) game or demo added as a donor host in SeedSwap.
 repository	https://github.com/ImDella/sw2-nro-forwarder
 file	597176	d6e4e0692fd8fa86517065f5affc52b93e33311e4c01fc9abb1c8883f87354e7	launcher.nro
 github	https://github.com/ImDella/sw2-nro-forwarder/releases/download/v1.1.1/sw2-nro-forwarder.nro
@@ -562,8 +562,3 @@ repository	https://github.com/blueshockz47/NS2xN64-Enhanced
 file	28085348	19795d83a0fcf9be8b5c892407e107f3cb60bdc38abda31c268c341569e5a0b4	launcher.nro
 zip	10818734	3174e87f58bdf12fba9127db2f0fcc5fe4cb91886439360d8a9aa35537f3badd	switch/NS2xN64/NS2xN64.nro
 github	https://github.com/blueshockz47/NS2xN64-Enhanced/releases/download/v1.0.0-Stable/NS2xN64-v1.0.0-Stable-Install.zip
-app	nx2-stremio	nro-zip	1.2.0	Stremio for Switch 2	capibawa	Media	The official Stremio app for Android TV, running natively on a Switch 2 with kaiHEN. This is an unofficial port, not made or supported by Stremio.
-repository	https://github.com/capibawa/nx2-stremio
-file	26358395	4d8a8d43a73586789300d838a582476f2a674c4ec49a502f4bb1cd97ffcf4004	launcher.nro
-zip	52086418	52e502a413d1af3c8b957df2964a2645e1230bf5d1de6d49476e4ded4a14acf8	switch/nx2-stremio/nx2-stremio.nro
-github	https://github.com/capibawa/nx2-stremio/releases/download/v1.2.0/nx2-stremio-1.2.0.zip
