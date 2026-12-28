@@ -521,7 +521,12 @@ repository	https://github.com/amariscalc/WinampNX2
 file	3541593	5c19637d4084e0188b6bb0998be091db469cfd0819c3c7f857d362b3dee2287e	launcher.nro
 zip	1731404	040ec0f4caa794796d008bd503a62b301a8ba2b4e65b0fc17b573afae9eebea2	switch/WinampNX2/WinampNX2.nro
 github	https://github.com/amariscalc/WinampNX2/releases/download/v0.6.0/WinampNX2-v0.6.0-SD.zip
-app	ouncefin	nro	1.0.0-ounce	Switchfin	souldbminerr	Media	Switchfin is third-party PC player for Jellyfin that provides a native user interface to browse and play movies and series. 
+app	ouncefin	nro	1.0.0-ounce	Switchfin	souldbminerr	Media	Switchfin is third-party PC player for Jellyfin that provides a native user interface to browse and play movies and series.
 repository	https://github.com/souldbminerr/ouncefin
 file	36618023	7cf3b4283724eff68281638be8624e6cd16a1ff112c3e25ab86d38a44674e849	launcher.nro
 github	https://github.com/souldbminerr/ouncefin/releases/download/v1.0.0-ounce/ouncefin.nro
+app	nx2-stremio	nro-zip	1.2.0	Stremio for Switch 2	capibawa	Media	The official Stremio app for Android TV, running natively on a Switch 2 with kaiHEN. This is an unofficial port, not made or supported by Stremio.
+repository	https://github.com/capibawa/nx2-stremio
+file	26358395	4d8a8d43a73586789300d838a582476f2a674c4ec49a502f4bb1cd97ffcf4004	launcher.nro
+zip	52086418	52e502a413d1af3c8b957df2964a2645e1230bf5d1de6d49476e4ded4a14acf8	switch/nx2-stremio/nx2-stremio.nro
+github	https://github.com/capibawa/nx2-stremio/releases/download/v1.2.0/nx2-stremio-1.2.0.zip

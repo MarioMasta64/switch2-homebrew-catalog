@@ -441,7 +441,7 @@ app	allthatiskepttherenx2	nro	0.1.1	All That Is Kept There	CriticalThinkingHoriz
 repository	https://github.com/CriticalThinkingHorizon/AllThatIsKeptThereNX2
 file	661146	9a576378938c28779150156cefba618abd8b97226c28e66d6314069524eec837	launcher.nro
 github	https://github.com/CriticalThinkingHorizon/AllThatIsKeptThereNX2/releases/download/v0.1.1/AllThatIsKeptThere.nro
-app	ouncefin	nro	1.0.0-ounce	Switchfin	souldbminerr	Media	Switchfin is third-party PC player for Jellyfin that provides a native user interface to browse and play movies and series. 
+app	ouncefin	nro	1.0.0-ounce	Switchfin	souldbminerr	Media	Switchfin is third-party PC player for Jellyfin that provides a native user interface to browse and play movies and series.
 repository	https://github.com/souldbminerr/ouncefin
 file	36618023	7cf3b4283724eff68281638be8624e6cd16a1ff112c3e25ab86d38a44674e849	launcher.nro
 github	https://github.com/souldbminerr/ouncefin/releases/download/v1.0.0-ounce/ouncefin.nro
