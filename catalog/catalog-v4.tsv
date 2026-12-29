@@ -572,12 +572,12 @@ repository	https://github.com/marcussacana/Steamgrator-Switch
 file	23376368	31b17510280fa83cf946ec5c7434fc2f79085ccaa4d8ebf351070d67c165bfc6	launcher.nro
 zip	232396524	fdb5f3733997b504380911f81215b11d25eee675cf22f1813cbf6dbaec0e1793	Steamgrator-1.1/sdcard/switch/steamgrator/steamgrator.nro
 github	https://github.com/marcussacana/Steamgrator-Switch/releases/download/1.1.0/Steamgrator-1.1.zip
-app	ounceweb	nro-zip	1.0.1	OunceWEB	Bryce4643	Tools	Inspect back up and clear Horizon OS error reports Removing error reports only clears crasherror logs queued in erpt It does not remove play logs launch history account data or any other Horizon OS telemetry Never assume that clearing erpt makes it safe to take a modified console online.
+app	ounceweb	nro-zip	1.0.1	OunceWEB	Bryce4643	Tools	A touch- and controller-friendly Chromium browser for the Switch 2, with a background downloader (fork of Chromium NX).
 repository	https://github.com/Bryce4643/OunceWEB
 file	40464763	41836af5e3611c9b0a0d4f2afc0db4749b84ea3b8c11808e1cb79122dfc89e6c	launcher.nro
 zip	16676202	690804b9ea07b3a532b67a644fa0fff21aca0ce02c2ede3f18cef21c06389895	switch/ounceweb/ounceweb.nro
 github	https://github.com/Bryce4643/OunceWEB/releases/download/v1.0.1/OunceWEB.zip
-app	kaiclear	nro	0.1.0-beta	KaiClear	Sank-kab	Tools	A touch- and controller-friendly Chromium browser for the Switch 2, with a background downloader (fork of Chromium NX).
+app	kaiclear	nro	0.1.0-beta	KaiClear	Sank-kab	Tools	Inspect back up and clear Horizon OS error reports Removing error reports only clears crasherror logs queued in erpt It does not remove play logs launch history account data or any other Horizon OS telemetry Never assume that clearing erpt makes it safe to take a modified console online.
 repository	https://github.com/Sank-kab/KaiClear
 file	409656	7c611412a11dfb68f5baee9000e8cf1768678db92eb00fdc458756c01bf7ae7a	launcher.nro
 github	https://github.com/Sank-kab/KaiClear/releases/download/v0.1.0-beta/kaiclear.nro
