@@ -1,9 +1,5 @@
 IZSTORE4
-app	vacootube	iza	1.5.7	VacooTube	IZMYSH	Media	Watch YouTube on Switch 2 with a TV-style interface. Requires VacooTube on a Linux PC and an active IZ2S connection.
-repository	https://github.com/byizmysh/VacooTube
-file	509940	2291046770bc487b16b20704196de6bb961150c16209132268a7faf9a6cb39c2	launcher.iza
-github	https://github.com/byizmysh/VacooTube/releases/download/v1.5.7/vacootube-1.5.7.iza
-app	kaidumpz	nro	https://gitlab.com/rushinz/kaidumpz/-/releases/1.2.4	KaiDumpZ (Switch 2 Edition Fork)	rushinz	Tools	Fork of KaiDump that contains many bug fixes and also fixes dumping things like Switch 2 Edition games.
+app	kaidumpz	nro	1.2.4	KaiDumpZ (Switch 2 Edition Fork)	rushinz	Tools	Fork of KaiDump that contains many bug fixes and also fixes dumping things like Switch 2 Edition games.
 repository	https://gitlab.com/rushinz/kaidumpz
 file	19963433	49061a7511c323d59b8277e6b27574850f983816c5bff1d7b1f502b3df9e3d69	launcher.nro
 github	https://gitlab.com/rushinz/kaidumpz/-/releases/1.2.4/downloads/KaiDump.nro
