@@ -192,10 +192,10 @@ app	90dns-tester	nro	1.0.5-Ounce	90DNS Tester	souldbminerr / 90DNS Tester contri
 repository	https://github.com/souldbminerr/90DNS-Tester
 file	444366	a33cd6925822b5b890a1a7366ad2e433dd49e240508cd82f8f726465fad83316	launcher.nro
 github	https://github.com/souldbminerr/90DNS-Tester/releases/download/1.0.5-Ounce/Switch_90DNS_tester.nro
-app	melonds-nx2	nro	4.1	melonDS-NX2	Clutch0011 / melonDS contributors	Emulators	Beta Nintendo DS emulator for Switch 2. Uses FreeBIOS by default and can also use your own BIOS and firmware. Supply your own DS games.
+app	melonds-nx2	nro	5.0	melonDS-NX2	Clutch0011 / melonDS contributors	Emulators	Beta Nintendo DS emulator for Switch 2. Uses FreeBIOS by default and can also use your own BIOS and firmware. Supply your own DS games.
 repository	https://github.com/Clutch0011/melonDS-NX2
-file	21616166	2c249ccc6748cdfddd607560521454e52b6d655d536dffc3f353e2ee019ad6ca	launcher.nro
-github	https://github.com/Clutch0011/melonDS-NX2/releases/download/v4.1/melonDS-NX2.nro
+file	22779430	21ac59f887693a8eb93ed85b9035ce85a809c565c5655125287acc48dda37371	launcher.nro
+github	https://github.com/Clutch0011/melonDS-NX2/releases/download/v5.0/melonDS-NX2.nro
 app	switch2now	nro	1.3.0	Switch2NOW	davidkalil10 / Blade-Punisher	Media	Native GeForce NOW client for Switch 2. Requires a GeForce NOW account, a supported region and an internet connection. Uses the dedicated Switch 2 build.
 repository	https://github.com/davidkalil10/Switch2NOW
 file	47569574	2591acba44f99645a9b1de80eac8aef7ae7a8d70083492fd0a4014b8ef38eeb3	launcher.nro
@@ -347,11 +347,11 @@ repository	https://github.com/OverkillLabs3/sdbench-nx2
 file	18511151	1c2d32d4e17c9e97ab380e8395192382b6b36c57d32cff34ca9d5abb2ce04609	launcher.nro
 zip	6272776	6828ce9ac7a0a6dcac2586f7b317876bf2d4462c42a4b69e3916d65357908b90	switch/sdbench.nro
 github	https://github.com/OverkillLabs3/sdbench-nx2/releases/download/v1.0.0/sdbench-nx2-1.0.0.zip
-app	sphaira	nro-zip	1.1.6	Sphaira	NaGaa95	Tools	A homebrew menu for the Nintendo Switch.
+app	sphaira	nro-zip	1.1.7	Sphaira	NaGaa95	Tools	A homebrew menu for the Nintendo Switch.
 repository	https://github.com/NaGaa95/sphaira
-file	3980337	7270bc52e760089c49d5cf430c035a0283c4e281dd44edcd26806809e42916f2	launcher.nro
-zip	9179013	872b5ae6c19cefd48c9c029a54137116c91898b9a5f54812f60882002a990e64	nx2/switch/sphaira/sphaira.nro
-github	https://github.com/NaGaa95/sphaira/releases/download/1.1.6/sphaira.zip
+file	4513921	6ef9e0e50d00a1fd333b953d957479c47e14297b72b6d9031aaaa35afd412319	launcher.nro
+zip	9488557	3e734d4fee9e2af944005b5334a04bf3594c8e080993a155ef7d2f6820a5232f	nx2/switch/sphaira/sphaira.nro
+github	https://github.com/NaGaa95/sphaira/releases/download/1.1.7/sphaira.zip
 app	beatsaber	nro	1408-0.2.0	Beat Saber	RobinVRL	Games	Beatsaber port for the Nintendo Switch & Nintendo Switch 2. Needs your own Beat Saber Quest 1.40.8 APK and main.1716.com.beatgames.beatsaber.obb, staged into sdmc:/switch/beat-saber-1408/ with prepare-sd.ps1 (use -IncludeMods for MultiplayerCore/BeatTogether).
 repository	https://github.com/RobinVRL/Beatsaber-NSW
 file	31646228	9e2d1defc6e5125dc235a73e3e1b9971c18610831128fd6625f5543c6b30bb93	launcher.nro
@@ -454,10 +454,10 @@ app	local-update-tool-gkc	nro	1.2.1	Local Update Tool (GKC Support Fork)	 Kupie	
 repository	https://github.com/Kupie/local-update-tool
 file	600261	a7e48ef3f0f82364d84ef102c268217f07d9a987d7ee62b248bc464949ef44ba	launcher.nro
 github	https://github.com/Kupie/local-update-tool/releases/download/1.2.1/local-update-tool.nro
-app	civ-autoloader	nro	1.7.5-beta	Civ-Autoloader	 SeanHeuc	Tools	Fully automatic Civ VII autoloader for Switch 2: one-time save install, then Load Game boots kaiHEN.
+app	civ-autoloader	nro	1.7.7-beta	Civ-Autoloader	 SeanHeuc	Tools	Fully automatic Civ VII autoloader for Switch 2: one-time save install, then Load Game boots kaiHEN.
 repository	https://github.com/SeanHeuc/Civ-Autoloader
-file	3166988	4ac44629cfa1495faf171d0b949f4e0eae6f3a780037cce7084848e62c83261b	launcher.nro
-github	https://github.com/SeanHeuc/Civ-Autoloader/releases/download/v1.7.5-beta/Civ-Autoloader-S2.nro
+file	3166988	e88ec5fb5fa5f7bc35862fb73ea86066a7e789ef80289cca32e45a798d366d98	launcher.nro
+github	https://github.com/SeanHeuc/Civ-Autoloader/releases/download/v1.7.7-beta/Civ-Autoloader-S2.nro
 app	kaivesper	nro	0.7.2-beta	KaiVesper	 Sank-kab	Tools	Native Switch 2 hbmenu app (kaivesper.nro) for patched kaiHEN - zero-reboot Hot-Swap, Console Host scanner, Save Isolation & Switch 1/2 ExeFS/RomFS.
 repository	https://github.com/Sank-kab/KaiVesper
 file	792269	cf909b9dfc3c004dbb5474f24b13834621dd81c64896916fe5e0fbc22755c267	launcher.nro
