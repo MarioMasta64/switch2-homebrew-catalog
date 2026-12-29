@@ -56,7 +56,7 @@ zip	21482244	a97bd6f5a4ae9fa96be36bc7fc6bdfa79d5de4fe38c6ad7e56908687003165f8	GM
 github	https://github.com/thcolin/gamepad-media-center-aggregator/releases/download/v1.5.0/GMCA-switch2.nro.zip
 app	chromium-nx	nro	0.2.0	Chromium NX (Switch 2)	shodowlo	Tools	Chromium browser for Switch 2 under kaiHEN. The first launch downloads a Chromium image of about 411 MiB. If it fails to start after installing through Cheese, use the manual path /switch/chromium-nx/chromium-nx2.nro.
 repository	https://github.com/shodowlo/chromium-nx
-file	39704030	68652106987d72abd3423b43fff5e4d5f1499ff167e8197c178559e49f0aeab2	launcher.nro
+file	39704030	68652106987d72abd3423b43fff5e4d5f1499ff167e8197c178559e49f0aeab2	chromium-nx2.nro
 github	https://github.com/shodowlo/chromium-nx/releases/download/v0.2.0/chromium-nx2.nro
 app	yataidon	nro-zip	latest	YataiDON	Yonokid	Games	Taiko-style rhythm game and TJA chart player. Supply your own songs and charts.
 repository	https://github.com/Yonokid/YataiDON
@@ -564,7 +564,7 @@ zip	10818734	3174e87f58bdf12fba9127db2f0fcc5fe4cb91886439360d8a9aa35537f3badd	sw
 github	https://github.com/blueshockz47/NS2xN64-Enhanced/releases/download/v1.0.0-Stable/NS2xN64-v1.0.0-Stable-Install.zip
 app	ns2xzilla	nro-zip	1.0.5	NS2xZilla	 blueshockz47	Tools	NS2xZilla is an independent evolution of OunceShell, designed for convenient SD card management directly on your Switch 2 and reliable local file transfers from a computer or phone. It combines a touch-friendly interface, flexible screen orientation and an integrated FTP server, USBDirect and SMB network storage access in one homebrew application.
 repository	https://github.com/blueshockz47/NS2xZilla
-file	22710643	acad977e7006453ca89cd77b0e805f522f24d942bbb18bc9ab2091f75ed4d858	launcher.nro
+file	22710643	acad977e7006453ca89cd77b0e805f522f24d942bbb18bc9ab2091f75ed4d858	switch/NS2xZilla-SMB5/NS2xZilla.nro
 zip	8424541	55f1230d108d84d27ffab724bd4bffa055915036b1e9ee6e4addad8f88228559	switch/NS2xZilla-SMB5/NS2xZilla.nro
 github	https://github.com/blueshockz47/NS2xZilla/releases/download/v1.0.5/NS2xZilla-v1.0.5-SMB5-Install.zip
 app	nx2-stremio	nro-zip	1.2.0	Stremio for Switch 2	capibawa	Media	The official Stremio app for Android TV, running natively on a Switch 2 with kaiHEN. This is an unofficial port, not made or supported by Stremio.
