@@ -567,8 +567,3 @@ repository	https://github.com/marcussacana/Steamgrator-Switch
 file	23376368	31b17510280fa83cf946ec5c7434fc2f79085ccaa4d8ebf351070d67c165bfc6	launcher.nro
 zip	232396524	fdb5f3733997b504380911f81215b11d25eee675cf22f1813cbf6dbaec0e1793	Steamgrator-1.1/sdcard/switch/steamgrator/steamgrator.nro
 github	https://github.com/marcussacana/Steamgrator-Switch/releases/download/1.1.0/Steamgrator-1.1.zip
-app	ouncecontrol	nro-zip	1.0.1	OunceControl	rushinzz	Tools	Use PlayStation, Xbox, Steam, Stadia, 8BitDo, and other USB or Bluetooth controllers on Nintendo Switch 2 running the latest kaiHEN release. Connect up to 4 controllers at once (mix and match wired USB, 2.4 GHz dongles, and Bluetooth) with motion controls, button remapping, per-controller profiles.
-repository	https://github.com/rushinzz/OunceControl
-file	782392	21e268b35fa1c8a9bd5fdc8134c54be6792e5fc7a31d96408620705689d06501	launcher.nro
-zip	552871	b57b516f79c0b134f3e4bac260244ed6c0a381f5b5a856f11690b6c8461560d9	switch/ounce-control.nro
-github	https://github.com/rushinzz/OunceControl/releases/download/v1.0.1/OunceControl-kaiHEN.zip
