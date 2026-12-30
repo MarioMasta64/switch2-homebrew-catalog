@@ -37,18 +37,18 @@ app	izdoom	nro	0.2.0	IZDOOM	IZMYSH	Games	Play all nine maps of the original DOOM
 repository	https://github.com/byizmysh/IZDOOM
 file	37316157	c5daaeb73900dcef2ed0dc0f7750b22a917d5ad784e325e9de7934719ae8c156	launcher.nro
 github	https://github.com/byizmysh/IZDOOM/releases/download/v0.2.0/izdoom.nro
-app	cemu-nx	nro	1.3.6	Cemu (NaGaa95)	NaGaa95	Emulators	Wii U emulator maintained by NaGaa95. This is the native Switch 2 build. Supply your own Wii U games.
+app	cemu-nx	nro	1.3.7	Cemu (NaGaa95)	NaGaa95	Emulators	Wii U emulator maintained by NaGaa95. This is the native Switch 2 build. Supply your own Wii U games.
 repository	https://github.com/NaGaa95/Cemu-nx
-file	152908150	6b68a51020719cec07b4d7e0bdec431c542c5a8f306a66a4a03306a803ebdd9c	launcher.nro
-github	https://github.com/NaGaa95/Cemu-nx/releases/download/1.3.6/cemu-nx2.nro
-app	dolphin	nro	1.2.5	Dolphin	NaGaa95 / Dolphin team	Emulators	GameCube and Wii emulator for Switch 2 with Vulkan, OpenGL, Drako3D and GameShare. Supports Joy-Con mouse input. Supply your own games.
+file	130740598	5690219f7e1905741346fbf3f52e20cffb12dfce30d254392d5cf09b38ce5236	launcher.nro
+github	https://github.com/NaGaa95/Cemu-nx/releases/download/1.3.7/cemu-nx2.nro
+app	dolphin	nro	1.2.6	Dolphin	NaGaa95 / Dolphin team	Emulators	GameCube and Wii emulator for Switch 2 with Vulkan, OpenGL, Drako3D and GameShare. Supports Joy-Con mouse input. Supply your own games.
 repository	https://github.com/NaGaa95/dolphin-nx
-file	92400744	756b648f72b033b2f845b876ee6651754ad8a38302681031520db00c750e8a60	launcher.nro
-github	https://github.com/NaGaa95/dolphin-nx/releases/download/1.2.5/dolphin-nx2.nro
-app	vita3k-nx2	nro	1.5.2	Vita3K-nx2	NaGaa95 / Vita3K contributors	Emulators	PlayStation Vita emulator for Switch 2 with Vulkan and GameShare. Use full application memory and supply your own firmware, fonts, games and licenses.
+file	94038792	fb6636ee3f65ae2d5f933a701f904579e021d7c0fdaeeb276eea3c1b20401671	launcher.nro
+github	https://github.com/NaGaa95/dolphin-nx/releases/download/1.2.6/dolphin-nx2.nro
+app	vita3k-nx2	nro	1.5.3	Vita3K-nx2	NaGaa95 / Vita3K contributors	Emulators	PlayStation Vita emulator for Switch 2 with Vulkan and GameShare. Use full application memory and supply your own firmware, fonts, games and licenses.
 repository	https://github.com/NaGaa95/Vita3K-nx
-file	90418688	80a6091dc1e39ca9cd70550c9a9d6c1cc6e1cbb8850f90d8f12cbc605666241c	launcher.nro
-github	https://github.com/NaGaa95/Vita3K-nx/releases/download/1.5.2/Vita3K-NX2.nro
+file	91386416	7169510ca271b06b6497db041cfa4f5988fce4078a2571f49f186970f8d9ebea	launcher.nro
+github	https://github.com/NaGaa95/Vita3K-nx/releases/download/1.5.3/Vita3K-NX2.nro
 app	gmca	nro-zip	1.5.0	GMCA	thcolin	Media	Gamepad Media Center Aggregator. Browse and play media with a controller. The Switch 2 build is in beta.
 repository	https://github.com/thcolin/gamepad-media-center-aggregator
 file	49144265	0dc61b231450aab1093b5f62f0f35cc32e772ba7ff369083175664f6d194893c	launcher.nro
@@ -67,10 +67,10 @@ app	blacklist-tool	nro	1.1.0	blacklist-tool	s8n	Tools	System utility to inspect 
 repository	https://github.com/s8n/blacklist-tool
 file	477381	4f49a482668fa2560188c4cb409534e9c802a3e273d2e9a4fc057966f3b7d381	launcher.nro
 github	https://github.com/s8n/blacklist-tool/releases/download/v1.1.0/blacklist-tool-switch2.nro
-app	n-launcher	nro	0.0.52	N Launcher	davidkalil10	Tools	Prepare and launch your own Switch 2 game backups in NUP format. Switch 1 backup support is experimental. Requires a compatible kaiHEN runtime and the setup described by the developer.
+app	n-launcher	nro	0.0.53	N Launcher	davidkalil10	Tools	Prepare and launch your own Switch 2 game backups in NUP format. Switch 1 backup support is experimental. Requires a compatible kaiHEN runtime and the setup described by the developer.
 repository	https://github.com/davidkalil10/n-launcher
-file	23553223	a46234a77247008427859a690aa340d076ff5e9e7df9c7d5bf870151d20b0b44	launcher.nro
-github	https://github.com/davidkalil10/n-launcher/releases/download/v0.0.52/n-launcher.nro
+file	23553223	2aa5a8c10417192a30ca08f2c1386feac73d2eb98386aa380d3dfbf7cba2d3c8	launcher.nro
+github	https://github.com/davidkalil10/n-launcher/releases/download/v0.0.53/n-launcher.nro
 app	game-vault	nro	0.4.5	Game Vault	flex36ty / Game Vault contributors	Tools	Game and save backup, restore and file transfer utility for Switch 2. Requires the separately installed compatible kaiHEN fsipc-v1 runtime and SD helpers. This download updates only the app; follow the upstream runtime guide. Full backup/restore verification is still pending upstream.
 repository	https://github.com/flex36ty/switch2-gamevault
 file	2289863	d52106c5881a298ad72c2a8e5b62d7a0259204d19d3a8ddcaceedb58c66f2f43	launcher.nro
@@ -172,10 +172,10 @@ app	moader	nro	4.0.0	Moader	H644b	Tools	Mod manager with console and browser int
 repository	https://github.com/H644b/Moader
 file	3073629	ceb8f9684ec906dc8e29f127abbb64b348b6185e295b190b488bc6f0f044c535	launcher.nro
 github	https://github.com/H644b/Moader/releases/download/v4.0.0/Moader.nro
-app	sshd	nro	1.0.1	sshd for Switch 2	shubshub	Tools	SSH and SFTP server for Switch 2 under kaiHEN. Uses public-key authentication. Add your public key to authorized_keys in /switch/sshd/ before connecting.
+app	sshd	nro	1.1.0	sshd for Switch 2	shubshub	Tools	SSH and SFTP server for Switch 2 under kaiHEN. Uses public-key authentication. Add your public key to authorized_keys in /switch/sshd/ before connecting.
 repository	https://github.com/shubshub/sshd-switch2
-file	788677	b6a5c92aec0b24de56da3c23dd922306cb14e3b34db7cfe07b9ffa39b9440490	launcher.nro
-github	https://github.com/shubshub/sshd-switch2/releases/download/v1.0.1/sshd.nro
+file	829637	533c7976621d068316a18785e80bd1cdc8d575f6db1de691a7a3814d2aa7bce4	launcher.nro
+github	https://github.com/shubshub/sshd-switch2/releases/download/v1.1.0/sshd.nro
 app	kailocale	nro	0.1.1	KaiLocale	thedavidweng	Tools	Change the Switch 2 system language from homebrew. Lists languages reported by the console and works offline. Tested upstream on firmware 23.0.1 with kaiHEN.
 repository	https://github.com/thedavidweng/kailocale
 file	2938427	5d1c92bed97978d747e80b3f3714b8788e3fbc5333bcbb174d0dd5b2a0f93983	launcher.nro
@@ -412,10 +412,10 @@ app	firefox-ounce	nro	0.1.0	Firefox	 shodowlo	Tools	The Firefox web browser as a
 repository	https://github.com/shodowlo/firefox-ounce
 file	40351709	ca8894e57d2aa226343046104f93dc8952e1619bc666771a54146e796e1a3085	launcher.nro
 github	https://github.com/shodowlo/firefox-ounce/releases/download/v0.1.0/firefox-ounce.nro
-app	hpak	nro	1.0.0	hpak	 Souldbminer	Tools	A Horizon OS package manager with a clean console-first interface. Mouse mode, touch and various other functions are supported. The ability to use different repos for packages. Packages can depend upon others, even from different repos. View data and gameplay of apps and games.
+app	hpak	nro	1.0.1	hpak	 Souldbminer	Tools	A Horizon OS package manager with a clean console-first interface. Mouse mode, touch and various other functions are supported. The ability to use different repos for packages. Packages can depend upon others, even from different repos. View data and gameplay of apps and games.
 repository	https://github.com/ouncebrew/hpak
-file	6841389	79e6defc3890c22f1959b08da28cbb801792bf5f22e221ae7eb3fa04790e1bf8	launcher.nro
-github	https://github.com/ouncebrew/hpak/releases/download/1.0.0/hpak.nro
+file	1054601	59bb8fe242d397c1d5ea9492f8f1f30628f6c5974c7d9c3e4e2d2bf1dfb17474	launcher.nro
+github	https://github.com/ouncebrew/hpak/releases/download/1.0.1/hpak.nro
 app	kodi	nro-zip	0.3.0-rev39e	Kodi	 ignotusbucius	Media	Kodi 21.3 "Omega" as a native Switch 2 homebrew app, launched from hbmenu under kaiHEN. Hardware video decoding, 4K HDR10 and AV1, USB drives with hot-plug, Python add-ons and skins, docked and handheld. Note: Install is slow due to large amount of files.
 repository	https://github.com/ignotusbucius/kodi-ns2
 file	74692027	d42211ba1625932e2cd111bd93996d6e207c0da2aefda17a2ecf0609a1653426	launcher.nro
@@ -462,10 +462,10 @@ app	local-update-tool-gkc	nro	1.2.1	Local Update Tool (GKC Support Fork)	 Kupie	
 repository	https://github.com/Kupie/local-update-tool
 file	600261	a7e48ef3f0f82364d84ef102c268217f07d9a987d7ee62b248bc464949ef44ba	launcher.nro
 github	https://github.com/Kupie/local-update-tool/releases/download/1.2.1/local-update-tool.nro
-app	civ-autoloader	nro	1.7.7-beta	Civ-Autoloader	 SeanHeuc	Tools	Fully automatic Civ VII autoloader for Switch 2: one-time save install, then Load Game boots kaiHEN.
+app	civ-autoloader	nro	1.7.8-beta	Civ-Autoloader	 SeanHeuc	Tools	Fully automatic Civ VII autoloader for Switch 2: one-time save install, then Load Game boots kaiHEN.
 repository	https://github.com/SeanHeuc/Civ-Autoloader
-file	3166988	e88ec5fb5fa5f7bc35862fb73ea86066a7e789ef80289cca32e45a798d366d98	launcher.nro
-github	https://github.com/SeanHeuc/Civ-Autoloader/releases/download/v1.7.7-beta/Civ-Autoloader-S2.nro
+file	3166988	fa73ffe76b7bb349f2a5a0fa13a50a21a2eb24fbc0a1b1e3435b9f83f6ebbc44	launcher.nro
+github	https://github.com/SeanHeuc/Civ-Autoloader/releases/download/v1.7.8-beta/Civ-Autoloader-S2.nro
 app	kaivesper	nro	0.7.2-beta	KaiVesper	 Sank-kab	Tools	Native Switch 2 hbmenu app (kaivesper.nro) for patched kaiHEN - zero-reboot Hot-Swap, Console Host scanner, Save Isolation & Switch 1/2 ExeFS/RomFS.
 repository	https://github.com/Sank-kab/KaiVesper
 file	792269	cf909b9dfc3c004dbb5474f24b13834621dd81c64896916fe5e0fbc22755c267	launcher.nro
@@ -482,10 +482,10 @@ app	chiral-ftp	nro	1.3	Chiral-FTP	 Herbrax	Tools	File manager & FTP Toolbox for 
 repository	https://github.com/Herbrax/Chiral-FTP
 file	4281999	7d3ab824cb55a5816512948d858b9252c0d2eb660237875f3d835cd016fa2850	launcher.nro
 github	https://github.com/Herbrax/Chiral-FTP/releases/download/v1.3/chiral-ftp-switch2.nro
-app	ns2-lang-tool	nro	1.1	NS2 Language Tool	 SeanHeuc	Tools	Switch 2 system language and region tool. After changing the language, most system UI will not be applied. But new games and system applets will use the new language. On JP-only consoles a restart resets the system language to Japanese while the region stays.
+app	ns2-lang-tool	nro	1.2.0-beta	NS2 Language Tool	 SeanHeuc	Tools	Switch 2 system language and region tool. After changing the language, most system UI will not be applied. But new games and system applets will use the new language. On JP-only consoles a restart resets the system language to Japanese while the region stays.
 repository	https://github.com/SeanHeuc/ns2-lang-tool
-file	466817	cf5b0a22a2ad5de13f3730e251f94ee77aaeb164c8638830d70cee6a345f86f3	launcher.nro
-github	https://github.com/SeanHeuc/ns2-lang-tool/releases/download/v1.1/ns2-lang-tool-1.1.nro
+file	544641	32d698cc344fbbc5fa452a75d3375e173f030b024d6226054f4489c7ad00e4e4	launcher.nro
+github	https://github.com/SeanHeuc/ns2-lang-tool/releases/download/v1.2.0-beta/ns2-lang-tool-1.2.0-beta.nro
 app	nx2-flow	nro-zip	0.8.2	NX2-Flow	Olmectron	Tools	A WiiFlow-like shelf and loader that runs Switch 2 games straight from NUP files (homebrew, experimental). Requires SeanHuac's version of Kaihen. You can use hen-switcher to download SeanHeuc's Kaihen.
 repository	https://github.com/Olmectron/nx2-flow
 file	33616476	5c27817ff75a4019ba64ad1039eb6881b06342954f226630b3b4eded17e8b04e	launcher.nro
@@ -496,10 +496,10 @@ repository	https://github.com/EreCore/NX2PC
 file	52478346	9ab528c447ca8e4bd64615dc14e08ae50199b4deb741a264af174c37ffdec4d1	launcher.nro
 zip	1363198599	d5afaa88a59f6cacab0e21b24bf39632f739d4d55bea56dcebcd9e4e695bdfdb	switch/NX2PC/NX2PC.nro
 github	https://github.com/EreCore/NX2PC/releases/download/v0.5.5/NX2PC-0.5.5.zip
-app	hen-switcher	nro	0.1.4	hen-switcher	Muse feat.Garnet	Tools	hen-switcher switches kaiHEN profiles (official kaiHEN / SeanHeuc fork / okaihen / nx2-flow modified HEN) on Switch 2, manages plugins, and can download HEN builds from GitHub into stored profiles.
+app	hen-switcher	nro	0.1.5	hen-switcher	Muse feat.Garnet	Tools	hen-switcher switches kaiHEN profiles (official kaiHEN / SeanHeuc fork / okaihen / nx2-flow modified HEN) on Switch 2, manages plugins, and can download HEN builds from GitHub into stored profiles.
 repository	https://github.com/Garnet0115/hen-switcher
-file	5258626	b8c39b2963b1f5ed38e99e0217c56c571b1810be148e23e70e40bbcf2c410aac	launcher.nro
-github	https://github.com/Garnet0115/hen-switcher/releases/download/v0.1.4/hen-switcher.nro
+file	5262722	eec3bf37dd6c6a564cbb65b4187888aa60d972a2618762effac20384292f2066	launcher.nro
+github	https://github.com/Garnet0115/hen-switcher/releases/download/v0.1.5/hen-switcher.nro
 app	ouncetube	nro-zip	0.15.2	OunceTube	nyathea	Media	A YouTube TV client for a Switch 2 using kaiHEN. It runs YouTube's official Cobalt 25 LTS (libcobalt.so, Evergreen arm64) as homebrew, with a loader and a Starboard 15 port. Not made or endorsed by Google or Nintendo.
 repository	https://github.com/nyathea/ouncetube
 file	52731643	a782055fae269f8999aad86180131032c8fcad8b34b03a2558e7cc6c3e1c8ff8	launcher.nro
