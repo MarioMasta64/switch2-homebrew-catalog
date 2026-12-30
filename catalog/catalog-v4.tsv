@@ -438,10 +438,10 @@ app	kaicheat-manager	nro	0.6.1	KaiCheat	 pdapandapda	Tools	Atmosphère-format ch
 repository	https://github.com/Bryce4643/KaiCheat
 file	1041230	07f0160cc60652e150726b4d1ea4974ca061fe8328d0a59335d35a67d93ddece	launcher.nro
 github	https://github.com/Bryce4643/KaiCheat/releases/download/v0.6.1/kaicheat-manager.nro
-app	kaihen-updater	nro	1.0.0	KaiHEN Updater	 Malev0	Tools	Updates or reloads kaiHEN on Switch 2 without restarting the console. Requires Kaihen with hot reload support [Supported since ~the start of december 2026].
+app	kaihen-updater	nro	1.0.1	KaiHEN Updater	 Malev0	Tools	Updates or reloads kaiHEN on Switch 2 without restarting the console. Requires Kaihen with hot reload support [Supported since ~the start of december 2026].
 repository	https://github.com/ouncebrew/kaihen-updater
-file	413334	cfd39eac94bb88aa44cd52712c72fa8b9d401d1f605cb4fc6b42a842e55628a9	launcher.nro
-github	https://github.com/ouncebrew/kaihen-updater/releases/download/1.0.0/kaihen-updater.nro
+file	417430	cf550245f81a3ac2ca1ec42a236342e2f65c3c38120412d4bb782c0ba670f2f8	launcher.nro
+github	https://github.com/ouncebrew/kaihen-updater/releases/download/1.0.1/kaihen-updater.nro
 app	jinki-save-updater	nro	1.0.0	Jinki Save Injector	 Shinygati/MarioMasta64	Tools	A Switch 2 homebrew (NRO) that installs and updates the Jinki Resurrection exploit save for the Artemis launcher. It writes the launcher files directly into an existing game save and pulls the latest Lua modules over the internet, so there's no copying files by hand.
 repository	https://github.com/MarioMasta64/Jinki-Save-Updater
 file	1081643	a1339e69ab4d39b30595a13022f1532582a5f905cf5cdeeb08151b33a234b2fa	launcher.nro
@@ -581,11 +581,11 @@ repository	https://github.com/TEXI0N/SW2RPGMGL
 file	3415881	6d802576bb99637e3f369e7e597d240c98a0cdf984af96f013f08b090a58cb59	launcher.nro
 zip	98199870	7071dd2ff38465ce58e273dff3a077a6eb42f0bbd8427dae0aa86f91fe2d934c	sd-ready/switch/SW2RPGMGL/SW2RPGMGL.nro
 github	https://github.com/TEXI0N/SW2RPGMGL/releases/download/v0.5.1/SW2RPGMGL-v0.5.1-switch2.zip
-app	toronja	nro	0.9.37	Toronja (Switch 2)	Olmectron / Azahar and Dekopon contributors	Emulators	Nintendo 3DS emulator fork with Switch 2 rendering improvements and experimental GameShare. Uses the dedicated Switch 2 build; provide your own game dumps. On first launch it can rename /switch/dekopon to /switch/toronja and move existing data; back up that folder if keeping both apps.
+app	toronja-link	nro	0.9.37	Toronja Link	Olmectron	Emulators	Lets a second console show one of the 3DS's two screens and play along.
 repository	https://github.com/Olmectron/toronja
-file	33451020	8bf2a11853dfa1dcad1f5afe7c13f6f7fb375470283aac9339f4117273283b05	launcher.nro
+file	2286695	953b8404782aef17b597a8f3e282cf49c5df1c8bb9f27565b2b008af9eb5d810	launcher.nro
 github	https://github.com/Olmectron/toronja/releases/download/v0.9.37/toronja-link-switch2.nro
-app	toronja	nro	transfer-v1.2.0	Toronja (Switch 2)	Olmectron / Azahar and Dekopon contributors	Emulators	Nintendo 3DS emulator fork with Switch 2 rendering improvements and experimental GameShare. Uses the dedicated Switch 2 build; provide your own game dumps. On first launch it can rename /switch/dekopon to /switch/toronja and move existing data; back up that folder if keeping both apps.
+app	toronja-transfer	nro	transfer-v1.2.0	Toronja Transfer	Olmectron	Emulators	Homebrew to send large files from a PC to the card over the network.
 repository	https://github.com/Olmectron/toronja
 file	2061415	7423d2f78da88b663e59e26e19562f76a2214723ca9165b1e55a38bb789dfe37	launcher.nro
 github	https://github.com/Olmectron/toronja/releases/download/transfer-v1.2.0/toronja-transfer-switch2.nro
