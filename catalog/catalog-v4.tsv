@@ -621,3 +621,7 @@ app	renounce	nro	renpy-7.6.1-switch2	renOunce	tameid	Games	Ren'Py 7.6.1 games on
 repository	https://github.com/tameid/renOunce
 file	74036709	7c544237c92edae96b3e8107794058df721835e8d22ec5741e72ffaa2fc156ad	launcher.nro
 github	https://github.com/tameid/renOunce/releases/download/renpy-7.6.1-switch2/renounce-renpy-7.6.1.nro
+app	kaihen-manager	nro	3.3.0	KaiHEN Manager	kusan-reveur	Tools	Installs, updates and reloads kaiHEN and its forks on Switch 2, and manages its plugins. No computer needed, and mostly no restart. Beta software. It can break your console. Use it at your own risk, without any warranty. It works on the author's Switch 2, and has not been tested on others.
+repository	https://github.com/kusan-reveur/kaihen-manager
+file	588557	40dce47ac0849c6f4fc2175d50948a11c9e435f487ce2c8ab233ea95d5dd4f50	launcher.nro
+github	https://github.com/kusan-reveur/kaihen-manager/releases/download/3.3.0/kaihen-manager.nro
