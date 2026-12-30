@@ -589,8 +589,7 @@ app	toronja-transfer	nro	transfer-v1.2.0	Toronja Transfer	Olmectron	Emulators	Ho
 repository	https://github.com/Olmectron/toronja
 file	2061415	7423d2f78da88b663e59e26e19562f76a2214723ca9165b1e55a38bb789dfe37	launcher.nro
 github	https://github.com/Olmectron/toronja/releases/download/transfer-v1.2.0/toronja-transfer-switch2.nro
-app	dekopon	nro-zip	4.0.0	Dekopon	PalindromicBreadLoaf	Emulators	An open-source 3DS emulator for the Nintendo Switch based on Azahar.
+app	dekopon	nro	4.0.0	Dekopon	PalindromicBreadLoaf	Emulators	An open-source 3DS emulator for the Nintendo Switch based on Azahar.
 repository	https://github.com/PalindromicBreadLoaf/dekopon
 file	29325356	5fe2faeb6d894dcd8957a35f88f23c35110938536f51f000b51fae4f73f2e01c	launcher.nro
-zip	14122010	efb416d82c97ed372d10b7a7711e4230b9f68f43f917345e78c35488a7d18fec	switch/dekopon/dekopon.nro
-github	https://github.com/PalindromicBreadLoaf/dekopon/releases/download/v4.0.0/dekopon-4.0.0-switch2.zip
+github	https://github.com/PalindromicBreadLoaf/dekopon/releases/download/v4.0.0/dekopon-switch2.nro
