@@ -152,6 +152,14 @@ app	toronja	nro	0.9.37	Toronja (Switch 2)	Olmectron / Azahar and Dekopon contrib
 repository	https://github.com/Olmectron/toronja
 file	33451020	8bf2a11853dfa1dcad1f5afe7c13f6f7fb375470283aac9339f4117273283b05	launcher.nro
 github	https://github.com/Olmectron/toronja/releases/download/v0.9.37/toronja-switch2.nro
+app	toronja-link	nro	0.9.37	Toronja Link	Olmectron	Emulators	Lets you use this switch 2 as a second console show one of the 3DS's two screens and play along in Toronja.
+repository	https://github.com/Olmectron/toronja
+file	2286695	953b8404782aef17b597a8f3e282cf49c5df1c8bb9f27565b2b008af9eb5d810	launcher.nro
+github	https://github.com/Olmectron/toronja/releases/download/v0.9.37/toronja-link-switch2.nro
+app	toronja-transfer	nro	transfer-v1.2.0	Toronja Transfer	Olmectron	Emulators	Homebrew to send large files from a PC to the card over the network.
+repository	https://github.com/Olmectron/toronja
+file	2061415	7423d2f78da88b663e59e26e19562f76a2214723ca9165b1e55a38bb789dfe37	launcher.nro
+github	https://github.com/Olmectron/toronja/releases/download/transfer-v1.2.0/toronja-transfer-switch2.nro
 app	kaivideo	nro	1.18.0	KaiVideo	mizuiroame	Media	Play videos from the SD card, network folders or your own Jellyfin, Emby or Plex server. Supports hardware decoding, subtitles, offline downloads, Live TV and Jellyfin DVR.
 repository	https://github.com/mizuiroame/kaivideo
 file	29192236	7a94072ad17215197650d9e4aae8f4827443ae0bcf79943e9072aaaf870ac540	launcher.nro
@@ -581,14 +589,6 @@ repository	https://github.com/TEXI0N/SW2RPGMGL
 file	3415881	6d802576bb99637e3f369e7e597d240c98a0cdf984af96f013f08b090a58cb59	launcher.nro
 zip	98199870	7071dd2ff38465ce58e273dff3a077a6eb42f0bbd8427dae0aa86f91fe2d934c	sd-ready/switch/SW2RPGMGL/SW2RPGMGL.nro
 github	https://github.com/TEXI0N/SW2RPGMGL/releases/download/v0.5.1/SW2RPGMGL-v0.5.1-switch2.zip
-app	toronja-link	nro	0.9.37	Toronja Link	Olmectron	Emulators	Lets you use this switch 2 as a second console show one of the 3DS's two screens and play along in Toronja.
-repository	https://github.com/Olmectron/toronja
-file	2286695	953b8404782aef17b597a8f3e282cf49c5df1c8bb9f27565b2b008af9eb5d810	launcher.nro
-github	https://github.com/Olmectron/toronja/releases/download/v0.9.37/toronja-link-switch2.nro
-app	toronja-transfer	nro	transfer-v1.2.0	Toronja Transfer	Olmectron	Emulators	Homebrew to send large files from a PC to the card over the network.
-repository	https://github.com/Olmectron/toronja
-file	2061415	7423d2f78da88b663e59e26e19562f76a2214723ca9165b1e55a38bb789dfe37	launcher.nro
-github	https://github.com/Olmectron/toronja/releases/download/transfer-v1.2.0/toronja-transfer-switch2.nro
 app	dekopon	nro	4.0.0	Dekopon	PalindromicBreadLoaf	Emulators	An open-source 3DS emulator for the Nintendo Switch based on Azahar.
 repository	https://github.com/PalindromicBreadLoaf/dekopon
 file	29325356	5fe2faeb6d894dcd8957a35f88f23c35110938536f51f000b51fae4f73f2e01c	launcher.nro
