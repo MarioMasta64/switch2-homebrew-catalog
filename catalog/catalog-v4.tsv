@@ -597,7 +597,7 @@ app	versionforge	nro	2.3.0	VersionForge	MaxLiebe	Tools	Switch 2 homebrew for kai
 repository	https://github.com/MaxLiebe/VersionForge
 file	507853	8304c8d4dcd36da57a37429733851aeeb7a926048394d45627f46c5e728625b4	launcher.nro
 github	https://github.com/MaxLiebe/VersionForge/releases/download/v2.3.0/VersionForge.nro
-app	uzdoom	nro-zip	1.0.0	oUnZeDoom	nealcobu-1989	Games	UZDoom on Nintendo Switch 2 (homebrew): Doom, Heretic, Hexen, Strife, Doom 64 CE, campaigns and mods, with Vulkan and its own launcher. Includes FreeDoom.
+app	uzdoom	nro-zip	1.0.0	oUnZeDoom	nealcobu-1989	Games	UZDoom on Nintendo Switch 2 (homebrew): Doom, Heretic, Hexen, Strife, Doom 64 CE, campaigns and mods, with Vulkan and its own launcher. Includes FreeDoom 1 and 2.
 repository	https://github.com/nealcobu-1989/oUnZeDoom
 file	59574229	e645155ecabd00e22dc4287540b4e7c91e3a0aa105e559e68492f30cc22de87d	launcher.nro
 zip	61782998	89b9ed49b037932579e5df0bb940e24cbe1cdb9b0454b307a82959af45183db9	switch/uzdoom/uzdoom.nro
