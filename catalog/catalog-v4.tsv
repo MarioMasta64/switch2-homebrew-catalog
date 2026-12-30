@@ -612,3 +612,7 @@ repository	https://github.com/nealcobu-1989/oUnZe-Raze
 file	54529712	5022ffa0ad9d4d96d86a085c5feab673221a07c427fc5fbdd904db714b92a2de	launcher.nro
 zip	30797257	d6c0042603f1595594d107d06a0a07125256ec9d96ef0cce33ac1974896bceda	switch/raze/raze.nro
 github	https://github.com/nealcobu-1989/oUnZe-Raze/releases/download/v1.0.0/ounze-raze-1.0.0.zip
+app	renounce	nro	renpy-7.6.1-switch2	renOunce	tameid	Games	Ren'Py 7.6.1 games on Nintendo Switch 2 homebrew — a port of Otorhin/Ren2Switch (Ren'Py on Switch 1 / libnx) to ouncebrew/ounce-devkit (libounce + OunceVK, Switch 2 / libnx-compatible), with minimal changes.
+repository	https://github.com/tameid/renOunce
+file	74036709	7c544237c92edae96b3e8107794058df721835e8d22ec5741e72ffaa2fc156ad	launcher.nro
+github	https://github.com/tameid/renOunce/releases/download/renpy-7.6.1-switch2/renounce-renpy-7.6.1.nro
