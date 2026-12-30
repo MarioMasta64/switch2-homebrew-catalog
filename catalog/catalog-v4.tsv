@@ -593,3 +593,7 @@ app	dekopon	nro	4.0.0	Dekopon	PalindromicBreadLoaf	Emulators	An open-source 3DS 
 repository	https://github.com/PalindromicBreadLoaf/dekopon
 file	29325356	5fe2faeb6d894dcd8957a35f88f23c35110938536f51f000b51fae4f73f2e01c	launcher.nro
 github	https://github.com/PalindromicBreadLoaf/dekopon/releases/download/v4.0.0/dekopon-switch2.nro
+app	versionforge	nro	2.3.0	VersionForge	MaxLiebe	Tools	Switch 2 homebrew for kaiHEN: downgrade Switch and Switch 2 games to 1.0.0 and restore their updates later.
+repository	https://github.com/MaxLiebe/VersionForge
+file	507853	8304c8d4dcd36da57a37429733851aeeb7a926048394d45627f46c5e728625b4	launcher.nro
+github	https://github.com/MaxLiebe/VersionForge/releases/download/v2.3.0/VersionForge.nro
