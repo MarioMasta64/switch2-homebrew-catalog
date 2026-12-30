@@ -581,3 +581,11 @@ repository	https://github.com/TEXI0N/SW2RPGMGL
 file	3415881	6d802576bb99637e3f369e7e597d240c98a0cdf984af96f013f08b090a58cb59	launcher.nro
 zip	98199870	7071dd2ff38465ce58e273dff3a077a6eb42f0bbd8427dae0aa86f91fe2d934c	sd-ready/switch/SW2RPGMGL/SW2RPGMGL.nro
 github	https://github.com/TEXI0N/SW2RPGMGL/releases/download/v0.5.1/SW2RPGMGL-v0.5.1-switch2.zip
+app	toronja-link	nro	0.9.37	Toronja Transfer	Olmectron	Emulators	Homebrew to send large files from a PC to the card over the network.
+repository	https://github.com/Olmectron/toronja
+file	2286695	953b8404782aef17b597a8f3e282cf49c5df1c8bb9f27565b2b008af9eb5d810	launcher.nro
+github	https://github.com/Olmectron/toronja/releases/download/v0.9.37/toronja-link-switch2.nro
+app	toronja-transfer	nro	transfer-v1.2.0	Toronja Transfer	Olmectron	Emulators	Homebrew to send large files from a PC to the card over the network.
+repository	https://github.com/Olmectron/toronja
+file	2061415	7423d2f78da88b663e59e26e19562f76a2214723ca9165b1e55a38bb789dfe37	launcher.nro
+github	https://github.com/Olmectron/toronja/releases/download/transfer-v1.2.0/toronja-transfer-switch2.nro
