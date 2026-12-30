@@ -597,3 +597,23 @@ app	versionforge	nro	2.3.0	VersionForge	MaxLiebe	Tools	Switch 2 homebrew for kai
 repository	https://github.com/MaxLiebe/VersionForge
 file	507853	8304c8d4dcd36da57a37429733851aeeb7a926048394d45627f46c5e728625b4	launcher.nro
 github	https://github.com/MaxLiebe/VersionForge/releases/download/v2.3.0/VersionForge.nro
+app	rtcw	nro-zip	1.0.0	oUnZe RTCW	nealcobu-1989	Games	Return to Castle Wolfenstein (single player) on Nintendo Switch 2 (homebrew), with iortcw.
+repository	https://github.com/nealcobu-1989/oUnZe-RTCW
+file	21256773	dbe21b7cf150a6187586f1870ba0c6db420b5932aa47ca3921bb6c23eb60d1de	launcher.nro
+zip	7764809	6711371761d3b87fe2a94d97fcfffded6241c149527f63baa803956d70127c35	switch/rtcw/rtcw.nro
+github	https://github.com/nealcobu-1989/oUnZe-RTCW/releases/download/v1.0.0/ounze-rtcw-1.0.0.zip
+app	hexen2	nro-zip	1.0.0	oUnZe Hexen II	nealcobu-1989	Games	Hexen II and Portal of Praevus on Nintendo Switch 2 (homebrew), with Hammer of Thyrion (uHexen2).
+repository	https://github.com/nealcobu-1989/oUnZe-Hexen2
+file	8964746	0cd251ae81ff079b92da443d20f5208559ade506b090a0b6a1bb961c02ea21a6	launcher.nro
+zip	5725057	e208573f55f980e8f4995bdd1f92bc943c8553b980fec678cca60f36679a6acc	switch/hexen2/hexen2.nro
+github	https://github.com/nealcobu-1989/oUnZe-Hexen2/releases/download/v1.0.0/ounze-hexen2-1.0.0.zip
+app	quake2	nro-zip	1.0.0	oUnZe Quake II	nealcobu-1989	Games	Quake II on Nintendo Switch 2 (homebrew): the 2023 re-release on Yamagi Quake II Remaster, with id Software's game code, compass, wheels and bots.
+repository	https://github.com/nealcobu-1989/oUnZe-Quake2
+file	42250731	5860685c89cdfb8a1c11679770b4327cd1632cf2c225dcc9e41d50d974700f6f	launcher.nro
+zip	18645274	c0b32205e634af172cf695d7825d237afed61f8a4bd38a6e2244b8965eb4493b	switch/quake2/quake2.nro
+github	https://github.com/nealcobu-1989/oUnZe-Quake2/releases/download/v1.0.0/ounze-quake2-1.0.0.zip
+app	raze	nro-zip	1.0.0	oUnZe	Raze	nealcobu-1989	Games	Blood Duke Nukem 3D Shadow Warrior Redneck Rampage Exhumed NAM and WWII GI on Nintendo Switch 2 homebrew with Raze and Vulkan.
+repository	https://github.com/nealcobu-1989/oUnZe-Raze
+file	54529712	5022ffa0ad9d4d96d86a085c5feab673221a07c427fc5fbdd904db714b92a2de	launcher.nro
+zip	30797257	d6c0042603f1595594d107d06a0a07125256ec9d96ef0cce33ac1974896bceda	switch/raze/raze.nro
+github	https://github.com/nealcobu-1989/oUnZe-Raze/releases/download/v1.0.0/ounze-raze-1.0.0.zip
