@@ -616,3 +616,8 @@ app	renounce	nro	renpy-7.6.1-switch2	renOunce	tameid	Games	Ren'Py 7.6.1 games on
 repository	https://github.com/tameid/renOunce
 file	74036709	7c544237c92edae96b3e8107794058df721835e8d22ec5741e72ffaa2fc156ad	launcher.nro
 github	https://github.com/tameid/renOunce/releases/download/renpy-7.6.1-switch2/renounce-renpy-7.6.1.nro
+app	uzdoom	nro-zip	1.0.0	oUnZeDoom	nealcobu-1989	Games	UZDoom on Nintendo Switch 2 (homebrew): Doom, Heretic, Hexen, Strife, Doom 64 CE, campaigns and mods, with Vulkan and its own launcher.
+repository	https://github.com/nealcobu-1989/oUnZeDoom
+file	59574229	e645155ecabd00e22dc4287540b4e7c91e3a0aa105e559e68492f30cc22de87d	launcher.nro
+zip	40526516	644bba236c1d156469e2365c9a755cce1d19eaca86dbbbbd2ff16421c31b7219	switch/uzdoom/uzdoom.nro
+github	https://github.com/nealcobu-1989/oUnZeDoom/releases/download/v1.0.0/ounzedoom-1.0.0.zip
