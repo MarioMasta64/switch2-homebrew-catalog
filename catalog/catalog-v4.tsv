@@ -176,6 +176,10 @@ app	nhse	nro	4.2.0	NHSE	sh00kapic / NHSE contributors	Tools	Animal Crossing: New
 repository	https://github.com/sh00kapic/nhse
 file	9690681	06325e61cf5753e972f8126dbaaaaff10c1db0f1ffcf37d9d8b6fa3213320b1d	launcher.nro
 github	https://github.com/sh00kapic/nhse/releases/download/v4.2.0/nhse.nro
+app	dekopon-olmectron	nro	0.9.1	Dekopon for Switch 2	Olmectron / Dekopon contributors	Emulators	Outdated fork of PalindromicBreadLoaf's Dekopon.
+repository	https://github.com/Olmectron/dekopon
+file	32831532	7828ce82d466ade272260f1351dd7a9f82e64e9e51f409782280e73c413ced9c	launcher.nro
+github	https://github.com/Olmectron/dekopon/releases/download/v0.9.1/dekopon.nro
 app	nxgallery	nro	2.0.0-switch2-1	NXGallery	iUltimateLP / wowilookgood	Media	View console captures and transfer them to a browser over your local network.
 repository	https://github.com/wowilookgood/NXGallery
 file	20421866	86574515d2a5d61cbbb44411503ac888a2725375d9d864c8f0cec0efd3e9e0a2	launcher.nro
@@ -585,7 +589,7 @@ app	toronja-transfer	nro	transfer-v1.2.0	Toronja Transfer	Olmectron	Emulators	Ho
 repository	https://github.com/Olmectron/toronja
 file	2061415	7423d2f78da88b663e59e26e19562f76a2214723ca9165b1e55a38bb789dfe37	launcher.nro
 github	https://github.com/Olmectron/toronja/releases/download/transfer-v1.2.0/toronja-transfer-switch2.nro
-app	dekopon	nro-zip	4.0.0	Dekopon	PalindromicBreadLoaf	An open-source 3DS emulator for the Nintendo Switch based on Azahar.
+app	dekopon	nro-zip	4.0.0	Dekopon	PalindromicBreadLoaf	Emulators	An open-source 3DS emulator for the Nintendo Switch based on Azahar.
 repository	https://github.com/PalindromicBreadLoaf/dekopon
 file	29325356	5fe2faeb6d894dcd8957a35f88f23c35110938536f51f000b51fae4f73f2e01c	launcher.nro
 zip	14122010	efb416d82c97ed372d10b7a7711e4230b9f68f43f917345e78c35488a7d18fec	switch/dekopon/dekopon.nro
