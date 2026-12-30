@@ -576,3 +576,8 @@ app	kaiclear	nro	0.1.0-beta	KaiClear	Sank-kab	Tools	Inspect back up and clear Ho
 repository	https://github.com/Sank-kab/KaiClear
 file	409656	7c611412a11dfb68f5baee9000e8cf1768678db92eb00fdc458756c01bf7ae7a	launcher.nro
 github	https://github.com/Sank-kab/KaiClear/releases/download/v0.1.0-beta/kaiclear.nro
+app	sw2rpgmgl	nro-zip	0.5.1	Switch 2 RPG Maker Game Launcher	TEXI0N	Games	Play your PC RPG Maker 2000 / 2003, XP / VX / VX Ace, MV, MZ and WOLF RPG Editor games on the Nintendo Switch 2 (kaiHEN homebrew).
+repository	https://github.com/TEXI0N/SW2RPGMGL
+file	3415881	6d802576bb99637e3f369e7e597d240c98a0cdf984af96f013f08b090a58cb59	launcher.nro
+zip	98199870	7071dd2ff38465ce58e273dff3a077a6eb42f0bbd8427dae0aa86f91fe2d934c	sd-ready/switch/SW2RPGMGL/SW2RPGMGL.nro
+github	https://github.com/TEXI0N/SW2RPGMGL/releases/download/v0.5.1/SW2RPGMGL-v0.5.1-switch2.zip
