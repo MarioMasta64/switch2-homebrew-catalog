@@ -629,8 +629,3 @@ app	ouncarium	nro	54	Ouncarium	nyathea	Tools	Android on the Nintendo Switch 2, a
 repository	https://github.com/nyathea/ouncarium
 file	48934857	1824a1cba4f6f3d077e9ddb52d8d9ed13fe4bcb7edab51580caf9442561cd242	launcher.nro
 github	https://github.com/nyathea/ouncarium/releases/download/v54/ouncarium.nro
-app	ultrahand-reload	nro-zip	2.7.0	Ultrahand Overlay	ppkantorski	Tools	Ultrahand Overlay is a scriptable overlay menu for the Nintendo Switch and Nintendo Switch 2. It opens with a hotkey from any game or application and comes with its own command language for managing files, configs and system settings.
-repository	https://github.com/ppkantorski/Ultrahand-Overlay
-file	336666	9f8e95c18fa92161a64674a2568519309a7f2e42c1766ede2b77ac28b1ddb714	launcher.nro
-zip	1329637	af41eceb69bdac011125aa467df872b69f850ef286bcbce6936a046044ef1aa4	switch/Ultrahand-Reload/Ultrahand-Reload.nro
-github	https://github.com/ppkantorski/Ultrahand-Overlay/releases/download/v2.7.0/sdout-ounce.zip
