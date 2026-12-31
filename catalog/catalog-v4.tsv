@@ -629,3 +629,8 @@ app	ouncarium	nro	54	Ouncarium	nyathea	Tools	Android on the Nintendo Switch 2, a
 repository	https://github.com/nyathea/ouncarium
 file	48934857	1824a1cba4f6f3d077e9ddb52d8d9ed13fe4bcb7edab51580caf9442561cd242	launcher.nro
 github	https://github.com/nyathea/ouncarium/releases/download/v54/ouncarium.nro
+app	nx2phone	nro-zip	0.1.0	NX2Phone	EreCore	Tools	LineageOS 24.0 (Android 17) on Nintendo Switch 2, as a homebrew application.
+repository	https://github.com/EreCore/NX2Phone
+file	30675204	d5353de200b7931c7893784755fd2ce489a3422cd975b6da055b14666c407d8a	launcher.nro
+zip	1372287159	c429ae8380caf3bbb6747b8f60b2752780fcf0b0133996dcc2aaf49a5426b96b	switch/NX2Phone/NX2Phone.nro
+github	https://github.com/EreCore/NX2Phone/releases/download/v0.1.0/NX2Phone-0.1.0.zip
