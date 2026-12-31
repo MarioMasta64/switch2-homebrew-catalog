@@ -412,10 +412,10 @@ app	firefox-ounce	nro	0.1.0	Firefox	 shodowlo	Tools	The Firefox web browser as a
 repository	https://github.com/shodowlo/firefox-ounce
 file	40351709	ca8894e57d2aa226343046104f93dc8952e1619bc666771a54146e796e1a3085	launcher.nro
 github	https://github.com/shodowlo/firefox-ounce/releases/download/v0.1.0/firefox-ounce.nro
-app	hpak	nro	1.0.1	hpak	 Souldbminer	Tools	A Horizon OS package manager with a clean console-first interface. Mouse mode, touch and various other functions are supported. The ability to use different repos for packages. Packages can depend upon others, even from different repos. View data and gameplay of apps and games.
+app	hpak	nro	1.0.3	hpak	 Souldbminer	Tools	A Horizon OS package manager with a clean console-first interface. Mouse mode, touch and various other functions are supported. The ability to use different repos for packages. Packages can depend upon others, even from different repos. View data and gameplay of apps and games.
 repository	https://github.com/ouncebrew/hpak
-file	1054601	59bb8fe242d397c1d5ea9492f8f1f30628f6c5974c7d9c3e4e2d2bf1dfb17474	launcher.nro
-github	https://github.com/ouncebrew/hpak/releases/download/1.0.1/hpak.nro
+file	1038217	bde88194585a79b5a98ff0b77087045d66fc68b8fa8a31cd600eabcf5109c0aa	launcher.nro
+github	https://github.com/ouncebrew/hpak/releases/download/1.0.3/hpak.nro
 app	kodi	nro-zip	0.3.0-rev39e	Kodi	 ignotusbucius	Media	Kodi 21.3 "Omega" as a native Switch 2 homebrew app, launched from hbmenu under kaiHEN. Hardware video decoding, 4K HDR10 and AV1, USB drives with hot-plug, Python add-ons and skins, docked and handheld. Note: Install is slow due to large amount of files.
 repository	https://github.com/ignotusbucius/kodi-ns2
 file	74692027	d42211ba1625932e2cd111bd93996d6e207c0da2aefda17a2ecf0609a1653426	launcher.nro
@@ -496,10 +496,10 @@ repository	https://github.com/EreCore/NX2PC
 file	52478346	9ab528c447ca8e4bd64615dc14e08ae50199b4deb741a264af174c37ffdec4d1	launcher.nro
 zip	1363198599	d5afaa88a59f6cacab0e21b24bf39632f739d4d55bea56dcebcd9e4e695bdfdb	switch/NX2PC/NX2PC.nro
 github	https://github.com/EreCore/NX2PC/releases/download/v0.5.5/NX2PC-0.5.5.zip
-app	hen-switcher	nro	0.1.5	hen-switcher	Muse feat.Garnet	Tools	hen-switcher switches kaiHEN profiles (official kaiHEN / SeanHeuc fork / okaihen / nx2-flow modified HEN) on Switch 2, manages plugins, and can download HEN builds from GitHub into stored profiles.
+app	hen-switcher	nro	0.1.6	hen-switcher	Muse feat.Garnet	Tools	hen-switcher switches kaiHEN profiles (official kaiHEN / SeanHeuc fork / okaihen / nx2-flow modified HEN) on Switch 2, manages plugins, and can download HEN builds from GitHub into stored profiles.
 repository	https://github.com/Garnet0115/hen-switcher
-file	5262722	eec3bf37dd6c6a564cbb65b4187888aa60d972a2618762effac20384292f2066	launcher.nro
-github	https://github.com/Garnet0115/hen-switcher/releases/download/v0.1.5/hen-switcher.nro
+file	5270914	5c1ef849b47dee73006a394e0a1ac16469505873603a3fca7ecb6c26644efc32	launcher.nro
+github	https://github.com/Garnet0115/hen-switcher/releases/download/v0.1.6/hen-switcher.nro
 app	ouncetube	nro-zip	0.15.2	OunceTube	nyathea	Media	A YouTube TV client for a Switch 2 using kaiHEN. It runs YouTube's official Cobalt 25 LTS (libcobalt.so, Evergreen arm64) as homebrew, with a loader and a Starboard 15 port. Not made or endorsed by Google or Nintendo.
 repository	https://github.com/nyathea/ouncetube
 file	52731643	a782055fae269f8999aad86180131032c8fcad8b34b03a2558e7cc6c3e1c8ff8	launcher.nro
@@ -584,11 +584,11 @@ app	kaiclear	nro	0.1.0-beta	KaiClear	Sank-kab	Tools	Inspect back up and clear Ho
 repository	https://github.com/Sank-kab/KaiClear
 file	409656	7c611412a11dfb68f5baee9000e8cf1768678db92eb00fdc458756c01bf7ae7a	launcher.nro
 github	https://github.com/Sank-kab/KaiClear/releases/download/v0.1.0-beta/kaiclear.nro
-app	sw2rpgmgl	nro-zip	0.5.1	Switch 2 RPG Maker Game Launcher	TEXI0N	Games	Play your PC RPG Maker 2000 / 2003, XP / VX / VX Ace, MV, MZ and WOLF RPG Editor games on the Nintendo Switch 2 (kaiHEN homebrew).
+app	sw2rpgmgl	nro-zip	0.5.2	Switch 2 RPG Maker Game Launcher	TEXI0N	Games	Play your PC RPG Maker 2000 / 2003, XP / VX / VX Ace, MV, MZ and WOLF RPG Editor games on the Nintendo Switch 2 (kaiHEN homebrew).
 repository	https://github.com/TEXI0N/SW2RPGMGL
-file	3415881	6d802576bb99637e3f369e7e597d240c98a0cdf984af96f013f08b090a58cb59	launcher.nro
-zip	98199870	7071dd2ff38465ce58e273dff3a077a6eb42f0bbd8427dae0aa86f91fe2d934c	sd-ready/switch/SW2RPGMGL/SW2RPGMGL.nro
-github	https://github.com/TEXI0N/SW2RPGMGL/releases/download/v0.5.1/SW2RPGMGL-v0.5.1-switch2.zip
+file	3424073	e1adc8aed43c6dc6791fb38576960082435c0ae94edb5d791b71376ec70f406d	launcher.nro
+zip	98247993	af30ec7d982b8ca40b9cabc2adc951937035b41b5a4c68026563fe8ef1cd0f34	sd-ready/switch/SW2RPGMGL/SW2RPGMGL.nro
+github	https://github.com/TEXI0N/SW2RPGMGL/releases/download/v0.5.2/SW2RPGMGL-v0.5.2-switch2.zip
 app	dekopon	nro	4.0.0	Dekopon	PalindromicBreadLoaf	Emulators	An open-source 3DS emulator for the Nintendo Switch based on Azahar.
 repository	https://github.com/PalindromicBreadLoaf/dekopon
 file	29325356	5fe2faeb6d894dcd8957a35f88f23c35110938536f51f000b51fae4f73f2e01c	launcher.nro
@@ -621,10 +621,10 @@ app	renounce	nro	renpy-7.6.1-switch2	renOunce	tameid	Games	Ren'Py 7.6.1 games on
 repository	https://github.com/tameid/renOunce
 file	74036709	7c544237c92edae96b3e8107794058df721835e8d22ec5741e72ffaa2fc156ad	launcher.nro
 github	https://github.com/tameid/renOunce/releases/download/renpy-7.6.1-switch2/renounce-renpy-7.6.1.nro
-app	kaihen-manager	nro	3.3.0	KaiHEN Manager	kusan-reveur	Tools	Installs, updates and reloads kaiHEN and its forks on Switch 2, and manages its plugins. No computer needed, and mostly no restart. Beta software. It can break your console. Use it at your own risk, without any warranty. It works on the author's Switch 2, and has not been tested on others.
+app	kaihen-manager	nro	3.6.0	KaiHEN Manager	kusan-reveur	Tools	Installs, updates and reloads kaiHEN and its forks on Switch 2, and manages its plugins. No computer needed, and mostly no restart. Beta software. It can break your console. Use it at your own risk, without any warranty. It works on the author's Switch 2, and has not been tested on others.
 repository	https://github.com/kusan-reveur/kaihen-manager
-file	588557	40dce47ac0849c6f4fc2175d50948a11c9e435f487ce2c8ab233ea95d5dd4f50	launcher.nro
-github	https://github.com/kusan-reveur/kaihen-manager/releases/download/3.3.0/kaihen-manager.nro
+file	604941	c0d1cc8a2639a12d809ce88807aa069bc78ab4124577c4371dbcb4b6c1cfb467	launcher.nro
+github	https://github.com/kusan-reveur/kaihen-manager/releases/download/3.6.0/kaihen-manager.nro
 app	ouncarium	nro	54	Ouncarium	nyathea	Tools	Android on the Nintendo Switch 2, as a homebrew program for kaiHEN. It is a port of Kernarium from Apple systems to Horizon. A real Linux kernel runs as part of the program, and Android's arm64 code runs on a CPU engine with a software MMU. The console's GPU draws the picture.
 repository	https://github.com/nyathea/ouncarium
 file	48934857	1824a1cba4f6f3d077e9ddb52d8d9ed13fe4bcb7edab51580caf9442561cd242	launcher.nro
