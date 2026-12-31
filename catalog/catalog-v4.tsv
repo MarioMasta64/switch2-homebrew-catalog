@@ -575,11 +575,11 @@ repository	https://github.com/blueshockz47/NS2xZilla
 file	22710643	acad977e7006453ca89cd77b0e805f522f24d942bbb18bc9ab2091f75ed4d858	ns2xzilla.nro
 zip	8424541	55f1230d108d84d27ffab724bd4bffa055915036b1e9ee6e4addad8f88228559	switch/NS2xZilla-SMB5/NS2xZilla.nro
 github	https://github.com/blueshockz47/NS2xZilla/releases/download/v1.0.5/NS2xZilla-v1.0.5-SMB5-Install.zip
-app	steamgrator	nro-zip	1.2.0	Steamgrator-Switch	marcussacana	Tools	A Steam client for Nintendo Switch 2 with homebrew: QR code sign-in, library, game downloads, achievements and cloud saves.
+app	steamgrator	nro-zip	1.2.1	Steamgrator-Switch	marcussacana	Tools	A Steam client for Nintendo Switch 2 with homebrew: QR code sign-in, library, game downloads, achievements and cloud saves.
 repository	https://github.com/marcussacana/Steamgrator-Switch
-file	23431844	8e34acb69d215795aaf80dd931e9cfba846d8d12ba652b24fc48df7d7fe3531b	launcher.nro
-zip	232406168	1c956f27e7210edd711b677f46fb16bb236bb8f34150e3d981474ea996494785	Steamgrator-1.2/sdcard/switch/steamgrator/steamgrator.nro
-github	https://github.com/marcussacana/Steamgrator-Switch/releases/download/1.2.0/Steamgrator-1.2.zip
+file	23431844	daba425974f8aa8652fe18f5968894ba6c7771b533b0cacc69cb6d9f7f750f7e	launcher.nro
+zip	232413224	ed5440102339c39f0ed6c13c135dbe06ba268c317967e196ab07dac868f03cda	Steamgrator-1.2.1/sdcard/switch/steamgrator/steamgrator.nro
+github	https://github.com/marcussacana/Steamgrator-Switch/releases/download/1.2.1/Steamgrator-1.2.1.zip
 app	kaiclear	nro	0.1.0-beta	KaiClear	Sank-kab	Tools	Inspect back up and clear Horizon OS error reports Removing error reports only clears crasherror logs queued in erpt It does not remove play logs launch history account data or any other Horizon OS telemetry Never assume that clearing erpt makes it safe to take a modified console online.
 repository	https://github.com/Sank-kab/KaiClear
 file	409656	7c611412a11dfb68f5baee9000e8cf1768678db92eb00fdc458756c01bf7ae7a	launcher.nro
