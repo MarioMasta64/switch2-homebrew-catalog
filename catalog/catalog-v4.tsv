@@ -91,10 +91,10 @@ app	ouncemtp	nro	1.1.0	OunceMTP	venustrikes	Tools	USB MTP file transfer between 
 repository	https://github.com/venustrikes/ouncemtp
 file	489416	924301187a8a6adc129cc1401cc440077cd35d036453a418bc46639260c596d8	launcher.nro
 github	https://github.com/venustrikes/ouncemtp/releases/download/v1.1.0/ouncemtp.nro
-app	brewstore	nro	1.6.2	Brewstore	HerXayah	Tools	Homebrew catalog and downloader for Switch 2. Requires the upstream hbmenu/brewloader setup. This download installs brewstore.nro only; follow the repository instructions for the remaining setup.
+app	brewstore	nro	1.6.3	Brewstore	HerXayah	Tools	Homebrew catalog and downloader for Switch 2. Requires the upstream hbmenu/brewloader setup. This download installs brewstore.nro only; follow the repository instructions for the remaining setup.
 repository	https://github.com/HerXayah/brewstore
-file	1056064	5dd1ea77f42211d5de214054be1570d9705b915a4e136cce1400f69098f658f2	launcher.nro
-github	https://github.com/HerXayah/brewstore/releases/download/1.6.2/brewstore.nro
+file	1060160	d36b60e9d8f1f3b8bc9e9805770e66bd0d9eb252bfd42da86340e21b9de7ff87	launcher.nro
+github	https://github.com/HerXayah/brewstore/releases/download/1.6.3/brewstore.nro
 app	cemu-nx2	nro	1.4.1	Cemu-NX2 (TheAJLive)	TheAJLive / Cemu team	Emulators	Wii U emulator for Switch 2. This is TheAJLive's fork. The NaGaa95 build is listed separately as Cemu (NaGaa95).
 repository	https://github.com/TheAJLive/Cemu-NX2
 file	89892006	2e3faff528d0928bf48c5bd48743d62c31e58a45dd4d5b8fe080804a2c81643d	launcher.nro
@@ -103,10 +103,10 @@ app	jksv-ns2	nro	1.0.2	JKSV-NS2	Aster145 / J-D-K (JK)	Tools	Save manager port fo
 repository	https://github.com/Aster145/JKSV-NS2
 file	20666727	0ecc78915df63cefba0229102e7b378d1fefcbcfe424345125e2998553ca317c	launcher.nro
 github	https://github.com/Aster145/JKSV-NS2/releases/download/v1.0.2/JKSV-NS2-1.0.2.nro
-app	sw2transfer	nro	2.2.2	SW2Transfer	Rodpad	Tools	Multi-connection file transfer and file management server for Switch 2. Use the upstream sw2xfer.py client on your PC; see the repository for setup.
+app	sw2transfer	nro	2.3.0	SW2Transfer	Rodpad	Tools	Multi-connection file transfer and file management server for Switch 2. Use the upstream sw2xfer.py client on your PC; see the repository for setup.
 repository	https://github.com/Rodpad/SW2Transfer
-file	22361205	970a3f876fc17b45c1164e82679a635225f2fc49ded02c2fa967c531de51d1c8	launcher.nro
-github	https://github.com/Rodpad/SW2Transfer/releases/download/v2.2.2/sw2transfer.nro
+file	22471669	e69dc3fa2634372916b610e2403be40c79a5db5f13efdfc03db0eed08aa60210	launcher.nro
+github	https://github.com/Rodpad/SW2Transfer/releases/download/v2.3.0/sw2transfer.nro
 app	reset-launch-version	nro-zip	latest	Reset Launch Version	cainan-c	Tools	View the recorded launch version of installed titles and reset it for a selected title.
 repository	https://github.com/cainan-c/reset-launch-version
 file	1904323	e7daac825161b6a17fe1b4d1a489e7a1580a239051db2658ee84ba931aae62f3	launcher.nro
@@ -355,11 +355,11 @@ repository	https://github.com/OverkillLabs3/sdbench-nx2
 file	18511151	1c2d32d4e17c9e97ab380e8395192382b6b36c57d32cff34ca9d5abb2ce04609	launcher.nro
 zip	6272776	6828ce9ac7a0a6dcac2586f7b317876bf2d4462c42a4b69e3916d65357908b90	switch/sdbench.nro
 github	https://github.com/OverkillLabs3/sdbench-nx2/releases/download/v1.0.0/sdbench-nx2-1.0.0.zip
-app	sphaira	nro-zip	1.1.7	Sphaira	NaGaa95	Tools	A homebrew menu for the Nintendo Switch.
+app	sphaira	nro-zip	1.1.8	Sphaira	NaGaa95	Tools	A homebrew menu for the Nintendo Switch.
 repository	https://github.com/NaGaa95/sphaira
-file	4513921	6ef9e0e50d00a1fd333b953d957479c47e14297b72b6d9031aaaa35afd412319	launcher.nro
-zip	9488557	3e734d4fee9e2af944005b5334a04bf3594c8e080993a155ef7d2f6820a5232f	nx2/switch/sphaira/sphaira.nro
-github	https://github.com/NaGaa95/sphaira/releases/download/1.1.7/sphaira.zip
+file	4860561	a5dc225f74475abe705e63423979d4967fc1d2a8d201d994d973701c1c22e747	launcher.nro
+zip	9671655	0f3c897f39b4f50e9ebe13851bc7712e8d67a62f74b986aed2019dd38cfdd1ee	nx2/switch/sphaira/sphaira.nro
+github	https://github.com/NaGaa95/sphaira/releases/download/1.1.8/sphaira.zip
 app	beatsaber	nro	1408-0.2.0	Beat Saber	RobinVRL	Games	Beatsaber port for the Nintendo Switch & Nintendo Switch 2. Needs your own Beat Saber Quest 1.40.8 APK and main.1716.com.beatgames.beatsaber.obb, staged into sdmc:/switch/beat-saber-1408/ with prepare-sd.ps1 (use -IncludeMods for MultiplayerCore/BeatTogether).
 repository	https://github.com/RobinVRL/Beatsaber-NSW
 file	31646228	9e2d1defc6e5125dc235a73e3e1b9971c18610831128fd6625f5543c6b30bb93	launcher.nro
@@ -496,10 +496,10 @@ repository	https://github.com/EreCore/NX2PC
 file	52478346	9ab528c447ca8e4bd64615dc14e08ae50199b4deb741a264af174c37ffdec4d1	launcher.nro
 zip	1363198599	d5afaa88a59f6cacab0e21b24bf39632f739d4d55bea56dcebcd9e4e695bdfdb	switch/NX2PC/NX2PC.nro
 github	https://github.com/EreCore/NX2PC/releases/download/v0.5.5/NX2PC-0.5.5.zip
-app	hen-switcher	nro	0.1.6	hen-switcher	Muse feat.Garnet	Tools	hen-switcher switches kaiHEN profiles (official kaiHEN / SeanHeuc fork / okaihen / nx2-flow modified HEN) on Switch 2, manages plugins, and can download HEN builds from GitHub into stored profiles.
+app	hen-switcher	nro	0.1.7	hen-switcher	Muse feat.Garnet	Tools	hen-switcher switches kaiHEN profiles (official kaiHEN / SeanHeuc fork / okaihen / nx2-flow modified HEN) on Switch 2, manages plugins, and can download HEN builds from GitHub into stored profiles.
 repository	https://github.com/Garnet0115/hen-switcher
-file	5270914	5c1ef849b47dee73006a394e0a1ac16469505873603a3fca7ecb6c26644efc32	launcher.nro
-github	https://github.com/Garnet0115/hen-switcher/releases/download/v0.1.6/hen-switcher.nro
+file	5291394	ac5a0d0ab7a8fba9be1b7cd4aa9d1a3aafba65d6e29beed601dc82c226b0279b	launcher.nro
+github	https://github.com/Garnet0115/hen-switcher/releases/download/v0.1.7/hen-switcher.nro
 app	ouncetube	nro-zip	0.15.2	OunceTube	nyathea	Media	A YouTube TV client for a Switch 2 using kaiHEN. It runs YouTube's official Cobalt 25 LTS (libcobalt.so, Evergreen arm64) as homebrew, with a loader and a Starboard 15 port. Not made or endorsed by Google or Nintendo.
 repository	https://github.com/nyathea/ouncetube
 file	52731643	a782055fae269f8999aad86180131032c8fcad8b34b03a2558e7cc6c3e1c8ff8	launcher.nro
@@ -538,10 +538,10 @@ app	ouncefin	nro	1.0.0-ounce	Switchfin	souldbminerr	Media	Switchfin is third-par
 repository	https://github.com/souldbminerr/ouncefin
 file	36618023	7cf3b4283724eff68281638be8624e6cd16a1ff112c3e25ab86d38a44674e849	launcher.nro
 github	https://github.com/souldbminerr/ouncefin/releases/download/v1.0.0-ounce/ouncefin.nro
-app	ouncetv	nro	1.00-preview.1	OunceTV	JMUtechnologies	Media	OunceTV is for people with large IPTV libraries. Browse live groups, check the programme guide, pick up a series and see when an import hits a limit. Bring your own M3U playlist or Xtream account. No channels, subscriptions or account details are included.
+app	ouncetv	nro	1.01	OunceTV	JMUtechnologies	Media	OunceTV is for people with large IPTV libraries. Browse live groups, check the programme guide, pick up a series and see when an import hits a limit. Bring your own M3U playlist or Xtream account. No channels, subscriptions or account details are included.
 repository	https://github.com/JMUtechnologies/OunceTV
-file	29264607	854fad314b2e1f1a12e0bcc80ab344649ef1907fbede89ec92967c5fea7f72ed	launcher.nro
-github	https://github.com/JMUtechnologies/OunceTV/releases/download/v1.00-preview.1/OunceTV.nro
+file	29797087	642e478dadb1fdb7bda81e875a1542c7bb9194fb12121936c11cd4f40622dfc0	launcher.nro
+github	https://github.com/JMUtechnologies/OunceTV/releases/download/v1.01/OunceTV.nro
 app	romm2nx	nro	V2.1.0	romM2NX	porkchopkilla	Tools	Browse your self-hosted RomM library on the console, download games straight to the SD card, hand them off to your emulators, and keep your saves in sync with your server, all from one place.
 repository	https://github.com/porkchopkilla/romM2NX-Switch2
 file	18290517	ab06e957e5108a3e62d06a8ae2ae52c33573ab31f63519ad42707018235cf3a5	launcher.nro
