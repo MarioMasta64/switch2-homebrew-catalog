@@ -496,10 +496,10 @@ repository	https://github.com/EreCore/NX2PC
 file	52478346	9ab528c447ca8e4bd64615dc14e08ae50199b4deb741a264af174c37ffdec4d1	launcher.nro
 zip	1363198599	d5afaa88a59f6cacab0e21b24bf39632f739d4d55bea56dcebcd9e4e695bdfdb	switch/NX2PC/NX2PC.nro
 github	https://github.com/EreCore/NX2PC/releases/download/v0.5.5/NX2PC-0.5.5.zip
-app	hen-switcher	nro	0.1.7	hen-switcher	Muse feat.Garnet	Tools	hen-switcher switches kaiHEN profiles (official kaiHEN / SeanHeuc fork / okaihen / nx2-flow modified HEN) on Switch 2, manages plugins, and can download HEN builds from GitHub into stored profiles.
+app	hen-switcher	nro	0.1.8	hen-switcher	Muse feat.Garnet	Tools	hen-switcher switches kaiHEN profiles (official kaiHEN / SeanHeuc fork / okaihen / nx2-flow modified HEN) on Switch 2, manages plugins, and can download HEN builds from GitHub into stored profiles.
 repository	https://github.com/Garnet0115/hen-switcher
-file	5291394	ac5a0d0ab7a8fba9be1b7cd4aa9d1a3aafba65d6e29beed601dc82c226b0279b	launcher.nro
-github	https://github.com/Garnet0115/hen-switcher/releases/download/v0.1.7/hen-switcher.nro
+file	5315970	d165adef68579ed7bdecab684a7ddb87b3e612eb43bf224cda42210cfde1cd49	launcher.nro
+github	https://github.com/Garnet0115/hen-switcher/releases/download/v0.1.8/hen-switcher.nro
 app	ouncetube	nro-zip	0.15.2	OunceTube	nyathea	Media	A YouTube TV client for a Switch 2 using kaiHEN. It runs YouTube's official Cobalt 25 LTS (libcobalt.so, Evergreen arm64) as homebrew, with a loader and a Starboard 15 port. Not made or endorsed by Google or Nintendo.
 repository	https://github.com/nyathea/ouncetube
 file	52731643	a782055fae269f8999aad86180131032c8fcad8b34b03a2558e7cc6c3e1c8ff8	launcher.nro
