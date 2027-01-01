@@ -60,8 +60,8 @@ file	39704030	68652106987d72abd3423b43fff5e4d5f1499ff167e8197c178559e49f0aeab2	c
 github	https://github.com/shodowlo/chromium-nx/releases/download/v0.2.0/chromium-nx2.nro
 app	yataidon	nro-zip	latest	YataiDON	Yonokid	Games	Taiko-style rhythm game and TJA chart player. Supply your own songs and charts.
 repository	https://github.com/Yonokid/YataiDON
-file	43168398	b2d97ffac8de1549f118b1dde03ea4ce2d366fb01ad341cb70f137f74a4fc145	launcher.nro
-zip	25027950	11c43eb519edc0fa5d5c9a21d5249c30101cdceba278302b8479c4014159263f	switch/YataiDON/YataiDON.nro
+file	43168398	aeec19dad434d5c048c12a34a3be0887ac3ed964cc8051336aafaaccb9c6c3df	launcher.nro
+zip	25030813	b71f03e79ed6c23f7aa78b0080213e58721e3a988ec172b3c207a7b39616a6de	switch/YataiDON/YataiDON.nro
 github	https://github.com/Yonokid/YataiDON/releases/download/latest/YataiDON-Switch2.zip
 app	blacklist-tool	nro	1.1.0	blacklist-tool	s8n	Tools	System utility to inspect or modify the Switch 2 FunctionBlackList. Write operations persist across reboots and may affect Nintendo service access. Follow the upstream instructions. This is the latest release with a published Switch 2 NRO.
 repository	https://github.com/s8n/blacklist-tool
