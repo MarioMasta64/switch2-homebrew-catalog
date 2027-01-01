@@ -412,6 +412,10 @@ app	firefox-ounce	nro	0.1.0	Firefox	 shodowlo	Tools	The Firefox web browser as a
 repository	https://github.com/shodowlo/firefox-ounce
 file	40351709	ca8894e57d2aa226343046104f93dc8952e1619bc666771a54146e796e1a3085	launcher.nro
 github	https://github.com/shodowlo/firefox-ounce/releases/download/v0.1.0/firefox-ounce.nro
+app	hpak	nro	1.0.3	hpak	 Souldbminer	Tools	A Horizon OS package manager with a clean console-first interface. Mouse mode, touch and various other functions are supported. The ability to use different repos for packages. Packages can depend upon others, even from different repos. View data and gameplay of apps and games.
+repository	https://github.com/ouncebrew/hpak
+file	1038217	bde88194585a79b5a98ff0b77087045d66fc68b8fa8a31cd600eabcf5109c0aa	launcher.nro
+github	https://github.com/ouncebrew/hpak/releases/download/1.0.3/hpak.nro
 app	kodi	nro-zip	0.3.0-rev39e	Kodi	 ignotusbucius	Media	Kodi 21.3 "Omega" as a native Switch 2 homebrew app, launched from hbmenu under kaiHEN. Hardware video decoding, 4K HDR10 and AV1, USB drives with hot-plug, Python add-ons and skins, docked and handheld. Note: Install is slow due to large amount of files.
 repository	https://github.com/ignotusbucius/kodi-ns2
 file	74692027	d42211ba1625932e2cd111bd93996d6e207c0da2aefda17a2ecf0609a1653426	launcher.nro
