@@ -60,8 +60,8 @@ file	39704030	68652106987d72abd3423b43fff5e4d5f1499ff167e8197c178559e49f0aeab2	c
 github	https://github.com/shodowlo/chromium-nx/releases/download/v0.2.0/chromium-nx2.nro
 app	yataidon	nro-zip	latest	YataiDON	Yonokid	Games	Taiko-style rhythm game and TJA chart player. Supply your own songs and charts.
 repository	https://github.com/Yonokid/YataiDON
-file	43168398	aeec19dad434d5c048c12a34a3be0887ac3ed964cc8051336aafaaccb9c6c3df	launcher.nro
-zip	25030813	b71f03e79ed6c23f7aa78b0080213e58721e3a988ec172b3c207a7b39616a6de	switch/YataiDON/YataiDON.nro
+file	44951246	1b1ccb5f864502afbac924b76f6446c032ab3e9312667cfeecc5b425b61fd925	launcher.nro
+zip	25940103	eb820b6c9bf078a8b53d71d7f8db00fa4bff88d474ef8b2bbcf89fcd1ba4d3aa	switch/YataiDON/YataiDON.nro
 github	https://github.com/Yonokid/YataiDON/releases/download/latest/YataiDON-Switch2.zip
 app	blacklist-tool	nro	1.1.0	blacklist-tool	s8n	Tools	System utility to inspect or modify the Switch 2 FunctionBlackList. Write operations persist across reboots and may affect Nintendo service access. Follow the upstream instructions. This is the latest release with a published Switch 2 NRO.
 repository	https://github.com/s8n/blacklist-tool
@@ -368,10 +368,10 @@ app	local-update-tool	nro	1.1.0	Local Update Tool	AlexTech01	Tools	Homebrew tool
 repository	https://github.com/AlexTech01/local-update-tool
 file	559301	f2cb0f41845ad767e271fae0d83a7d03893a01ea32e09693a00255875846dadc	launcher.nro
 github	https://github.com/AlexTech01/local-update-tool/releases/download/1.1.0/local-update-tool.nro
-app	seedswap	nro	1.13.0	SeedSwap	Hinoaaaaaf212	Tools	Play your Switch 1 games on a Switch 2. SeedSwap runs them in place of Seedsow Lullaby or another game you have installed, or puts them on the HOME menu with their own icon. SeedSwap can brick your console. Nintendo can ban your console for putting games on the HOME menu.
+app	seedswap	nro	2.0.0	SeedSwap	Hinoaaaaaf212	Tools	Play your Switch 1 games on a Switch 2. SeedSwap runs them in place of Seedsow Lullaby or another game you have installed, or puts them on the HOME menu with their own icon. SeedSwap can brick your console. Nintendo can ban your console for putting games on the HOME menu.
 repository	https://github.com/Hinoaaaaaf212/SeedSwap
-file	2623582	6ff3d028c55fc395e8bc595067ff11a3ced077e16ce0c1ffdb76099bcffd05e2	launcher.nro
-github	https://github.com/Hinoaaaaaf212/SeedSwap/releases/download/v1.13.0/seedswap.nro
+file	2705502	873588ea2b65ad978011b4deec7b97a6ee4b71797e05b05d8e4cec663730d6b1	launcher.nro
+github	https://github.com/Hinoaaaaaf212/SeedSwap/releases/download/v2.0.0/seedswap.nro
 app	ns2-fwftp	nro	1.2.0	NS2 Firmware FTP	Onijuiku_	Tools	A kaiHEN homebrew app (NRO) that serves your Switch 2's installed system firmware (every system program and system data title) over read-only FTP on port 1337, so you can copy it to a PC. Nothing is written to the SD card except sdmc:/switch/ns2-fwftp/log.txt.
 repository	https://github.com/onijuiku-rgb/NS2-FWFTP
 file	425086	c6f620e00a3859da0203de6a4f59016b5f7258052cee83b80ccdd109f0f2a66d	launcher.nro
@@ -496,10 +496,10 @@ repository	https://github.com/EreCore/NX2PC
 file	52478346	9ab528c447ca8e4bd64615dc14e08ae50199b4deb741a264af174c37ffdec4d1	launcher.nro
 zip	1363198599	d5afaa88a59f6cacab0e21b24bf39632f739d4d55bea56dcebcd9e4e695bdfdb	switch/NX2PC/NX2PC.nro
 github	https://github.com/EreCore/NX2PC/releases/download/v0.5.5/NX2PC-0.5.5.zip
-app	hen-switcher	nro	0.1.8	hen-switcher	Muse feat.Garnet	Tools	hen-switcher switches kaiHEN profiles (official kaiHEN / SeanHeuc fork / okaihen / nx2-flow modified HEN) on Switch 2, manages plugins, and can download HEN builds from GitHub into stored profiles.
+app	hen-switcher	nro	0.1.9	hen-switcher	Muse feat.Garnet	Tools	hen-switcher switches kaiHEN profiles (official kaiHEN / SeanHeuc fork / okaihen / nx2-flow modified HEN) on Switch 2, manages plugins, and can download HEN builds from GitHub into stored profiles.
 repository	https://github.com/Garnet0115/hen-switcher
-file	5315970	d165adef68579ed7bdecab684a7ddb87b3e612eb43bf224cda42210cfde1cd49	launcher.nro
-github	https://github.com/Garnet0115/hen-switcher/releases/download/v0.1.8/hen-switcher.nro
+file	5320066	537137a294fb570b7a49a41ce5e827870fbf78d6f4be0e164d3ff981d893d7e0	launcher.nro
+github	https://github.com/Garnet0115/hen-switcher/releases/download/v0.1.9/hen-switcher.nro
 app	ouncetube	nro-zip	0.15.2	OunceTube	nyathea	Media	A YouTube TV client for a Switch 2 using kaiHEN. It runs YouTube's official Cobalt 25 LTS (libcobalt.so, Evergreen arm64) as homebrew, with a loader and a Starboard 15 port. Not made or endorsed by Google or Nintendo.
 repository	https://github.com/nyathea/ouncetube
 file	52731643	a782055fae269f8999aad86180131032c8fcad8b34b03a2558e7cc6c3e1c8ff8	launcher.nro
@@ -542,10 +542,10 @@ app	ouncetv	nro	1.01	OunceTV	JMUtechnologies	Media	OunceTV is for people with la
 repository	https://github.com/JMUtechnologies/OunceTV
 file	29797087	642e478dadb1fdb7bda81e875a1542c7bb9194fb12121936c11cd4f40622dfc0	launcher.nro
 github	https://github.com/JMUtechnologies/OunceTV/releases/download/v1.01/OunceTV.nro
-app	romm2nx	nro	V2.1.0	romM2NX	porkchopkilla	Tools	Browse your self-hosted RomM library on the console, download games straight to the SD card, hand them off to your emulators, and keep your saves in sync with your server, all from one place.
+app	romm2nx	nro	V2.2.0	romM2NX	porkchopkilla	Tools	Browse your self-hosted RomM library on the console, download games straight to the SD card, hand them off to your emulators, and keep your saves in sync with your server, all from one place.
 repository	https://github.com/porkchopkilla/romM2NX-Switch2
-file	18290517	ab06e957e5108a3e62d06a8ae2ae52c33573ab31f63519ad42707018235cf3a5	launcher.nro
-github	https://github.com/porkchopkilla/romM2NX-Switch2/releases/download/V2.1.0/romM2NX.nro
+file	18900821	fe4922b68fbc9372cae3abf4f5e6431d8ae8ca220e75a0294eac084435f7aecf	launcher.nro
+github	https://github.com/porkchopkilla/romM2NX-Switch2/releases/download/V2.2.0/romM2NX.nro
 app	sw2-nro-forwarder	nro	1.1.1	SW2 NRO Forwarder	ImDella	Tools	Build and verify unencrypted Switch 2 (04...) custom .nsp forwarders for any .nro homebrew app directly on your console. Requires: kaiHEN 20261201.1+, SeedSwap v1.5.0+, sd:/switch/prod.keys, At least one installed Switch 2 (04...) game or demo added as a donor host in SeedSwap.
 repository	https://github.com/ImDella/sw2-nro-forwarder
 file	597176	d6e4e0692fd8fa86517065f5affc52b93e33311e4c01fc9abb1c8883f87354e7	launcher.nro
@@ -621,10 +621,10 @@ app	renounce	nro	renpy-7.6.1-switch2	renOunce	tameid	Games	Ren'Py 7.6.1 games on
 repository	https://github.com/tameid/renOunce
 file	74036709	7c544237c92edae96b3e8107794058df721835e8d22ec5741e72ffaa2fc156ad	launcher.nro
 github	https://github.com/tameid/renOunce/releases/download/renpy-7.6.1-switch2/renounce-renpy-7.6.1.nro
-app	kaihen-manager	nro	3.6.0	KaiHEN Manager	kusan-reveur	Tools	Installs, updates and reloads kaiHEN and its forks on Switch 2, and manages its plugins. No computer needed, and mostly no restart. Beta software. It can break your console. Use it at your own risk, without any warranty. It works on the author's Switch 2, and has not been tested on others.
+app	kaihen-manager	nro	3.7.0	KaiHEN Manager	kusan-reveur	Tools	Installs, updates and reloads kaiHEN and its forks on Switch 2, and manages its plugins. No computer needed, and mostly no restart. Beta software. It can break your console. Use it at your own risk, without any warranty. It works on the author's Switch 2, and has not been tested on others.
 repository	https://github.com/kusan-reveur/kaihen-manager
-file	604941	c0d1cc8a2639a12d809ce88807aa069bc78ab4124577c4371dbcb4b6c1cfb467	launcher.nro
-github	https://github.com/kusan-reveur/kaihen-manager/releases/download/3.6.0/kaihen-manager.nro
+file	609037	3fb114dfdfbfc4e9c3732f87530983374fd682d39927402ab34b60735dc05097	launcher.nro
+github	https://github.com/kusan-reveur/kaihen-manager/releases/download/3.7.0/kaihen-manager.nro
 app	ouncarium	nro	54	Ouncarium	nyathea	Tools	Android on the Nintendo Switch 2, as a homebrew program for kaiHEN. It is a port of Kernarium from Apple systems to Horizon. A real Linux kernel runs as part of the program, and Android's arm64 code runs on a CPU engine with a software MMU. The console's GPU draws the picture.
 repository	https://github.com/nyathea/ouncarium
 file	48934857	1824a1cba4f6f3d077e9ddb52d8d9ed13fe4bcb7edab51580caf9442561cd242	launcher.nro
