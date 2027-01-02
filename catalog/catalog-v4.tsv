@@ -634,3 +634,7 @@ repository	https://github.com/EreCore/NX2Phone
 file	30675204	d5353de200b7931c7893784755fd2ce489a3422cd975b6da055b14666c407d8a	launcher.nro
 zip	1372287159	c429ae8380caf3bbb6747b8f60b2752780fcf0b0133996dcc2aaf49a5426b96b	switch/NX2Phone/NX2Phone.nro
 github	https://github.com/EreCore/NX2Phone/releases/download/v0.1.0/NX2Phone-0.1.0.zip
+app	nx2upload	nro	0.1.6	nx2upload	nx2upload	Tools	Manage a Switch 2 with kaiHEN from your computer: files, homebrew, games, saves, mods, cheats and captures. Windows, macOS, Linux.
+repository	https://github.com/nx2upload/nx2upload
+file	3824527	c9f981284420b76351a8fafdaa01322a387e52bba05e01de3ecaa556314754eb	launcher.nro
+github	https://github.com/nx2upload/nx2upload/releases/download/v0.1.6/nx2upload.nro
